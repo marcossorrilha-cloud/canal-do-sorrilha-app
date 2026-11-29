@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-11-29T01:16:38.227Z",
+  "updatedAt": "2026-11-29T03:16:49.987Z",
   "count": 10,
   "items": [
+    {
+      "source": "Wall Street Journal",
+      "title": "A China vai suspender algumas restrições à exportação de materiais essenciais para os EUA até janeiro",
+      "titleOriginal": "China to Suspend Some Critical-Material Export Curbs to U.S. Until January",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0tiam0waURNVF9vU2VYTmx6eGVqWk9NRm9GT2Q2blhiTm1OMTBQQzIxVmJ5WHlEMzNDQzUwSDJnNDBjX1FPQUZBSlVGcGFIeUU3TUZ4c1NhSFE3WnNXYjhBSnVJM2QwUGFuY1NKUzlYOF9BbU1aYlJZWDdrUmR2aWlxaDlFM0JieFFkTEJGQ1NpT0hHU0xOMW9lNjdNZUJCYVUyZW5HekpxYVlNekFpZTJBVElqOTg?oc=5",
+      "publishedAt": "2026-11-29T02:14:38.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Ranking de basquete universitário da NCAA: enquete do AP Top 25 de basquete",
+      "titleOriginal": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
+      "publishedAt": "2026-11-29T01:23:21.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "À medida que a Rússia confisca mais bens privados, até mesmo os leais não estão mais seguros",
+      "titleOriginal": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNU1BempfNENCaDJXdUlTVFN6anR6ZG12eC1sRU9rekN6ckpzVjBLVmtpdDB5eG4tOFJHX3VVT2dTNEk2RnhOc2xDLXROcFpWc2xxYjZ1bHZVc0pFVWVZbXNPRmJUY1A2M0NsSG5mUk1yRGlFOF9OOFI0MzlsUTVCODJCS1l5aWVsY1RWZzZObFdNV1N2UUZYLUN0N3g4WGIyZjhkRnY4V3FXcTlfTXpFLXVn?oc=5",
+      "publishedAt": "2026-11-29T01:00:00.000Z"
+    },
     {
       "source": "Wall Street Journal",
       "title": "Não há evidências de que a China tenha orquestrado o caso de Jensen Huang, informam autoridades ao Congresso",
@@ -50,27 +71,6 @@
       "titleOriginal": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed",
       "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
       "publishedAt": "2026-11-28T22:19:59.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "A regra da era da pandemia que permite que os membros da Câmara dos Deputados votem por procuração pode estar a caminho da Suprema Corte",
-      "titleOriginal": "Pandemic-era rule letting House members vote by proxy could be headed for Supreme Court",
-      "link": "https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional/",
-      "publishedAt": "2026-11-28T22:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump diz que Atkins, da SEC, tornará obrigatório o uso do termo \"SI\"",
-      "titleOriginal": "Trump says SEC's Atkins will make the use of the term 'SI' mandatory",
-      "link": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
-      "publishedAt": "2026-11-28T21:38:59.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "A FCC confirma que a NBC retirará o anúncio que critica a ajuda dos EUA a Israel após a repercussão negativa",
-      "titleOriginal": "FCC confirms NBC will pull ad criticizing US aid to Israel after backlash",
-      "link": "https://thehill.com/homenews/media/6246229-nbc-fcc-pulls-gaza-ad/",
-      "publishedAt": "2026-11-28T20:03:49.000Z"
     }
   ]
 }
