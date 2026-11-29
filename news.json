@@ -1,13 +1,62 @@
 {
-  "updatedAt": "2026-11-28T21:53:16.328Z",
+  "updatedAt": "2026-11-29T01:16:38.227Z",
   "count": 10,
   "items": [
     {
       "source": "Wall Street Journal",
-      "title": "Autoridades dos EUA afirmam que não há evidências de que a China tenha coordenado o caso de Jensen Huang",
-      "titleOriginal": "U.S. Officials Say There’s No Evidence China Coordinated Jensen Huang’s Affair",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGFwS1ZEYWlBX1g2RF9CX3h5ZmxFQm9ESHR2TURRZ0ZscGFtdk9UaFZabHNiQ1JYOTNmbHlpZWZfcy1qZWM4MXhwOVo1U0g0VWFoODdZckdvTUdBLVAtbk1UYU5BNHVQX2VUUktMMHNHWjIyZE1BNHhpYnE1d2p3MVVjTjNuN05GdXhrbEFXNXNJVGx3X0xXbGVpQ2xUdkp6SnZGbm9ENDVFTU5fZzVvcTBLUQ?oc=5",
-      "publishedAt": "2026-11-28T21:49:40.000Z"
+      "title": "Não há evidências de que a China tenha orquestrado o caso de Jensen Huang, informam autoridades ao Congresso",
+      "titleOriginal": "No Evidence China Orchestrated Jensen Huang’s Affair, Officials Brief Congress",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1MzT3BJb0JlQ2xzdTJRZi12MllDSlBzS3IwMlZkYVZhV2NuUnpPWGV3LW9lVUg3MTg5QzZ5amhpRTZMeThEYXpLSHc5Q1RJdkh0RVVmMmd0aEQ4OHZIYTBWZ0JiWV9FU2dPbnNjQ1c4LXpfNFZaWmlMckdqWkl1U2Nvb1NoZUdlYVNNQ2xYVHNPc2ZQY05qS0xTd1lUUkowaHdEQUlLVGhJYjdPM01JMFByUDV3QjRhQmJ4aThsSDhSQTIwSUpfMy1UZlE?oc=5",
+      "publishedAt": "2026-11-29T00:48:12.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Cohen lamenta não ter concorrido à reeleição e diz que \"com certeza poderia ter vencido em um dos distritos\"",
+      "titleOriginal": "Cohen regrets not running for reelection, says he 'could have won one of the districts for sure'",
+      "link": "https://thehill.com/homenews/house/6246347-steve-cohen-tennessee-redistricting-regret/",
+      "publishedAt": "2026-11-29T00:44:32.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Eles se comprometeram a doar 10% da sua renda. Agora, eles são bilionários da IA.",
+      "titleOriginal": "They Pledged to Give Away 10% of Their Income. Now They’re AI Billionaires.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR0RQVG9idG9zbWotXzlaZEU3MXBkLUQ4T2g5OTZiZ3p4c20zTFhVM05BU2l5V3hlNEppc2RfLVpIbGo3XzZLX09jbFhnZW9mRnpNU3BYZGllVF93R19rTTdIbGc0dmtYNDJ1c29vUE5TcUhqdFFqb1NiRHltME9pVUlTZkpBWlZhNXMwSkhQbzk?oc=5",
+      "publishedAt": "2026-11-29T00:31:07.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Beshear sugere Ossoff para substituir Schumer como líder da maioria",
+      "titleOriginal": "Beshear floats Ossoff to replace Schumer as majority leader",
+      "link": "https://thehill.com/homenews/senate/6246307-beshear-invokes-ossoff-senate-leader-race/",
+      "publishedAt": "2026-11-28T23:27:25.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Prévia dos programas de domingo: o retorno de Huang abala o Capitólio; o Congresso tem assuntos pendentes antes do encerramento da sessão.",
+      "titleOriginal": "Sunday Shows preview: Huang's return rocks Capitol Hill; Congress has unfinished business before gaveling out",
+      "link": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+      "publishedAt": "2026-11-28T22:35:04.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Os consumidores dos EUA gastaram bilhões na Black Friday em busca de ofertas variadas",
+      "titleOriginal": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmQ4UmVJampWWTVTbVRZUXdmOWV3NTJjUmtEandlYjJHMmxUNjVHekdQTzNtR3ktdUZ1WHNtQWV6a1I5ZkkyT0didzczVlhhZHcydnc0V0xjdnRBRzVPMk1RQ0E1bzkyYUItSENJVl8wWlRkYXNWajlsbE1LRmJuTlQtRjhSZTNUemxBSHg0M3FuaDlqdV9ENzQ5Yw?oc=5",
+      "publishedAt": "2026-11-28T22:32:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Tempestade arranca lona do Centro Kennedy, expondo o local onde o nome de Trump foi removido",
+      "titleOriginal": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed",
+      "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
+      "publishedAt": "2026-11-28T22:19:59.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "A regra da era da pandemia que permite que os membros da Câmara dos Deputados votem por procuração pode estar a caminho da Suprema Corte",
+      "titleOriginal": "Pandemic-era rule letting House members vote by proxy could be headed for Supreme Court",
+      "link": "https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional/",
+      "publishedAt": "2026-11-28T22:00:00.000Z"
     },
     {
       "source": "The Hill",
@@ -17,60 +66,11 @@
       "publishedAt": "2026-11-28T21:38:59.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "The Morning Risk Report: Huawei da China condenada por fraude em julgamento criminal nos EUA",
-      "titleOriginal": "The Morning Risk Report: China’s Huawei Convicted of Fraud in U.S. Criminal Trial",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmc1QmFvcHBkTEg0M1NRZEtXM0ZmaVJjMGh5N1d0Smh1NXBrTThTWFctYW1wb2U0UW1mVHlnRnY2Nzh1SWMwaEpiSUw5Q19VeEtENThfbTB4dXo4OXREV3p6TGc0TWhyR21xVXIxZkhhcHZpdjcweG5zdHhPbnI4OU13Zms2UktIOWRJV29RMVkxTDkzdVRjTW1acU1OMVZmR0Q1RDdhZGRQS2dJT3ZlMjV6MEZLcTludjczdS1keGRfTzhURXV3OVNEbw?oc=5",
-      "publishedAt": "2026-11-28T21:14:42.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "A diferença entre o espetáculo militar da China e a realidade do campo de batalha",
-      "titleOriginal": "The Gap Between China’s Military Spectacle and Battlefield Reality",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
-      "publishedAt": "2026-11-28T21:04:46.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "A China e outros países enfrentam tarifas mais altas dos EUA devido a subsídios industriais",
-      "titleOriginal": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU93UkxmWVRVMXpoeDk5S0tFbjAtRzZuZ3NVbUpyV0FaTUtCU2hTanFHM3lIU1kyMkxBZVFFNDlPQTFBVy1wQ0VZalpnLWJxRmtsckxjOVI3NGNXVGJCSGxEUHczYVJFQnY1TkJzXzNBMTg3QjRrRHJXZ3FNS2JMVlRoRjVldnZhOFpjRFNlSXRCVWZGM1dXUVp5TlZlbkNVUGswS2w4dmRJc1gzazluN3VYZ256OU5GRnpmSmt3?oc=5",
-      "publishedAt": "2026-11-28T20:57:33.000Z"
-    },
-    {
       "source": "The Hill",
-      "title": "FCC confirma que a NBC retirará o anúncio que critica a ajuda dos EUA a Israel após a repercussão negativa",
+      "title": "A FCC confirma que a NBC retirará o anúncio que critica a ajuda dos EUA a Israel após a repercussão negativa",
       "titleOriginal": "FCC confirms NBC will pull ad criticizing US aid to Israel after backlash",
       "link": "https://thehill.com/homenews/media/6246229-nbc-fcc-pulls-gaza-ad/",
       "publishedAt": "2026-11-28T20:03:49.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "O cão de guarda jurídico de Trump na Califórnia pode dar início à investigação de Mar-a-Lago?",
-      "titleOriginal": "Can Trump’s Legal Bulldog in California Jump-Start the Mar-a-Lago Probe?",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0owRkVTOXdEQ24zVWluV3gySzh0MVB1MzJ5Nks0UWhBZERfZ1Nxc1FHcEJOODFEQ25JSE5TMFRFWVU4ODBrelRkVjRfVjZ6TlhTREY3S2JQd0JaTG1wWko5aktvelpvZXc2X3BKOW1iN2FjS1dyUjRxY0xTaU85ZlJIeGJXSnJTenNmeGhBRlQyX0tRellfWnJma1hlR18zYW1BcmFHQlNPRWFRLXY0MA?oc=5",
-      "publishedAt": "2026-11-28T20:01:07.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Musk afirma que o Google \"manifestou interesse\" em alugar mais poder de computação de IA da SpaceX",
-      "titleOriginal": "Musk says Google has 'expressed interest' in renting more AI computing power from SpaceX",
-      "link": "https://thehill.com/business/6246205-musk-google-spacex-ai-compute/",
-      "publishedAt": "2026-11-28T19:30:45.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Como o principal policial bilionário de Nova York e o prefeito socialista estão fazendo as coisas funcionarem",
-      "titleOriginal": "How New York’s Billionaire Top Cop and Socialist Mayor Are Making It Work",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1pYcW1CWGZxM1BhdzJmT0xENXU0OFJheXlXejd3a1hvTHBKOVpMSTY3YkVLMm43SEJOc2V5bll1YXNDSFNpZWZsNHVsWGdrcm54NE01NVpvNEd3bjlJejF3WVlJU0RCS2kyLTBSQ0VEbmxDbXlpVHlOdklYYUM0YUdKZmo1dno5dmpLZEFickVBQ3J3SnlrOEV5aFRlWHRocDgwTVBGRVR0YXdqVGc?oc=5",
-      "publishedAt": "2026-11-28T19:01:54.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Os pedidos do governo Trump de US$ 50 bilhões para o controle do tráfego aéreo não vão consertar o sistema",
-      "titleOriginal": "Trump administration's calls for $50 billion for air traffic control won't fix the system",
-      "link": "https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/",
-      "publishedAt": "2026-11-28T19:00:00.000Z"
     }
   ]
 }
