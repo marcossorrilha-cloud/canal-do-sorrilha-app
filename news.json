@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-02T13:53:08.762Z",
+  "updatedAt": "2026-12-02T22:02:29.324Z",
   "count": 10,
   "items": [
     {
-      "source": "Wall Street Journal",
-      "title": "Exclusivo | Propriedade em Palm Beach com potencial para demolição alcança o preço pedido de US$ 75 milhões",
-      "titleOriginal": "Exclusive | Potential Palm Beach Teardown Fetches Full $75 Million Asking Price",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJacVp6aVU5S2RqR2ptUmdLaWt1Uk9LeVNVeHhHNExuSVJOYzhUcGdyYmNyV0ZJVXpPczR4NzRnUG1zbEI4WV9kaU15dHZsUlVMLUZxWThiNE5vM2s4WDFCbnl2c0VSc3I1UHhNeDNwQS1hdnpFdnQzbUNJVl9PbDBNNkQtYko1bFBpM1Zjd1Bzdw?oc=5",
-      "publishedAt": "2026-12-02T13:49:11.000Z"
+      "source": "The Hill",
+      "title": "Sean Spicer diz que está \"farto\" dos republicanos da Câmara",
+      "titleOriginal": "Sean Spicer says he's 'fed up' with House Republicans",
+      "link": "https://thehill.com/homenews/house/6255154-sean-spicer-house-gop-infighting/",
+      "publishedAt": "2026-12-02T21:52:46.000Z"
     },
     {
       "source": "New York Times",
-      "title": "E-mails descrevem o encerramento da investigação de corrupção sobre Tom Homan, o czar da fronteira de Trump",
-      "titleOriginal": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar",
-      "link": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
-      "publishedAt": "2026-12-02T13:34:19.000Z"
+      "title": "7 conclusões dos argumentos da Suprema Corte sobre os fuzis do tipo AR-15",
+      "titleOriginal": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+      "link": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+      "publishedAt": "2026-12-02T21:52:33.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump liga para Schumer, sugerindo possíveis acordos no novo Congresso",
+      "titleOriginal": "Trump Calls Schumer, Hinting at Possible Deals in New Congress",
+      "link": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
+      "publishedAt": "2026-12-02T21:51:07.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Irã ataca navios e drones dos EUA em Ormuz enquanto Trump pondera o próximo passo",
+      "titleOriginal": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+      "link": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+      "publishedAt": "2026-12-02T21:42:18.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Thune pressiona colegas do Senado quanto à presença: \"Temos que estar aqui\"",
-      "titleOriginal": "Thune presses Senate colleagues on attendance: ‘We have to be here’",
-      "link": "https://thehill.com/homenews/senate/6253395-john-thune-donald-trump-gop-senate-attendance/",
-      "publishedAt": "2026-12-02T13:30:07.000Z"
+      "title": "Nancy Mace sobre o projeto de lei Epstein: \"As pessoas precisam ir para a p**** da prisão\"",
+      "titleOriginal": "Nancy Mace on Epstein bill: 'People need to go to f‑‑‑ing prison'",
+      "link": "https://thehill.com/homenews/house/6255121-mace-epstein-files-transparency-act/",
+      "publishedAt": "2026-12-02T21:40:58.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Democratas mostram-se indiferentes à disputa sobre a paralisação do financiamento da guerra contra o Irã",
+      "titleOriginal": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+      "link": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
+      "publishedAt": "2026-12-02T21:27:18.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Como impedir o aumento do arsenal nuclear da China: colocar o Golden Dome em discussão",
-      "titleOriginal": "How to stop China’s nuclear buildup: Put Golden Dome on the table",
-      "link": "https://thehill.com/opinion/international/6251701-china-nuclear-arsenal-buildup/",
-      "publishedAt": "2026-12-02T13:30:00.000Z"
+      "title": "Assista ao vivo: Johnson apresenta a cerimônia anual de iluminação da Árvore de Natal do Capitólio",
+      "titleOriginal": "Watch live: Johnson hosts annual Capitol Christmas Tree lighting ceremony",
+      "link": "https://thehill.com/homenews/house/6254774-watch-live-mike-johnson-us-capitol-christmas-tree-lighting-ceremony/",
+      "publishedAt": "2026-12-02T21:00:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Futuros dos EUA com resultados mistos, setor de tecnologia em queda, antes do depoimento do diretor jurídico da Nvidia perante o Congresso",
-      "titleOriginal": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
-      "publishedAt": "2026-12-02T13:13:00.000Z"
+      "source": "The Hill",
+      "title": "Jon Stewart critica os democratas por apoiarem Schumer: \"É. Que se d-a-m- todos eles.\"",
+      "titleOriginal": "Jon Stewart rips Democrats for backing Schumer: 'Yeah. F‑‑‑ ’em all'",
+      "link": "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/",
+      "publishedAt": "2026-12-02T20:50:34.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Projeto de lei sobre os arquivos de Epstein segue para Trump após ser aprovado pelo Congresso",
+      "titleOriginal": "Epstein Files Bill Heads to Trump After Clearing Congress",
+      "link": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
+      "publishedAt": "2026-12-02T20:31:16.000Z"
     },
     {
       "source": "Axios",
-      "title": "A reforma de Trump em Washington, D.C., pode ter menos limites",
-      "titleOriginal": "Trump's D.C. makeover could get fewer guardrails",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjZGcGM4bEc1a21zUnpVUGg5VkViaGhXdTliNF9hZ1doZ2o5QXcxVGg3M0VIYVRqZkpja3R1RFlSR1Q0N3AxZldhVlFpYm9iQjc0Sk92T095Y2hrNHptQTFHV0JlMS1MSXhmSVpXSWE5MllNR2ZwT2Ytb0VHYmJqdW8zN1VGenBzQkswQV9sQnkzTy1pV2hlRUhSSDlJUQ?oc=5",
-      "publishedAt": "2026-12-02T13:11:44.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Como as bebidas energéticas encontraram um mercado inexplorado de US$ 4 bilhões entre as mulheres",
-      "titleOriginal": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
-      "publishedAt": "2026-12-02T13:03:38.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "O Departamento de Justiça dos EUA aumenta o número de advogados à medida que os desafios relacionados à detenção de imigrantes se acumulam",
-      "titleOriginal": "DOJ surges lawyers as immigration detention challenges pile up",
-      "link": "https://thehill.com/newsletters/the-gavel/6252594-trump-immigration-habeas-petitions-doj/",
-      "publishedAt": "2026-12-02T13:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Por que Jared Kushner está elogiando Vladimir Putin por não lançar armas nucleares na Ucrânia?",
-      "titleOriginal": "Why is Jared Kushner praising Vladimir Putin for not launching nukes in Ukraine?",
-      "link": "https://thehill.com/opinion/international/6249035-reagan-appeasement-warns-kushner/",
-      "publishedAt": "2026-12-02T13:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump elogia a aprovação da reforma de licenciamento: \"Os investimentos vão chegar em peso\"",
-      "titleOriginal": "Trump praises permitting reform passage: 'Investment will pour in'",
-      "link": "https://thehill.com/homenews/administration/6253288-donald-trump-bipartisan-permitting-reform-bill-passage/",
-      "publishedAt": "2026-12-02T12:50:34.000Z"
+      "title": "Lutnick remarcou seu depoimento no Senado, que agora será realizado a portas fechadas",
+      "titleOriginal": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwUVRuWU5ra3ZveUo3LS1vQUtFbTBOMThYTUs2enNiVkdNd2R3VmNpUGlQZTE5SjR4bWFsa0xMZXJwaWNOOWI1U3lSSVQ1LWg2ZFpYTE1HNVBJR3c2ejQ5VWFCakRNMUZ0WS03UVpoSEl2Zw?oc=5",
+      "publishedAt": "2026-12-02T20:29:59.000Z"
     }
   ]
 }
