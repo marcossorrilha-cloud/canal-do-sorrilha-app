@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-04T09:10:14.148Z",
-  "slot": "2026-12-04-AM",
+  "updatedAt": "2026-12-04T17:59:39.706Z",
+  "slot": "2026-12-04-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "A pena de morte na Califórnia é inconstitucional, afirma o procurador-geral do estado",
-      "titleOriginal": "California’s death penalty is unconstitutional, state attorney general says",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXFIN1BhLXJBY0U2UHd6MnpLSloyTzhiNGtyc3NLM0VrTHl5TUJOeTJwNnRKNEpnWXdsbVdyR1RpazUtb19KQ1dlQTkwbGRxMlBfNm5LSjlxRlhzbFVpc2xGZWNCUm1CWlhWYlRUdjlRZDFPRUJnWVhVeTFiR0ZKZS00TVhEZnBsMDg3YWpVVFFtTGItVFluRVIzaUVPTklFQ0tNbk1saFZndXhJMWVMWUZmaExiVXJqT0s1blNvSERic0U?oc=5",
-      "source": "Washington Post",
-      "coverage": 2
+      "title": "Eisenkot, de Israel, volta aos trilhos na tentativa de derrubar Netanyahu após um breve obstáculo na coalizão",
+      "titleOriginal": "Israel's Eisenkot Back On Track In Bid To Oust Netanyahu After Brief Coalition Snag",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbk9GdUZVY2U2SGg2dlFTZHBoZ1lZN1hVZ0twdVFNWjFXR3F0NEVhMTI2cFZYdHExcmM1VWMzaEVmNkN5alNsRk5hODZ4eExpUWY1QTlldl84ZHM0cHpSd3lfdmc3OTA2aThQd1E4ZmZoWGYzNXRUS29GMWZoR3p4Qmo5OUJUVW9iMms0WG9CZHphem9DM1Y2QTNR0gGfAUFVX3lxTE9MXzU3bTN6bFc5QnNucEFDbVF2TDVsWU9uR1BRLW1YclUwTU9DMER3a3BsUE1fSXlPdDEydkFpVFBDa082d2tOVmY1T25ONkJjQjA3OWtMWFR4WUJUeTZUTXJLdHo1MTBMbXV1MndKRjFqZUV1ak5hNkJjLXVuNWdTUnlYZzZiS2l4WG9UOFhwZDdBQ3RwZjRWM2prZERwMA?oc=5",
+      "source": "HuffPost",
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Notícia: Chips da Nvidia usados para treinar satélite chinês vendido ao Irã e usado para atacar bases americanas",
-      "titleOriginal": "Report: Nvidia Chips Used to Train Chinese Satellite Sold to Iran and Used to Attack American Bases",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZUtfaDFqV1JadFFKQXNRenVFMWgxRnF6NC1lRU81TEFvbE5laVp2anVSYUxxUEQwaHUwQUM1NzhsVk9UQVFyNGdDakpLLWEyX2tYTm1uSXBMaHZNVVZsQmxWX3ktQThtbXhMQVdVdGZtWVl2WFFDMnlfT0szR29MTVBvY216Vm02OHF0dVhpWDhDQ3ZCSnEwcDBhMDlpLTh2MmxhN1ZqVWJZQ2c2WVdoVk00ZDFhREx0MnlMZkFyNENlZVNQU0ZiUVRwYUFPX3I3aHF0NTBJQXg?oc=5",
-      "source": "Breitbart",
+      "title": "Trump divulga \"Carta das 80 Estrelas\" histórica que apoia o pedido de orçamento de defesa de US$ 1,5 trilhão",
+      "titleOriginal": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlRDbFdaQXd3VkNaTUE2eXdySG9CY3RrUWlZUUt0UllmXzJiVDhCVUtFWHY0bkM5SkhsaEk4eUhWR213SXZwYjdiU3VmMmRWcGJQcXIxOGtUX1hDMUVvZlNfYS1nb0R0RnYxakRuTWV0NzBZLTN2YWNKcFAxSlg1U2NIRVJMZms5b1haRmc5dW0yc0o4QUY0alQ4OTMyVVI3UWtFR0ptSdIBrAFBVV95cUxQZUdHNVBuZVlQM25na2pmRjdIWk1xNFJxcXMwYVlPODZ0SW42R2EzR1JkNVlINFNVbHlMc3pLQXZhZEFDS0pxMlpub0VKVHY4dm9iZ1ZOcmgwaFRRSjVCS09SclhSNGp3XzMwZkllRjNKYWZGbXhVSUU3UEoxSkQyS2hCOTFBMER1eUROVTNFM0wwVEt2NjNjd0pPai1Jb0YxU1NmbWpibUhkNVpB?oc=5",
+      "source": "Fox News",
       "coverage": 3
     }
   ]
