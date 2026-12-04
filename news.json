@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-04T09:10:04.680Z",
+  "updatedAt": "2026-12-04T11:16:51.135Z",
   "count": 10,
   "items": [
     {
-      "source": "AP News",
-      "title": "Segundo juiz federal bloqueia o arco proposto por Trump, adicionando mais um obstáculo ao projeto controverso",
-      "titleOriginal": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEhTdXJiVFdJX2h6bzZBOU5VUVV5cHhLT0JKYXM1ZzlTbDIwYm0xbDByWkRmMkQtVnFjRVktaEdMSE5IeGVzZ3k3UVV6Sjd3enFKYUUzNkl3bk5pX3Y0eDFsSV8wazA4YjJMdHphdGJYMDhHTjlDU2xsOEh6MGM0d0dudXJsRC02NDNGTGc4dnVvRGNoTldsYm9xYw?oc=5",
-      "publishedAt": "2026-12-04T07:18:00.000Z"
+      "source": "The Hill",
+      "title": "Reunião com Huang provoca polêmica entre os líderes do Comitê de Inteligência da Câmara dos Deputados",
+      "titleOriginal": "Huang meeting kicks up storm between House Intel leaders",
+      "link": "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
+      "publishedAt": "2026-12-04T11:00:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Trump assina 63 indultos e comutações, inclusive para acusações relacionadas a drogas e violações da Lei do Ar Limpo",
-      "titleOriginal": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDJreVRuQTdBRXcyMWlyMWtTNjVud0lrUFlCTjZ0ekVPOVBQc0xjbXVPOU1DNVhReE5DT2VJM1NtblVjWmdzQzhwakM1VmFZbzV5R0dVUUdGaXN6MHNFZmRYWjRmUUloaGV1S1EyRlhWaTFmSlZOS1FnWWY5QnB4UEc4VDFtV0cwa05vWVY2X2ZYUXN4bllqempuMG00TDZGRGNzaFhrSTBPOFZ6S1ZR?oc=5",
-      "publishedAt": "2026-12-04T07:05:00.000Z"
+      "source": "The Hill",
+      "title": "Democratas divididos sobre a proibição de negociação de ações do Partido Republicano",
+      "titleOriginal": "Democrats split on GOP stock trading ban",
+      "link": "https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban/",
+      "publishedAt": "2026-12-04T11:00:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Resultados ao vivo das eleições para a Câmara dos Deputados dos EUA em Minnesota em 2026",
-      "titleOriginal": "Minnesota U.S. House Election Live Results 2026",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zNEtiRTVCWmNDaGhtSmNkMGtEMXhVbnN2MDJ1ZzF5N2FhRWtLZXBzdFVDOXFzMUJSTXRjWVVucDlfVFpBQ3lseVo5NjY2T3VFdWtqZFZWdEF1YnpwNml2ZjZrS1QzUGhTQmlfcjFRS0djeWh3LUJLM0ZR?oc=5",
-      "publishedAt": "2026-12-04T07:00:26.000Z"
+      "source": "The Hill",
+      "title": "A Geração Z está em desvantagem financeira. O próximo Congresso talvez possa ajudar",
+      "titleOriginal": "Gen Z is at a financial disadvantage. The next Congress might be able to help",
+      "link": "https://thehill.com/the-120/6258411-gen-z-economy-hurdles-congress/",
+      "publishedAt": "2026-12-04T11:00:00.000Z"
     },
     {
-      "source": "Axios",
-      "title": "Exclusivo: o representante eleito Wiener pede \"medidas muito rigorosas\" em relação à IA no novo Congresso",
-      "titleOriginal": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yelhiU0tEMV9LTEJpVFhDT2JSdVhDZWtUXzFodmg3TVVNbUg2VWVZN191Vm00eWZUWlJDdEFENFVtN3hzdjRQQ1dHdVRGSE9VMnFIWGdKdjhhZG9Gb0pHa2xfMUp6Ny11ZWc?oc=5",
-      "publishedAt": "2026-12-04T06:34:29.000Z"
+      "source": "The Hill",
+      "title": "Depois de Annie Andrews, a Carolina do Sul parece diferente para os candidatos democratas às primárias",
+      "titleOriginal": "After Annie Andrews, South Carolina looks different for Democratic primary candidates",
+      "link": "https://thehill.com/homenews/campaign/6258365-south-carolina-primary-shifting-dynamics/",
+      "publishedAt": "2026-12-04T11:00:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Edmundo González, amplamente reconhecido como o vencedor das eleições presidenciais da Venezuela, retorna do exílio",
-      "titleOriginal": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVWdtS2hQRThXUmcxUG1wWlhsc2FSWjh5aktidW5OVGRjcUtRTGhZUjBtMndudmowdkJDSTJLZnhzZTlJSEdmdEY0Y0tCMGkzclo5Ml9kS1E0WGpCaE9iSlQ0bFN5UUFDeW0ta29IdmZ2YWpEdW5abHpVMF9wa05nLW5ETjdIbkh2bUhiWDBoUmdQcHpJRHA0QlVZSF96ZlNjX1VjcEU5UW5xeXd1VWJNVEZpcVo3NXot?oc=5",
-      "publishedAt": "2026-12-04T05:55:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Ex-assessor de Trump, John Bolton, será condenado por enviar material confidencial a parentes",
-      "titleOriginal": "Ex-Trump adviser John Bolton to be sentenced for sending classified material to relatives",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVHB4VmRTYjlDYXRFeDNLVWRVRXV6c1VJcExpY3lpTy1FT0F4TFBSbE1QNldYZFNSY01KSmJTbXVXV2FhNkxFLW9uWW81US1fRE9qb3VOcFd3Y21pODFVWlBNSlFPeHdWSDRwVVZuWWNESmdrS2tySXFlQ1FQV19xdXVFb3VqUnVJY0V1R3pobXV6TTc3QlFfMFkyQThnZnVtNnFEQ3ZaNA?oc=5",
-      "publishedAt": "2026-12-04T05:03:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Trump vai ao Arizona para destacar os empregos ligados ao boom da IA após uma semana de manchetes negativas sobre a Nvidia",
-      "titleOriginal": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
-      "publishedAt": "2026-12-04T05:01:00.000Z"
+      "source": "The Hill",
+      "title": "Legisladores do Partido Republicano reavaliam o relacionamento com o presidente Trump, que está no fim do mandato",
+      "titleOriginal": "GOP lawmakers reevaluate relationship with lame-duck President Trump",
+      "link": "https://thehill.com/homenews/senate/6258368-senate-republican-opposition-trump/",
+      "publishedAt": "2026-12-04T11:00:00.000Z"
     },
     {
       "source": "Politico",
-      "title": "Gavin Newsom quer \"limites de velocidade\" para a IA. A Califórnia pode estabelecê-los?",
-      "titleOriginal": "Gavin Newsom wants ‘speed limits’ on AI. Can California set them?",
-      "link": "https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560",
-      "publishedAt": "2026-12-04T05:00:00.000Z"
+      "title": "A turbulência na liderança de um importante grupo político LGBTQ+",
+      "titleOriginal": "Inside the leadership turmoil at a top LGBTQ+ political group",
+      "link": "https://www.politico.com/news/2026/12/04/lgbtq-victory-fund-staff-leadership-01192892",
+      "publishedAt": "2026-12-04T10:55:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "A defesa de Trump à Nvidia faz com que seus aliados do Partido Republicano temam um impeachment em particular",
+      "titleOriginal": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GdnBkdE9Lb2ZkVXRtRG5LYkxKSHgyMmxGQjhfNGhVempldjJMYWJTc0xjOGFZQ29YVTc1NGZKaGtSUEVmSmFzUG9jeWlrdlRSdk1HRElvdXRkX3lZMEN0OTRUY3Q1WmZyZm5saDRXOEh2ZkxlX1RFdURR?oc=5",
+      "publishedAt": "2026-12-04T10:49:44.000Z"
+    },
+    {
+      "source": "Politico",
+      "title": "A sombra de Huang recai sobre Vance",
+      "titleOriginal": "Huang’s shadow falls on Vance",
+      "link": "https://www.politico.com/video/2026/12/04/huangs-shadow-falls-on-vance-2247134",
+      "publishedAt": "2026-12-04T10:45:00.000Z"
     },
     {
       "source": "New York Times",
-      "title": "O Super PAC de Trump gastou quase todo o seu dinheiro, US$ 471 milhões, nas derrotas das eleições de meio de mandato",
-      "titleOriginal": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-      "publishedAt": "2026-12-04T03:47:35.000Z"
+      "title": "Dinheiro sujo e truques sorrateiros estavam por toda parte nos últimos dias das eleições de meio de mandato",
+      "titleOriginal": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+      "publishedAt": "2026-12-04T10:04:00.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Comissão aprova campo de golfe de Trump e local do Jardim de Esculturas para os Parques do Potomac",
-      "titleOriginal": "Panel Advances Trump Golf Course and Sculpture Garden Site for Potomac Parks",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
-      "publishedAt": "2026-12-04T03:30:39.000Z"
+      "source": "Axios",
+      "title": "A \"vontade\" do Partido Republicano de destituir Lutnick aumenta no Senado",
+      "titleOriginal": "GOP \"hunger\" to remove Lutnick rises in the Senate",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yc08tT1pPZ0JuYnlVbXlxWUFxY2JvQm56WEpWX1RSa0Ezbk9WY1lLdlVrMmVRT21faXpaSDVFa0YtQ1dvR1BMSF9kc1dSWHZqRklLWGhRdGpNeUVGZFRWZllLNzBLQjlLMlM4STdrRFdUU05UM2dBSl9sa0pzZw?oc=5",
+      "publishedAt": "2026-12-04T10:02:40.000Z"
     }
   ]
 }
