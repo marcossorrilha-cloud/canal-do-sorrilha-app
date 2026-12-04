@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-04T17:59:29.926Z",
+  "updatedAt": "2026-12-04T19:54:09.594Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "A viagem oportuna de Trump ao país dos chips",
-      "titleOriginal": "Trump’s timely trip to chip country",
-      "link": "https://thehill.com/newsletters/1230-report/6259739-donald-trump-arizona-chip-factory-nvidia-fallout-jensen-huang-russia-ukraine-dc/",
-      "publishedAt": "2026-12-04T17:40:16.000Z"
+      "title": "Trump reage à sentença de Bolton, o \"canalha\": \"É isso que deveria acontecer\"",
+      "titleOriginal": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
+      "link": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+      "publishedAt": "2026-12-04T19:46:27.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Aviões lançam panfletos sobre Havana pedindo eleições livres; o presidente de Cuba condena a ação",
+      "titleOriginal": "Planes drop leaflets over Havana calling for free elections; Cuba's president condemns move",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNnU4eHhQdDFnSURqMWpQUWc2cjdGZjRhVjFkZlZSOE5fWFJNV3I2ZlJhb0F1QkpnVndJSUtOWDRkWlAxSHpUZXctbDdkUTBOaXFRZ3Q4Z0tDZTFqRFdGUTlSSjdKN2NFZHA2UU02RW1sRjRUdUZuMXF0WUthUm1OcUN0NFB3VG9CemFmRVIzdjZUSHRkb0E0?oc=5",
+      "publishedAt": "2026-12-04T19:46:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump apoia a pressão de Bagdá pelo controle estatal. O que acontece com Erbil?",
-      "titleOriginal": "Trump backs Baghdad's push for state control. What happens to Erbil?",
-      "link": "https://thehill.com/opinion/international/6258278-trump-supports-iraqi-centralization/",
-      "publishedAt": "2026-12-04T17:30:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "O Super PAC de Trump gastou quase todo o seu dinheiro, US$ 471 milhões, nas derrotas das eleições de meio de mandato",
-      "titleOriginal": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-      "publishedAt": "2026-12-04T17:29:55.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Vários policiais ficam feridos em tiroteio na região de Houston",
-      "titleOriginal": "Multiple officers injured in Houston-area shooting",
-      "link": "https://thehill.com/homenews/state-watch/6259728-multiple-officers-injured-in-texas-shooting/",
-      "publishedAt": "2026-12-04T17:29:03.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "A Safran concorda com um negócio de US$ 4 bilhões para comprar a Theon, fabricante de óculos de visão noturna",
-      "titleOriginal": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0pTbnFVamxNVTBoUUhRVWxPeGloZVFsNzJFWmdkeXplajVHdkpWMG1zM0hPR2Y5RWMxUU9YaUpZMUcxNzJiUHh4V21hZFZ0Zm85NXR6Z3M1THhXV01kMnpCNi1HZ2NWQlhsSy1ZMzgwdGwyUE1YZlFWclcwZi1wRFN4NUtvTDkzRmxOLWtGaVJNN090QTVmTWh2blRyZ2RMRDd5bzJPeEdKNHlSc1RPY296Q04?oc=5",
-      "publishedAt": "2026-12-04T17:20:11.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Trump defende Jensen Huang, da Nvidia, após audiência conturbada no Senado",
-      "titleOriginal": "Trump Defends Nvidia’s Jensen Huang After Rocky Senate Hearing",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHhsWTdLRHJmU2t2eVZwbDdReUJmWVFoSG1BSzdSUzF1Z0pUUEFjandGOXZ4YUlNQkFybFdBb2NnZ2xOZ0RISkZfT3FTSVJKak5pX2dFeHNvSWw5bGJodWNac1hJMTFuRjJzMmJ6N25qN1hKVWpwanZad0VaMG5MTjRROU1JNkVFaEFlY0lxdURxSW10X0lqVTlQSXJqMm1zVkZnZTZTYXpjUQ?oc=5",
-      "publishedAt": "2026-12-04T17:10:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump está destruindo as proteções para sobreviventes do tráfico: o Congresso deve agir",
-      "titleOriginal": "Trump is destroying protections for trafficking survivors: Congress must act",
-      "link": "https://thehill.com/opinion/congress-blog/6254598-trump-administration-human-trafficking-cuts/",
-      "publishedAt": "2026-12-04T17:00:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "O dia em que a imagem de Jensen Huang como o Mestre do Universo desmoronou no Capitólio",
-      "titleOriginal": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjhkaFVLMjhVN3lUSF9hUXd2RXhFa1cyT19MY0Y0MlNGZ0F0OVpBSThWLXAyVkNTQTM3M3l5SnROOVZnQThDMF9heDFJR0NEZkNPV2lBX3g1LWllank0M19oMGhTX2Fob0Z1bFp5Ukh0RUt2WTJLZ3ZMWDdmdFR2NGVwaDNQdHVzRW5Gc3hid192WC1Ial84emp4dldwb0RWV1ZFVHFQUXkzM1ZkektZc0g0Zw?oc=5",
-      "publishedAt": "2026-12-04T16:59:00.000Z"
+      "title": "Câmara dos Deputados realizará votação do projeto de lei sobre esportes universitários na próxima semana",
+      "titleOriginal": "House to hold college sports bill vote next week",
+      "link": "https://thehill.com/policy/sports-gaming/6260056-house-to-vote-pcsa-legislation/",
+      "publishedAt": "2026-12-04T19:37:26.000Z"
     },
     {
       "source": "Axios",
-      "title": "O que saber sobre a misteriosa explosão na cidade nuclear secreta da Rússia",
-      "titleOriginal": "What to know about the mysterious blast in Russia's secret nuclear city",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUGZkNk5SV19LQmtCSkU3b3dlMTF5SkhFUjVTUHdMSWpHZURJeUx1ckF5MHM2OEMtd29VVTFJem4yUWFQUzh6SXdGTEdTUVQxYVpxQ2pWd1FmOFRqdmNVVGRXbGhHVEhUYnM3emlmcjFPN2xhSm9HZ1JVUjZKdmhMMTNMd0NHTUk?oc=5",
-      "publishedAt": "2026-12-04T16:57:55.000Z"
+      "title": "Suprema Corte abre caminho para a primeira execução militar dos EUA em 65 anos",
+      "titleOriginal": "Supreme Court clears way for first U.S. military execution in 65 years",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONDAydWFxSWdmVEpTcldoZURwLUVLUVlMNi1lTnYtcklDQm92d015YkI0aWdLMUhvOTdTaDNFemNrVVJvek40RW8zRkFyU20yaVlrSFprSGpkWUdfN01iMl9oV29uOVhUUE9CQ2ZSZnBId0pWZXpneVFsSGJRVDRweFJ2QVU?oc=5",
+      "publishedAt": "2026-12-04T19:32:46.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Os democratas mantêm Schumer e Jeffries, mostrando a influência do centro",
+      "titleOriginal": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+      "publishedAt": "2026-12-04T19:30:52.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Assista ao vivo: Trump ajuda a iniciar a construção de uma fábrica de chips no Arizona",
+      "titleOriginal": "Watch live: Trump helps break ground on Arizona chip factory",
+      "link": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+      "publishedAt": "2026-12-04T19:09:19.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Trump vai ao Arizona para destacar os empregos relacionados ao boom da IA após uma semana de manchetes negativas sobre a Nvidia",
+      "titleOriginal": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
+      "publishedAt": "2026-12-04T19:03:00.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Explosão em instalação russa de pesquisa nuclear mata cinco pessoas",
-      "titleOriginal": "Explosion at Russian Nuclear-Research Facility Kills Five",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnFuNklsWmprbTRlQ1NEWHAtanU3UE81ZWtKWVNfeHNaZzBfN1MzckJKenQ4eF92WC1HRXhSMFpxZG5KaHVUdjJGYXlJam9HQW9senVlX0FCYzhWRHlkS3kwbnN4MWVjc3hDNkRYamxZVy1EdTdlbHVDekdYT1BfS3hoVDVFMzVsR2tEVkFzQzhVdmduSFRlTmc4V2tBU1pj?oc=5",
-      "publishedAt": "2026-12-04T16:53:00.000Z"
+      "title": "Governo Trump aumenta a pressão sobre a empresa contratada responsável pela paralisação nacional de voos",
+      "titleOriginal": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGRQbm90eXlVYUUzT1o0cFJsU1JKbnZ1TzNvYUlzeTBERF9CZ01Od0MwN1pweDZnbG1vRGlpcWRnYndnM1pJbUM4d1YyWDFDR01aN3hzbG5zd294OGJjcHJmYk5HLTFTWmI2cThmdThyak5STVRhM0dxalBwMUZLT2tsVml3OE04VmliZHpnVnQ4RWxpVlJtME1uMGhMVjBXYm45cTdUU0lLcGpOaGR2VHd5bElTQU5WUHdhak5LZGpkbzQ?oc=5",
+      "publishedAt": "2026-12-04T18:55:12.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusivo: o representante eleito Wiener pede \"medidas muito rigorosas\" em relação à IA no novo Congresso",
+      "titleOriginal": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yelhiU0tEMV9LTEJpVFhDT2JSdVhDZWtUXzFodmg3TVVNbUg2VWVZN191Vm00eWZUWlJDdEFENFVtN3hzdjRQQ1dHdVRGSE9VMnFIWGdKdjhhZG9Gb0pHa2xfMUp6Ny11ZWc?oc=5",
+      "publishedAt": "2026-12-04T18:45:26.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "John Bolton, crítico de Trump, passa seis meses atrás das grades",
+      "titleOriginal": "Trump critic John Bolton gets six months behind bars",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMVVtU0ZrWlNNRGtURzdSLVFLbGlFOURneUJDbEFSQW5oRWl3bmpfQ2VQcG9tc0tnb0JvdmVWQklIUi1hY2t2LWVSX2I2N3B1aUV0UE1fRnJnSDR2YlNIcVA5ZWR4eGQtNnFrVUxJVW1tdDJwV0ZZY29DbXYxRVJ4QTYxTmxnVnhHVUZxa2dURnhpUQ?oc=5",
+      "publishedAt": "2026-12-04T18:43:04.000Z"
     }
   ]
 }
