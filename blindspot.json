@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-05T09:06:03.548Z",
-  "slot": "2026-12-05-AM",
+  "updatedAt": "2026-12-05T18:00:31.946Z",
+  "slot": "2026-12-05-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Pentágono divulga poucos detalhes sobre a execução de Hasan por fuzilamento",
-      "titleOriginal": "Pentagon releases few details on Hasan execution by firing squad",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1FzblJyY29UdndzYkxObnJ4SmtrcW5UZUlZVzBxNHd5QS1fQ0hrbDZ0NkQ3Z0IycGpjRW14VWN0NXpTaVdwWlBRS1VhTmRzRUtvZmYyVFVkeEFXMm44YU8tNHJ0MVc3ZE9DZXR2YVVUbjNHbXQyUDY0X3BkbkhHOXhGRWhCcWNuS05oOHRTaW5BYzIzbDRPa0tnMFVrT3k0Xzl2ZXpwejVtVmdRS3ZhaUtnRmNIUy13WC1SbDI1NjM5d2Ju?oc=5",
+      "title": "O super PAC de Trump gastou centenas de milhões antes das perdas devastadoras do Partido Republicano",
+      "titleOriginal": "Trump’s super PAC exhausted hundreds of millions before devastating GOP losses",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmV1aWhObVNERWxkNTFNSHJVaDBfY2g4d0h4bXBKNWVocURBMTBoSEZ4VzlNaE9PeXoxSDNzbDhwNHl6ZWNSRFEydW10NU8ySUxTMFhuOFE1WFpHWmt3a1FxdUQwalNWQ2VkS3JKWWlISnBLdFRLM1NETkphQXFDekN2aFVPZ0lZZXhlLTFhVE9VWThUMVp6TTliZzMxYkV0RGQ4RE44YkNpRGhhbWtvTzlTMFQ4N2VV?oc=5",
       "source": "Washington Post",
-      "coverage": 2
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Supremo Tribunal do Oregon anula os requisitos de treinamento e testes de armas de fogo exigidos pelo governo",
-      "titleOriginal": "Oregon Supreme Court Strikes Down Government Mandated Firearms Training and Testing Requirements",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTTZkZXV6RHdDUElMN1dKeV8tdmxULXdBSzdzQldtRHJ1WUU3MFFva0tDVW90WmFBTEZqX1FuVGlkNkJGRlhlOUVuVEdNLWlmUmdWZ2JMbEIxWU94YTNSN09Lc2dxcTVYY1NzZW9lMjdBeGY5blhhWmEwdDFjVFVlbWhCOHdaVGNhaHVsM1M3YUs1MHdSSHVMdW5nQ0xheTZab1NYVFplVGh1cy1rc2dIeUtZOV9kc3lpVXFERDFoVjJoR0QwREJfUXBUU1ZSbldwaVNBSXBjekYzMWYtaFEybWNB?oc=5",
-      "source": "Breitbart",
-      "coverage": 3
+      "title": "Estudantes de Seattle gritam \"pedófilos\" enquanto protestam contra a lei dos esportes femininos — o que os adultos estão ensinando a eles?",
+      "titleOriginal": "Seattle students chant 'pedophiles' while protesting girls' sports law — what are adults teaching them?",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRnZPbk56djBhU3F3WVhGZE9UenVsZE95c3dSSjBoakxFU09uNUg5OEJXV2l4bXlnUW9mNUdpTG4xckdQY2NiTFQxeG41U1VnUnRSNjRPWmV3Mm8xenVVMklfbDdTTnhZRFdqOGU3VFV5Y0J0U0JUSE1hcWFEWE1kMFk3dWs5b1dUcFRhbXhka0Q4SUNfTkM3ZDh4N3VQNlUyNlFBQ1o0WWVONHJoTDBGbDc1eU5TaWhsVUFBaHVXekFEbjRN?oc=5",
+      "source": "Fox News",
+      "coverage": 4
     }
   ]
 }
