@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-05T09:05:54.047Z",
+  "updatedAt": "2026-12-05T11:11:59.016Z",
   "count": 10,
   "items": [
     {
-      "source": "Wall Street Journal",
-      "title": "Governo Trump aumenta a pressão sobre a empresa contratada responsável pela paralisação nacional de voos",
-      "titleOriginal": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdGRQbm90eXlVYUUzT1o0cFJsU1JKbnZ1TzNvYUlzeTBERF9CZ01Od0MwN1pweDZnbG1vRGlpcWRnYndnM1pJbUM4d1YyWDFDR01aN3hzbG5zd294OGJjcHJmYk5HLTFTWmI2cThmdThyak5STVRhM0dxalBwMUZLT2tsVml3OE04VmliZHpnVnQ4RWxpVlJtME1uMGhMVjBXYm45cTdUU0lLcGpOaGR2VHd5bElTQU5WUHdhak5LZGpkbzQ?oc=5",
-      "publishedAt": "2026-12-05T06:55:13.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Trump escolheu seu terceiro secretário de imprensa da Casa Branca",
-      "titleOriginal": "Trump has picked his third White House press secretary",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkE3N0w5MXlVZ0Q5ZTBxQjYyeHJHYmNrLUFMdnQxZkIxcUJtRmt4QUdWTVdncEg5LUVqcUxRcDJBcktfX3A0MFNqdFE3dnN6TTVabU1kaDNySU9oc25uVWtyZ29aS0ltMzhhZThnT0Q4czRsTFY0UTZ4aEtiQTYxeW5SMA?oc=5",
-      "publishedAt": "2026-12-05T04:49:48.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Como um senador do Partido Republicano fez com que Trump parasse de lutar contra moinhos de vento",
-      "titleOriginal": "How one GOP senator got Trump to stop tilting at windmills",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxRnQybHlpMnltb2dhWHZDSDZlUkxpa3F3RnN3Zk1wMjc5N2U3ZXBZODZQd19qMU1GT1JzeEswNWtSNXozNkNtYlUtYUxHZkpYQ0JMdVZNeGlhRFFXSWlLX0pnOFJlLW1ZX1pqbzFXZ2VqUXRZWHRsTkE3aGZXdw?oc=5",
-      "publishedAt": "2026-12-05T04:06:10.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Com a chegada do inverno, as inundações em Gaza aumentam os riscos à saúde das famílias que vivem em tendas",
-      "titleOriginal": "As winter arrives, flooding in Gaza increases health risks for families living in tents",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVgyb3NEZlRUaC1fbVpYMTFxd2pYQXJicFJIWms1cjNTNWtPMThaaENIWVM4QjlrYk5QbFF6RlpCdW40aUhQNHpBQkVUNVVraEZzVS1YVGxNRXZrbnMwY0xrM2pYdjBWNHhGOFBmakdKRS1sYml3OGMxQm5SanlHWGFCMlBUR01laEVubmpqYnEzWFUtUDRsbw?oc=5",
-      "publishedAt": "2026-12-05T04:02:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump sugere novo cargo no governo para o embaixador da ONU Mike Waltz",
-      "titleOriginal": "Trump hints at new administration role for UN Ambassador Mike Waltz",
-      "link": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
-      "publishedAt": "2026-12-05T03:34:35.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "A junta eleitoral de um condado de Ohio com votos desaparecidos certifica os resultados atualizados da disputa para a legislatura estadual",
-      "titleOriginal": "Election board in Ohio county with missing votes certifies updated results in state legislative race",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFdfajJkOWxCSEVlOWN0M1Y5V1dtTURvSHlQYXY0dFUzeTZnS0lxNFB2eGdhaXZoZ3lYb0tBdlhHMjVScGpuZFJPTnduQmZNbVd2NlBUNGRTNUc0UTkwWWVNUW5FbWM1dktoQ3hQU1hxczhOcUFBb25GNmliZnZOVzZzZExnMUhLV19GWm55Mlp2YzNFV1AzVDcwUkNYMTRnRzdmaElXMno?oc=5",
-      "publishedAt": "2026-12-05T03:33:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Trump destaca empregos ligados ao boom da IA no Arizona após uma semana de manchetes negativas sobre a Nvidia",
-      "titleOriginal": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
-      "publishedAt": "2026-12-05T03:18:00.000Z"
+      "source": "New York Times",
+      "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+      "titleOriginal": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+      "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+      "publishedAt": "2026-12-05T10:02:34.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Trump chama o custo político da guerra com o Irã de \"preço pequeno a se pagar\" e sugere uma guerra em grande escala",
-      "titleOriginal": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
-      "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-      "publishedAt": "2026-12-05T03:11:56.000Z"
+      "title": "Fact-Checking Trump’s Statements on A.I.",
+      "titleOriginal": "Fact-Checking Trump’s Statements on A.I.",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+      "publishedAt": "2026-12-05T10:02:30.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+      "titleOriginal": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
+      "publishedAt": "2026-12-05T10:01:59.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "The Americans Who Are Giving Up on Polarized Politics",
+      "titleOriginal": "The Americans Who Are Giving Up on Polarized Politics",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
+      "publishedAt": "2026-12-05T10:00:55.000Z"
     },
     {
       "source": "AP News",
-      "title": "Trump concede perdão póstumo à célebre cantora Billie Holiday por uma condenação federal por drogas",
-      "titleOriginal": "Trump grants posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlZlZlBEREtaa2tua0h6QzFDYndZcVVVcHl3NThMLU9wSlZobHZEZ0NKSWp4ZkFSVk5mMlNWanVhOGNndlFYel9SbFBCT084MlJjTktVamVRbUdYbFY3YWpzR1BaREdFcklfWDM5bklGZllneWVIVmdJcnpIRXBhblh4THhwS1RBV0dQS3N5ZXBQQQ?oc=5",
-      "publishedAt": "2026-12-05T02:33:00.000Z"
+      "title": "Minnesota U.S. House Election Live Results 2026",
+      "titleOriginal": "Minnesota U.S. House Election Live Results 2026",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zNEtiRTVCWmNDaGhtSmNkMGtEMXhVbnN2MDJ1ZzF5N2FhRWtLZXBzdFVDOXFzMUJSTXRjWVVucDlfVFpBQ3lseVo5NjY2T3VFdWtqZFZWdEF1YnpwNml2ZjZrS1QzUGhTQmlfcjFRS0djeWh3LUJLM0ZR?oc=5",
+      "publishedAt": "2026-12-05T07:42:39.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Trump renomeia floresta da Califórnia em homenagem a John Wayne",
-      "titleOriginal": "Trump Renames California Forest After John Wayne",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVW5CQnpQYmNOdkg1cXkyV2dmSTMwaUxUNnE3bGx5eWUwOFlPY2hXTmF2VUJNWnJlMHlQUXhqOEJEcmVTbDZsYjIxQ0RlX3hlT050dFphOEpmLVBlemthR0x0emJlSnR2NUtRZ2hZMzNXN0RibHFGWi04WVBUa0lmdWRxVkNET1YxZ2R4YWV3?oc=5",
-      "publishedAt": "2026-12-05T02:23:00.000Z"
+      "source": "Axios",
+      "title": "How one GOP senator got Trump to stop tilting at windmills",
+      "titleOriginal": "How one GOP senator got Trump to stop tilting at windmills",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxRnQybHlpMnltb2dhWHZDSDZlUkxpa3F3RnN3Zk1wMjc5N2U3ZXBZODZQd19qMU1GT1JzeEswNWtSNXozNkNtYlUtYUxHZkpYQ0JMdVZNeGlhRFFXSWlLX0pnOFJlLW1ZX1pqbzFXZ2VqUXRZWHRsTkE3aGZXdw?oc=5",
+      "publishedAt": "2026-12-05T07:06:45.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+      "titleOriginal": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5",
+      "publishedAt": "2026-12-05T06:42:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump picks his third White House press secretary this term",
+      "titleOriginal": "Trump picks his third White House press secretary this term",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkE3N0w5MXlVZ0Q5ZTBxQjYyeHJHYmNrLUFMdnQxZkIxcUJtRmt4QUdWTVdncEg5LUVqcUxRcDJBcktfX3A0MFNqdFE3dnN6TTVabU1kaDNySU9oc25uVWtyZ29aS0ltMzhhZThnT0Q4czRsTFY0UTZ4aEtiQTYxeW5SMA?oc=5",
+      "publishedAt": "2026-12-05T05:06:44.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
+      "titleOriginal": "Trump can proceed with Kennedy Center closure — but not its renaming",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xcTV1cTFwbHJxWlUyYU50UWNSUEI1RHdaQkU3bWU3UWttUGI3T194b1pHUXlZam5jdHd2NldiTHFrelhuWXk5TWxVX3pCbmtVQmpwbnhXSUd0Y2hqbXdqUFRveFFHQnpmWTV3Rk5nZk5ENnZXT1RyRFB3?oc=5",
+      "publishedAt": "2026-12-05T04:04:18.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents",
+      "titleOriginal": "As winter arrives, flooding in Gaza increases health risks for families living in tents",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVgyb3NEZlRUaC1fbVpYMTFxd2pYQXJicFJIWms1cjNTNWtPMThaaENIWVM4QjlrYk5QbFF6RlpCdW40aUhQNHpBQkVUNVVraEZzVS1YVGxNRXZrbnMwY0xrM2pYdjBWNHhGOFBmakdKRS1sYml3OGMxQm5SanlHWGFCMlBUR01laEVubmpqYnEzWFUtUDRsbw?oc=5",
+      "publishedAt": "2026-12-05T04:02:00.000Z"
     }
   ]
 }
