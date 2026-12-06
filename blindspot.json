@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-06T07:35:34.341Z",
-  "slot": "2026-12-06-AM",
+  "updatedAt": "2026-12-06T17:11:02.248Z",
+  "slot": "2026-12-06-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Diretor da CIA diz que a Rússia não vai encerrar a guerra na Ucrânia neste inverno e elogia a \"paciência estratégica\" de Trump em relação ao Irã",
-      "titleOriginal": "CIA Chief Says Russia Won't End Ukraine War This Winter, Touts Trump’s ‘Strategic Patience’ On Iran",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGZmNWFzb0xyQkRhN2l1WG43bmI2UGFDeFBFY2Z5OEpSNGxPd0NEbDNqR3JobWhkeTNTYk0yUmQ1TUo5dGhLRno2WFdxQmFYOHIzanBCUTdNN0t4ZEdfQWg0WWNuUVZwVVlTQW9FNVRaZmpzMDctbU5Cazl3U0Z2cGk3anZSVHlVXzFPZVBQUUvSAZYBQVVfeXFMT3huY09oaHVfUmQtNmRPUzVpX2JNR2JfaVpBR1BlQkZoRUNtODhWOFM5MW9CYzR2U3FjcHE4bDd1d1FFTHFySlBoREgxUGdGUGZjdEVHNG9IbHhrUkVGN1lwNDZrRENMSzhMd2kta0pVRHMzTlpROXpDZHVReHJvZC1TaWNzU3Qyc0lsX1EzWkV1aGdnYkt3?oc=5",
-      "source": "HuffPost",
-      "coverage": 5
+      "title": "O CEO da Nvidia disse que se encontrou com Alice Huang após a visita de Trump à China em maio",
+      "titleOriginal": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUo0RE1leDduZ19GWVlZenQ2VGpZaHI0dWk4ZXFVWVRLQ2dXZjBkaVpRUXBlTDJQVDYwNko2cUR4R1ZsZVdaWFVXdDNtcU5BbXRaRXIxS1V5azdiQnE1dVZaa1B1d210NDA5WlRJZzdnWjhpa0RBTWJENVN1SDF3a3ppVkNZMUZVUGc?oc=5",
+      "source": "New York Times",
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Estudantes de Seattle gritam \"pedófilos\" enquanto protestam contra a lei dos esportes femininos — o que os adultos estão ensinando a eles?",
-      "titleOriginal": "Seattle students chant 'pedophiles' while protesting girls' sports law — what are adults teaching them?",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRnZPbk56djBhU3F3WVhGZE9UenVsZE95c3dSSjBoakxFU09uNUg5OEJXV2l4bXlnUW9mNUdpTG4xckdQY2NiTFQxeG41U1VnUnRSNjRPWmV3Mm8xenVVMklfbDdTTnhZRFdqOGU3VFV5Y0J0U0JUSE1hcWFEWE1kMFk3dWs5b1dUcFRhbXhka0Q4SUNfTkM3ZDh4N3VQNlUyNlFBQ1o0WWVONHJoTDBGbDc1eU5TaWhsVUFBaHVXekFEbjRN?oc=5",
-      "source": "Fox News",
+      "title": "Ataque israelense mata comandante militar do Hamas e outras três pessoas em Gaza",
+      "titleOriginal": "Israeli strike kills Hamas military chief and three others in Gaza",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlM1VXRqd2NRX3RqMGRiZ20zODM2cFMySjA3eW82cnY0SWlnT09NM2JPbXQ1VVBRRGJKcVk3MFpSMnBPbU41UzhZMEo3Mnl2Sy0xMEwtdVJqWTJGUHVJdFJwRlE2QUN1T3ZyUzRVX19WMHFmS2YyOFpKZ0JPOU5wT0ZDdWZxVjQ4WnpJVFpDVTdtaDRKUnNZbVJDbHhwM2JzQlBN?oc=5",
+      "source": "Washington Examiner",
       "coverage": 3
     }
   ]
