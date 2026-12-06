@@ -1,20 +1,27 @@
 {
-  "updatedAt": "2026-12-06T00:06:12.967Z",
+  "updatedAt": "2026-12-06T01:14:36.926Z",
   "count": 10,
   "items": [
+    {
+      "source": "The Hill",
+      "title": "Militares dos EUA investigam se fogo amigo derrubou um F-16 perto do Irã",
+      "titleOriginal": "US military investigating if friendly fire downed F-16 near Iran",
+      "link": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
+      "publishedAt": "2026-12-06T01:12:58.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O Partido Republicano de Wisconsin destitui seu presidente após eleições de meio de mandato desastrosas",
+      "titleOriginal": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+      "publishedAt": "2026-12-06T00:56:38.000Z"
+    },
     {
       "source": "New York Times",
       "title": "Executivo de cassino e vendedor de armas militares entre os beneficiários dos recentes indultos de Trump",
       "titleOriginal": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
       "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
       "publishedAt": "2026-12-05T23:47:23.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Homem baleado pelo ICE em San Antonio está em estado crítico, mas estável, segundo grupo de direitos civis de hispânicos",
-      "titleOriginal": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
-      "publishedAt": "2026-12-05T23:42:00.000Z"
     },
     {
       "source": "The Hill",
@@ -32,21 +39,28 @@
     },
     {
       "source": "The Hill",
-      "title": "Talarico e Hinojosa se juntam a Cruz, Cornyn e Abbott no esforço para recuperar os custos da fronteira do Texas",
+      "title": "Talarico e Hinojosa se juntam a Cruz, Cornyn e Abbott na iniciativa para recuperar os custos da fronteira do Texas",
       "titleOriginal": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
       "link": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/",
       "publishedAt": "2026-12-05T21:09:50.000Z"
     },
     {
+      "source": "Wall Street Journal",
+      "title": "As 48 horas em que o futuro do Irã esteve em jogo",
+      "titleOriginal": "The 48 Hours When Iran’s Future Hung in the Balance",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcjBHb3ZyOVFvYnY4Z2xnM0NSWmJ2Z0JsV1JXU2xKa0VJbWpyaUxXQUNUVHE2T2VWa0hqZEZSRDgzc1RIWHJ0dlYwR3ZKY0lhRlUtYmwwNTZBVGpaR0E4NHY3R2hjbTZvYVlobUtnM2VLbko3am9WQ2hRbW5CZWdSUlFLQjgwdw?oc=5",
+      "publishedAt": "2026-12-05T20:31:57.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Newsom e Trump trocam provocações sobre a comutação de penas de morte na Califórnia",
+      "title": "Newsom e Trump trocam provocações sobre as comutações de penas de morte na Califórnia",
       "titleOriginal": "Newsom, Trump trade taunts over California death sentence commutations",
       "link": "https://thehill.com/homenews/administration/6261530-newsom-trump-death-row-clash/",
       "publishedAt": "2026-12-05T20:30:31.000Z"
     },
     {
       "source": "AP News",
-      "title": "Luigi Mangione diz que \"não é um herói\" e pede desculpas por matar o CEO da UnitedHealthcare",
+      "title": "Luigi Mangione diz que \"não é um herói\" e pede desculpas por ter matado o CEO da UnitedHealthcare",
       "titleOriginal": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ0FrRFFxOWlieE9sSFA2VTZxQUk1OGlRR1ZmeU5OQUM4SENNNHRHS3dGc1F3Y1pmUk9YX05hMmoyTkNwWlBYa1VTdEdYMlgxY0dmQVdsdmZ3VkVsOUZaaFM2aEJ0bXNiRGJId2RTTjNiRFJFQ3hWNUpGaFU5bXl5NVNNNERQd0dMQVp3Z1g2MG9qZTlBaXplWEZBTUo5b0VQR3NUTjRPdTUzNm1OYVdmTXJ6OA?oc=5",
       "publishedAt": "2026-12-05T20:05:00.000Z"
@@ -57,20 +71,6 @@
       "titleOriginal": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
       "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
       "publishedAt": "2026-12-05T19:43:37.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "O Irã afirma que a guerra com os EUA continua instável, enquanto os líderes no Fórum de Doha expressam sua frustração",
-      "titleOriginal": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-      "publishedAt": "2026-12-05T19:22:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Suprema Corte nega novamente o pedido de Hasan para adiar a execução",
-      "titleOriginal": "Supreme Court again denies Hasan's motion to delay execution",
-      "link": "https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay/",
-      "publishedAt": "2026-12-05T19:03:40.000Z"
     }
   ]
 }
