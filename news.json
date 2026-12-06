@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-06T01:14:36.926Z",
+  "updatedAt": "2026-12-06T07:35:23.929Z",
   "count": 10,
   "items": [
+    {
+      "source": "Wall Street Journal",
+      "title": "O procurador-geral da Califórnia diz que não vai defender a lei de pena de morte do estado",
+      "titleOriginal": "California’s Attorney General Says He Won’t Defend State’s Death Penalty Law",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaDA0UEs3alA3N1I3S2V5aXY0WGF5R0hEM2R6XzJDVjljakRGazFseHY2cDB1SHhuenNzNWhldVJhZWdyb1MxbW5GYkFBQU1xM1ZUUHdxcC13MnZTeTZqd1lTWk1fa0p6SkUxdmE0eDdwa1VkczhpWW1ZeGl0Z1h3SG10U2MyUk11VUhrVWd4WVhhUURYWmNMaWFZRlFfMGExVVpmMzVVYXF2dUtnRWZQd09BRWY?oc=5",
+      "publishedAt": "2026-12-06T06:51:26.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "O petróleo iraniano está passando pelo bloqueio dos EUA em Ormuz",
+      "titleOriginal": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3BEcjZlVDExaGJxWUdzWDRmdDZiN21iTXdVZXQxcjNVZUlrWXBTR2RpVHB3UW5wZFhDNC1ZTjdEQld6b094MkJ2aGFDbUZEZnd3VTBKNWt0cTFBbVlyWWU0emxZVUpFVTctXzZuQ0RhekdDZzYtRkw5NThvcC1ROHIxajdySDdXYkQzUkRFYlB3MEdJbG53ZjBNYXA3NFI5UV9yNXJOaVctUQ?oc=5",
+      "publishedAt": "2026-12-06T05:44:06.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "As urnas fecham na Gâmbia, onde os eleitores usam bolas de gude em vez de cédulas e o presidente Barrow busca um terceiro mandato",
+      "titleOriginal": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
+      "publishedAt": "2026-12-06T05:09:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Diretor da CIA confirma amplamente os vínculos de Alice Huang com a inteligência chinesa",
+      "titleOriginal": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
+      "publishedAt": "2026-12-06T02:41:51.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Diretor da CIA diz que a Rússia não vai encerrar a guerra na Ucrânia neste inverno e elogia a \"paciência estratégica\" de Trump em relação ao Irã",
+      "titleOriginal": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
+      "publishedAt": "2026-12-06T02:36:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Na Polônia, a guerra na Ucrânia parece mais próxima do que nunca",
+      "titleOriginal": "In Poland, the Ukraine War Feels Closer Than Ever Before",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
+      "publishedAt": "2026-12-06T01:31:01.000Z"
+    },
     {
       "source": "The Hill",
       "title": "Militares dos EUA investigam se fogo amigo derrubou um F-16 perto do Irã",
@@ -17,60 +59,18 @@
       "publishedAt": "2026-12-06T00:56:38.000Z"
     },
     {
+      "source": "Wall Street Journal",
+      "title": "O advogado com a tarefa nada invejável de investigar o que aconteceu na Nvidia",
+      "titleOriginal": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTVBSVJLaENaSDgtaGowSGYyU1NBRTg1Q19KTlFzWjRrNndSNFhZNngtQXNwaU5MemRGMl9YWlRVblF5eEpzSjVERXJId2xrQXE1WUFVSzJGc3pFQmhKU3lyTHp6U1dENldKV2tVRUlsblVHZjFuV0oyRV82VjlBbnNHZw?oc=5",
+      "publishedAt": "2026-12-06T00:19:00.000Z"
+    },
+    {
       "source": "New York Times",
-      "title": "Executivo de cassino e vendedor de armas militares entre os beneficiários dos recentes indultos de Trump",
+      "title": "Executivo de cassino e vendedor de armas militares estão entre os beneficiários dos recentes indultos de Trump",
       "titleOriginal": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
       "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
       "publishedAt": "2026-12-05T23:47:23.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Prévia dos programas de domingo: a saga de Huang continua enquanto o Congresso enfrenta o prazo para o financiamento",
-      "titleOriginal": "Sunday shows preview: Huang saga continues as Congress faces down funding deadline",
-      "link": "https://thehill.com/homenews/sunday-talk-shows/6261652-nvidia-ceo-huang-congress-hearing/",
-      "publishedAt": "2026-12-05T23:08:37.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Projeção de encolhimento da população dos EUA ligada às políticas de Trump gera alarme",
-      "titleOriginal": "Shrinking US population projection linked to Trump policies sparks alarm",
-      "link": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/",
-      "publishedAt": "2026-12-05T22:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Talarico e Hinojosa se juntam a Cruz, Cornyn e Abbott na iniciativa para recuperar os custos da fronteira do Texas",
-      "titleOriginal": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
-      "link": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/",
-      "publishedAt": "2026-12-05T21:09:50.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "As 48 horas em que o futuro do Irã esteve em jogo",
-      "titleOriginal": "The 48 Hours When Iran’s Future Hung in the Balance",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcjBHb3ZyOVFvYnY4Z2xnM0NSWmJ2Z0JsV1JXU2xKa0VJbWpyaUxXQUNUVHE2T2VWa0hqZEZSRDgzc1RIWHJ0dlYwR3ZKY0lhRlUtYmwwNTZBVGpaR0E4NHY3R2hjbTZvYVlobUtnM2VLbko3am9WQ2hRbW5CZWdSUlFLQjgwdw?oc=5",
-      "publishedAt": "2026-12-05T20:31:57.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Newsom e Trump trocam provocações sobre as comutações de penas de morte na Califórnia",
-      "titleOriginal": "Newsom, Trump trade taunts over California death sentence commutations",
-      "link": "https://thehill.com/homenews/administration/6261530-newsom-trump-death-row-clash/",
-      "publishedAt": "2026-12-05T20:30:31.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Luigi Mangione diz que \"não é um herói\" e pede desculpas por ter matado o CEO da UnitedHealthcare",
-      "titleOriginal": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ0FrRFFxOWlieE9sSFA2VTZxQUk1OGlRR1ZmeU5OQUM4SENNNHRHS3dGc1F3Y1pmUk9YX05hMmoyTkNwWlBYa1VTdEdYMlgxY0dmQVdsdmZ3VkVsOUZaaFM2aEJ0bXNiRGJId2RTTjNiRFJFQ3hWNUpGaFU5bXl5NVNNNERQd0dMQVp3Z1g2MG9qZTlBaXplWEZBTUo5b0VQR3NUTjRPdTUzNm1OYVdmTXJ6OA?oc=5",
-      "publishedAt": "2026-12-05T20:05:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Derrota na lei de energia obriga grupos ambientalistas a repensar suas estratégias",
-      "titleOriginal": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-      "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-      "publishedAt": "2026-12-05T19:43:37.000Z"
     }
   ]
 }
