@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T07:35:34.000Z",
+  "updatedAt": "2026-12-07T08:14:45.000Z",
   "source": "Split Ticket",
   "sourceUrl": "https://www.theargumentmag.com/p/split-ticket-2026-midterms-model",
-  "asOf": "06/12/2026",
-  "note": "Fonte: Split Ticket (modelo publicado no The Argument), leitura de 06/12/2026. Câmara e Senado mostram a chance de cada partido conquistar a maioria; nos estados, a probabilidade de vitória do candidato favorito. Modelo probabilístico com simulação de Monte Carlo.",
+  "asOf": "07/12/2026",
+  "note": "Fonte: Split Ticket (modelo publicado no The Argument), leitura de 07/12/2026. Câmara e Senado mostram a chance de cada partido conquistar a maioria; nos estados, a probabilidade de vitória do candidato favorito. Modelo probabilístico com simulação de Monte Carlo.",
   "house": {
     "dem": 92.4,
     "rep": 7.6

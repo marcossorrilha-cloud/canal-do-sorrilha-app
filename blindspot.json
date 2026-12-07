@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-06T17:11:02.248Z",
-  "slot": "2026-12-06-PM",
+  "updatedAt": "2026-12-07T08:14:44.887Z",
+  "slot": "2026-12-07-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "O CEO da Nvidia disse que se encontrou com Alice Huang após a visita de Trump à China em maio",
-      "titleOriginal": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUo0RE1leDduZ19GWVlZenQ2VGpZaHI0dWk4ZXFVWVRLQ2dXZjBkaVpRUXBlTDJQVDYwNko2cUR4R1ZsZVdaWFVXdDNtcU5BbXRaRXIxS1V5azdiQnE1dVZaa1B1d210NDA5WlRJZzdnWjhpa0RBTWJENVN1SDF3a3ppVkNZMUZVUGc?oc=5",
-      "source": "New York Times",
-      "coverage": 3
+      "title": "Líder democrata critica Trump por dar a Jensen Huang um \"atestado de saúde\" em meio a um escândalo",
+      "titleOriginal": "Top Democrat Slams Trump For Giving Jensen Huang A ‘Clean Bill Of Health’ Amid Scandal",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzFVazdpZEhKcDZoczJKOHNKVDZISzhtYzR6WmtCcHNZSXJaNkpSektYQUpPM3k1clBkTklVV25tNkRaNjdHMTRCVElBa0ZaV3RERTd2WFVHQWQxR1VEcFpGZ1M2SHFwQTNUaHV0eHRrb0x5MmdUQnotTGtCS2RhMXllcDNoMkY1Y3JfR1hJMVBFQW9Pb0Y3d3lmWTFEY09UNDY4QW1lNGFGVkp6VEVtY9IBmgFBVV95cUxONTRsYWlYOUl5U0RVQU9nd0tVTEJGS3RtTEV4MURucC1pb1cxOXdOLVZMRzR5SGFpVnk3bnBxc0N0WThOSzNlanBIVmIzLXdiTl9Eb0Y1aHl2alc2YmVoMzhLUjAzdWRmN3dBTllsRXAwTkM5c3Rtc1NhdWN3dV8tSmdQYXowVGRaZGtvUHFhX0g1c2xpMGpwTUR3?oc=5",
+      "source": "HuffPost",
+      "coverage": 4
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Ataque israelense mata comandante militar do Hamas e outras três pessoas em Gaza",
-      "titleOriginal": "Israeli strike kills Hamas military chief and three others in Gaza",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlM1VXRqd2NRX3RqMGRiZ20zODM2cFMySjA3eW82cnY0SWlnT09NM2JPbXQ1VVBRRGJKcVk3MFpSMnBPbU41UzhZMEo3Mnl2Sy0xMEwtdVJqWTJGUHVJdFJwRlE2QUN1T3ZyUzRVX19WMHFmS2YyOFpKZ0JPOU5wT0ZDdWZxVjQ4WnpJVFpDVTdtaDRKUnNZbVJDbHhwM2JzQlBN?oc=5",
+      "title": "O SNL zomba do depoimento de Jensen Huang no Senado na paródia \"It Wasn't Me\"",
+      "titleOriginal": "SNL mocks Jensen Huang’s Senate testimony in ‘It Wasn’t Me’ parody",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzJzb094TmNwVGJpbWV0YzdRMi1xSFBacHowLU1ZbkJTS3g2alNMdzAxTEs5TmZOWHEtTi1HMmpoT1dqenZtOUlOUnBhZmZEaHg1U181S25xRl9QcmZHdWRqMjZyOHRMM0d2WExCMnZYTDNFY3RURXhFUXBaaGpFMHBQeVdqcXZINGRoRHU2Um10TEVmdk5wdHlMellINnJfZVh3?oc=5",
       "source": "Washington Examiner",
       "coverage": 3
     }
