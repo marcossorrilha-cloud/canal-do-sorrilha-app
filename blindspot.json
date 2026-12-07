@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-07T08:14:44.887Z",
-  "slot": "2026-12-07-AM",
+  "updatedAt": "2026-12-07T21:56:35.319Z",
+  "slot": "2026-12-07-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Líder democrata critica Trump por dar a Jensen Huang um \"atestado de saúde\" em meio a um escândalo",
-      "titleOriginal": "Top Democrat Slams Trump For Giving Jensen Huang A ‘Clean Bill Of Health’ Amid Scandal",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzFVazdpZEhKcDZoczJKOHNKVDZISzhtYzR6WmtCcHNZSXJaNkpSektYQUpPM3k1clBkTklVV25tNkRaNjdHMTRCVElBa0ZaV3RERTd2WFVHQWQxR1VEcFpGZ1M2SHFwQTNUaHV0eHRrb0x5MmdUQnotTGtCS2RhMXllcDNoMkY1Y3JfR1hJMVBFQW9Pb0Y3d3lmWTFEY09UNDY4QW1lNGFGVkp6VEVtY9IBmgFBVV95cUxONTRsYWlYOUl5U0RVQU9nd0tVTEJGS3RtTEV4MURucC1pb1cxOXdOLVZMRzR5SGFpVnk3bnBxc0N0WThOSzNlanBIVmIzLXdiTl9Eb0Y1aHl2alc2YmVoMzhLUjAzdWRmN3dBTllsRXAwTkM5c3Rtc1NhdWN3dV8tSmdQYXowVGRaZGtvUHFhX0g1c2xpMGpwTUR3?oc=5",
+      "title": "O governo Trump cita nova lei de licenciamento no caso do campo de golfe",
+      "titleOriginal": "Trump Administration Cites New Permitting Law In Golf Course Case",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0ZqU19fVWtob3VQb3oyeVU2U3lUdkp0OVRKbWNjZFVqQXNsVFd4NUV1ZEFHajBQX2JIbld1REdXUF96RkZwbUFYeW1UZDdWYkRJNGRjbmlfaVRhRGxSbFRKR1ZfM2x6NlFoWHlmLXV4d3JCSW85bHpIV1FGRmFfLThQYmt5NVp2ZVNsTHl6cElBbXdyWHhhclEwZkxRRXl2REJRM2xUTmZsaGFiMHFmY0NoMHpmczRYUmhjSHNSMTHSAcYBQVVfeXFMT0tfc3Zpejd1dmcxNWVaQVNzb2E5d2pmNFpsZjR5aTJyT0E1aGMxNW8tTE05R1ZkcHJKeV9SMDktNFR6NzZnZVNLc1ZRMHNRTlJFVHpLd2NTWm5pOHBlZXN5M1VEZnF3WDA3cW9uczVpUDJsWFo3UDN5VTFqd1g0OGxXVE44YlFzdENlT2NxZVJwX2VTN0txd3g0cl9uTFkwVC1kUkdmQnZkb1hmTmg0ZngxVjVuWWRXaFQwcXEwa3FqX0pXZzFB?oc=5",
       "source": "HuffPost",
-      "coverage": 4
+      "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "O SNL zomba do depoimento de Jensen Huang no Senado na paródia \"It Wasn't Me\"",
-      "titleOriginal": "SNL mocks Jensen Huang’s Senate testimony in ‘It Wasn’t Me’ parody",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzJzb094TmNwVGJpbWV0YzdRMi1xSFBacHowLU1ZbkJTS3g2alNMdzAxTEs5TmZOWHEtTi1HMmpoT1dqenZtOUlOUnBhZmZEaHg1U181S25xRl9QcmZHdWRqMjZyOHRMM0d2WExCMnZYTDNFY3RURXhFUXBaaGpFMHBQeVdqcXZINGRoRHU2Um10TEVmdk5wdHlMellINnJfZVh3?oc=5",
-      "source": "Washington Examiner",
-      "coverage": 3
+      "title": "O acordo de Trump com o Departamento de Justiça dos EUA sobre caixas dois segue o precedente de Obama",
+      "titleOriginal": "Trump’s DOJ Settlement Slush Funds Follow Obama’s Precedent",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRE9WeXQyQWx2aVV4YW5yQ3VJNzhiSTNDaXlBX0xsNlhtaWhXZHAzeWRjZ0NWcVUyOXRnVWJOMkdGeEszb0hDeDNsSnBuaEtQY2pGU0FsSkpzWGg4bWhOM0NIZUdRMEx2TzNkZlZkZFAyX05UeVdrM01qWHRXcU15UGgzaU9qamJ4UG1mdjh4VU40aU9vUlhHVEJSb3g4NHdCWWQ2bVYwal8?oc=5",
+      "source": "National Review",
+      "coverage": 2
     }
   ]
 }
