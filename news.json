@@ -1,7 +1,42 @@
 {
-  "updatedAt": "2026-12-06T23:23:47.642Z",
+  "updatedAt": "2026-12-07T00:39:30.089Z",
   "count": 10,
   "items": [
+    {
+      "source": "The Hill",
+      "title": "Trump culpa o Fed pelo mercado imobiliário \"morto\" e exige um grande corte imediato nas taxas de juros",
+      "titleOriginal": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
+      "link": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
+      "publishedAt": "2026-12-07T00:33:38.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O governo Trump usou US$ 300 milhões do acordo com o TikTok para financiar a reforma de Washington, D.C.",
+      "titleOriginal": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+      "publishedAt": "2026-12-07T00:32:20.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Capito prevê que Schumer \"vai se destacar\"",
+      "titleOriginal": "Capito predicts Schumer will 'go out big'",
+      "link": "https://thehill.com/homenews/senate/6262609-capito-schumer-retirement-prediction/",
+      "publishedAt": "2026-12-07T00:10:44.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Na Polônia, a guerra na Ucrânia parece mais próxima do que nunca",
+      "titleOriginal": "In Poland, the Ukraine War Feels Closer Than Ever Before",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVVPcnZoaXUxY0VtT20xeWJseU9TTzFIWWlHd085c1gxa3RwQktUd0U2b0hKTzFLSVVCbzBGOWFUX05vM3N0NEQ4NnNTN0lrM1l6eXpZT0lmZHU0R1QtY3o0Y1dzcl9kTzN0T01sWUp6ZU5xeGJHdS1IbWlTZVFhS09rRFMteERjQ21JbHpiNmFfZVlUMkYzdVZQVFBjUQ?oc=5",
+      "publishedAt": "2026-12-06T23:41:14.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Militares dos EUA imobilizam petroleiro que tentava romper o bloqueio naval do Irã no Golfo de Omã",
+      "titleOriginal": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+      "link": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/",
+      "publishedAt": "2026-12-06T23:22:19.000Z"
+    },
     {
       "source": "Axios",
       "title": "Por que as primárias presidenciais do Partido Republicano são uma \"bola ao alto\"",
@@ -17,8 +52,15 @@
       "publishedAt": "2026-12-06T22:42:54.000Z"
     },
     {
+      "source": "New York Times",
+      "title": "O senador Chuck Schumer anuncia seu plano de aposentadoria: o que você precisa saber",
+      "titleOriginal": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+      "publishedAt": "2026-12-06T22:42:13.000Z"
+    },
+    {
       "source": "Axios",
-      "title": "O candidato presidencial mais sedento de 2028: Ro Khanna",
+      "title": "O candidato presidencial mais promissor de 2028: Ro Khanna",
       "titleOriginal": "2028's thirstiest presidential prospect: Ro Khanna",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCczFjZU81cEtOSEVINzQ1M3gyXzVWcl96WktXYlphRTJmVlIwRzk3SnBfZXFvMjRIS2NfdlpwVmFXYUxqZ3NzYTktUy1TckVLck5TYVBZc0NQNUF5TTZpSnJsYWxRempvZVRkVkN1ZWtQTDlaNEE?oc=5",
       "publishedAt": "2026-12-06T22:33:31.000Z"
@@ -29,48 +71,6 @@
       "titleOriginal": "This week on the Hill: Lawmakers race to meet government funding deadline",
       "link": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/",
       "publishedAt": "2026-12-06T22:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Rubio se alinha discretamente aos falcões da China enquanto o escândalo da Nvidia divide o mundo de Trump",
-      "titleOriginal": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
-      "link": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/",
-      "publishedAt": "2026-12-06T22:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Scott quer \"tornar Nova York republicana\" após a aposentadoria de Schumer",
-      "titleOriginal": "Scott wants to 'turn New York red' after Schumer retirement",
-      "link": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/",
-      "publishedAt": "2026-12-06T21:59:17.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Zelensky questiona exclusão do G20: \"Quem manda, Trump ou Putin?\"",
-      "titleOriginal": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
-      "link": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
-      "publishedAt": "2026-12-06T21:23:32.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Opinião | A queda das criptomoedas na era Trump",
-      "titleOriginal": "Opinion | The Trump Crypto Crash",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
-      "publishedAt": "2026-12-06T21:16:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Warner elogia Schumer: \"Eu não poderia querer menos este trabalho do que um tiro na cabeça\"",
-      "titleOriginal": "Warner commends Schumer: 'I could no more want this job than a hole in the head'",
-      "link": "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/",
-      "publishedAt": "2026-12-06T21:03:40.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Forças militares dos EUA atacam petroleiro que tentava fugir do bloqueio aos portos iranianos e outras notícias do Oriente Médio",
-      "titleOriginal": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMER0aDNuNXNTdG1FSVpRUmNwcnhKMDBfT05fVmNCbzdwZEJGVDM0aWNlOWN5TTVTOVlheXhzZ1FjNHhTSmFheW5VU1BUd2pXS0Q5UUNXV0ZnNHpzbTN6VHRjeVhYOWZNTjZYQkZkR0x1NXQtQXdiOFpfQmlSeUx0QVBQclVNeS1YTi02MXJ3QVZTNVZFckFZTklvX2xfUlNZeWc?oc=5",
-      "publishedAt": "2026-12-06T20:49:00.000Z"
     }
   ]
 }
