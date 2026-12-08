@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-08T20:28:29.057Z",
+  "updatedAt": "2026-12-08T20:52:34.651Z",
   "count": 10,
   "items": [
+    {
+      "source": "The Hill",
+      "title": "Obama relembra o aviso de Musk sobre a IA em 2015",
+      "titleOriginal": "Obama recounts 2015 warning from Musk on AI",
+      "link": "https://thehill.com/policy/technology/6266903-obama-remembers-musk-ai-warning/",
+      "publishedAt": "2026-12-08T20:42:24.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Um terço de tudo agora é feito na China. É um grande problema para todos os outros.",
+      "titleOriginal": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZjBqeE1uLXJVeDBJZmJmWDQ3M2NGZGtWeTNaLWpBcFpMWmI1RmtKMDc3MXlWS0d4bTF2c1FuNmpZcUcwNzBfUU9HU3hIUzJUcURFNHJFWVhYc2tCN0YxbWVvOVlROXM4QjBDS3V0ZVhuTW5YazAzaTBxSXVwdk5fd1RR?oc=5",
+      "publishedAt": "2026-12-08T20:31:53.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Os democratas que estão chegando mostram sua força no Congresso, exigindo mudanças",
+      "titleOriginal": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
+      "publishedAt": "2026-12-08T20:30:45.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Suprema Corte discute leis do Arizona de comprovação de cidadania e exclusão de eleitores",
+      "titleOriginal": "Supreme Court wrestles with Arizona proof-of-citizenship, voter purge laws",
+      "link": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/",
+      "publishedAt": "2026-12-08T20:28:34.000Z"
+    },
     {
       "source": "The Hill",
       "title": "A biblioteca presidencial de Biden ficará no prédio da Biblioteca Pública de Wilmington",
@@ -17,6 +45,13 @@
       "publishedAt": "2026-12-08T20:23:00.000Z"
     },
     {
+      "source": "The Hill",
+      "title": "Cramer diz que Ocasio-Cortez foi \"inteligente\" ao optar por concorrer ao Senado: \"Ela é uma política talentosa\"",
+      "titleOriginal": "Cramer says Ocasio-Cortez is ‘smart’ for choosing Senate bid: ‘She’s a talented politician’",
+      "link": "https://thehill.com/homenews/senate/6266904-ocasiocortez-senate-run-2028/",
+      "publishedAt": "2026-12-08T20:21:53.000Z"
+    },
+    {
       "source": "New York Times",
       "title": "AOC é popular entre os democratas. Como ela se sairia em uma disputa estadual?",
       "titleOriginal": "AOC Is Popular Among Democrats. How Might She Poll in a Statewide Race?",
@@ -24,53 +59,18 @@
       "publishedAt": "2026-12-08T20:21:03.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Ocasio-Cortez anuncia campanha para o Senado em 2028 para substituir Schumer, desistindo de uma candidatura presidencial",
-      "titleOriginal": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-      "publishedAt": "2026-12-08T20:08:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Vance desafia a mentalidade de \"se virar sozinho\" do Partido Republicano em novo artigo de opinião",
-      "titleOriginal": "Vance challenges GOP’s ‘bootstraps’ mentality in new op-ed",
-      "link": "https://thehill.com/homenews/administration/6266789-jd-vance-wsj-op-ed-economic-populism-message/",
-      "publishedAt": "2026-12-08T19:56:06.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Paul afirma que o governo Trump está \"agindo de forma inconstitucional\" na guerra com o Irã",
-      "titleOriginal": "Paul claims Trump administration is 'acting in an unconstitutional fashion' on Iran war",
-      "link": "https://thehill.com/homenews/senate/6266613-rand-paul-iran-war-unconstitutional/",
-      "publishedAt": "2026-12-08T19:55:53.000Z"
-    },
-    {
       "source": "New York Times",
-      "title": "Steven Cheung, diretor de comunicações de Trump, deixará a Casa Branca",
-      "titleOriginal": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
-      "publishedAt": "2026-12-08T19:53:17.000Z"
+      "title": "AOC tomou sua decisão de alto risco sobre o Senado depois de compartilhar suas reflexões nas redes sociais",
+      "titleOriginal": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+      "publishedAt": "2026-12-08T20:12:15.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "O Caucus Progressista da Câmara se posiciona contra o projeto de lei sobre esportes universitários",
-      "titleOriginal": "House Progressive Caucus comes out against college sports bill",
-      "link": "https://thehill.com/policy/sports-gaming/6266748-house-progressives-oppose-pcsa/",
-      "publishedAt": "2026-12-08T19:44:46.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Emanuel anuncia livro em meio a especulações sobre a Casa Branca em 2028",
-      "titleOriginal": "Emanuel announces book amid 2028 White House speculation",
-      "link": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
-      "publishedAt": "2026-12-08T19:42:35.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Dana White ligou para Obama para se desculpar pelo insulto à luta do UFC na Casa Branca",
-      "titleOriginal": "Dana White called Obama to apologize for UFC White House fight insult",
-      "link": "https://thehill.com/homenews/media/6266694-dana-white-ufc-obama-apology/",
-      "publishedAt": "2026-12-08T19:27:32.000Z"
+      "source": "AP News",
+      "title": "A Polícia de Nova York e a Guarda Nacional aumentam a presença no metrô após ataque fatal a chef chinês",
+      "titleOriginal": "NYPD and National Guard increase subway presence following fatal attack on Chinese chef",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHg1N3ZNcE5XSzNBVTgzclNwVFVZVHVvWHl1V1NZdDd4SFdKeDBydDNIRHJyTFYwWmN4aTJSMjFlc1AtcjJoaTdBNG15SWxobXAzV2ZyazZLbWpHaFlzVlZPbzZqVWlJT0JCMGozYjcycnZGQ041cXpRQkdJeWIxYzVOWVliMFdybTRhQVc4cGdrQUNBbmVDcU5mOENmNHhQbGF2MEhvMy0?oc=5",
+      "publishedAt": "2026-12-08T20:12:00.000Z"
     }
   ]
 }
