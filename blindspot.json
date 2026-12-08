@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-08T07:43:51.401Z",
-  "slot": "2026-12-08-AM",
+  "updatedAt": "2026-12-08T20:28:38.310Z",
+  "slot": "2026-12-08-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Vietnã anuncia nova Trump Tower de 86 andares em Hanói",
-      "titleOriginal": "Vietnam announces new 86-story Trump Tower in Hanoi",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHdsT01hWUtfdENFVGxtZlF2Z3NhdnFZVVlPNDRmN0RpaVRaTjUzTzFydkJEV1lDNmRab3BkRUs0MDVIZTQ3T25SWTBBNXBUdktqVFBsV1pVQVd2el9TTlBRdmFYUTAyQ1dqMHJScE1TZGQzalR1Q3RkYlZXSzZmMldoU3NGeGotdzYwRURUSTA4VnZjVFdwc01JNWhVdw?oc=5",
-      "source": "Washington Post",
-      "coverage": 2
+      "title": "Vietnã revela planos para a Trump Tower em meio a negociações comerciais de alto risco com os EUA",
+      "titleOriginal": "Vietnam unveils plans for Trump Tower amid high-stakes trade negotiations with US",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPR1J5VzF0RGo0bGlyR3dZNDhibUd6X1oydENLRUdCTzJLZ1oyRWRsU1l3VlNyWlBzMU56T0NfTjJwMGJvWC1rU2FhX0JGSTdEUUVyZE55YVQ4MGkyb1FoUFNMbk1PN1BDVE8ycTRjZnY2WmJRNENqWlB0U1NmMldrSFBES0thaG1Qa1ZqOFU2eTFTUHpTQnFUVnF5ZHRjX01pUGk3SlZfek8wWVJLY1Z5dVZWT0NJM0d0M29oREhZSE5VNUF2WHZqS01iM2VEckJ2S013cGlBZmJlOTJyZGlPUFBpUVRCQmhQNkY1eDFYWl9ERDA?oc=5",
+      "source": "CNN",
+      "coverage": 4
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Suspeito de assassinato de chefe de polícia é um imigrante ilegal, afirma DHS",
-      "titleOriginal": "Suspect In Killing Of Police Chief Is An Illegal Immigrant, DHS Says",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3c3ckdoTlBEaE9uN0JSb1RYVXdMelFxNjR3ZzljNEgzZTRnaG9tSW13V3FtRDhKaVlJMm5tUWN3ZVhuZ0RxVW80Z1VxbDRLMmNWRFQ3ZDhUNGdTVFVOdEtCY0VmM21QZEJUZEg5UzdHNldpbjdNaWhWcHFXRHZvZmdRUDFZZW5Ib1BrLUNSckZqZElaVFFrX09OTkNodkk?oc=5",
-      "source": "Daily Wire",
-      "coverage": 3
+      "title": "AOC confirma que vai concorrer ao Senado dos EUA em 2028",
+      "titleOriginal": "AOC Confirms She Is Running for the U.S. Senate in 2028",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHZFY09VREk5Yk5LTjZwR2s5N05DTjVHRGkxaWUtdE5ac21uQ1FZSkNuMkhYMWRsVUloR0VqQzJlbWhtbTdpUTFOSnJBdGI2bDV3Y2tVMHBuck03dkxDNUJmNmJQWUJGNFN4ZEJJZlIwVjFoeGw2azBpQXZyV1ZwUlowRlVYYmdDYmlxZWE3ODBqT2x1MklvZV9CNm1Qam91M3JN?oc=5",
+      "source": "Breitbart",
+      "coverage": 4
     }
   ]
 }
