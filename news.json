@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-09T05:47:14.780Z",
+  "updatedAt": "2026-12-09T06:09:10.470Z",
   "count": 10,
   "items": [
     {
       "source": "Wall Street Journal",
-      "title": "Ele investiu milhões em um resort de luxo na Venezuela. Agora, está atolado em processos judiciais.",
+      "title": "Ele investiu milhões em um resort de luxo na Venezuela. Agora está atolado em processos judiciais.",
       "titleOriginal": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVHY2aW0yNkFMRldJcmtGSGJ2SVRnSkVNVnNSdWg1aHJqTlRXSU16ZTZwQjY3TXBGZTNlYnozb2U1RmVTekpKcENfZFJ5bDVsTHYxYzd6TnJDOEMwRnoxVllFMkd3SUE5M3JBRm9lc1Myek9VdUFHWUlMelFWSjg2WS1UUmllY2hoYk1kMzdpdlpEb0p4Z1J0ZG1IdWlIZ3p3STh0Y0FDdVVTd1JFWnpEY3pQSTcxVFJ2MmYw?oc=5",
-      "publishedAt": "2026-12-09T04:30:46.000Z"
+      "publishedAt": "2026-12-09T06:00:46.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Senado divulga texto de projeto de lei para evitar paralisação",
+      "titleOriginal": "Senate unveils text of bill to avert shutdown",
+      "link": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/",
+      "publishedAt": "2026-12-09T04:33:58.000Z"
     },
     {
       "source": "The Hill",
@@ -49,11 +56,11 @@
       "title": "Preços do ouro caem antes da decisão do Fed",
       "titleOriginal": "Gold Prices Fall Ahead of Fed Decision",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1VLQ1k2bHo1bU53ck4xU0tLYmZqMFpiNlRQM1BGMWVjcjlyNG1Tcm02cVhJRHNHYTlrUjV4Z2tDMTZCc1lQTFZJckg4SWhULWNfM3Fqc0trMjNaX2dDQzFzYWI1bWJUTVZEeWIyWlNtTU9JUlhYc3g5R0R4anNrNmMxOE1qN1FsQTlxemp3?oc=5",
-      "publishedAt": "2026-12-09T02:19:08.000Z"
+      "publishedAt": "2026-12-09T02:18:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "A disposição para mudar o nome do Pentágono para \"Departamento de Guerra\" está faltando na NDAA",
+      "title": "A disposição para mudar o nome do Pentágono para \"Departamento de Guerra\" não consta na NDAA",
       "titleOriginal": "Provision to change Pentagon name to ‘Department of War’ missing in NDAA",
       "link": "https://thehill.com/homenews/house/6267631-gop-defense-bill-war-department-renaming/",
       "publishedAt": "2026-12-09T02:04:06.000Z"
@@ -64,13 +71,6 @@
       "titleOriginal": "How AOC Decided to Run for Senate Instead of for President",
       "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
       "publishedAt": "2026-12-09T02:04:06.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Promotores revogam intimações de testemunhas-chave no caso de grande conspiração de Trump",
-      "titleOriginal": "Prosecutors Rescind Subpoenas to Key Witnesses in Trump Grand Conspiracy Case",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
-      "publishedAt": "2026-12-09T01:30:41.000Z"
     }
   ]
 }
