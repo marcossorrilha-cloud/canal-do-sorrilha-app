@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-11T03:29:36.879Z",
+  "updatedAt": "2026-12-11T04:45:26.994Z",
   "count": 10,
   "items": [
     {
-      "source": "AP News",
-      "title": "O pedido de desculpas do CEO da Nvidia, Jensen Huang, faz pouco para acalmar a ira crescente no Capitólio",
-      "titleOriginal": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
-      "publishedAt": "2026-12-11T03:07:00.000Z"
+      "source": "The Hill",
+      "title": "Representante do Partido Republicano: \"Todos os americanos deveriam estar preocupados\" com o escândalo da Nvidia de Huang",
+      "titleOriginal": "GOP rep: 'Every American should be concerned' Huang's Nvidia scandal",
+      "link": "https://thehill.com/homenews/house/6273770-nvidia-ceo-chip-scandal/",
+      "publishedAt": "2026-12-11T03:59:29.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A saída de Netanyahu pode amenizar parte da irritação com Israel em Washington",
+      "titleOriginal": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+      "publishedAt": "2026-12-11T03:33:54.000Z"
     },
     {
       "source": "The Hill",
@@ -17,11 +24,11 @@
       "publishedAt": "2026-12-11T03:06:39.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "A saída de Netanyahu pode amenizar parte da ira contra Israel em Washington",
-      "titleOriginal": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
-      "publishedAt": "2026-12-11T02:32:20.000Z"
+      "source": "Wall Street Journal",
+      "title": "A guerra da China contra as mercadorias falsificadas dá uma reviravolta: agora ela persegue quem as expõe",
+      "titleOriginal": "China’s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3Z1Q1JxV1RBTnpUS3BGMzByaDdRQ2NKLVJZYXR2dTRsV18tZHpUVDkyMGtGd3o2LTBBM0RHLWV1SWZJVzFIS3pjOTJ2emIteHp6Y0NVUXYwRWdGTXBwSEFGanZFRDhPM2xvWnRrTjQ3dFNJY0IzRFg4cm1RMEZuc2U4ODNxZGdpMVBWeGZUallybmx4SHFROWRoQTRvX2VBem84UXpZZWRET1BBS3JQV2pR?oc=5",
+      "publishedAt": "2026-12-11T03:00:00.000Z"
     },
     {
       "source": "New York Times",
@@ -53,7 +60,7 @@
     },
     {
       "source": "The Hill",
-      "title": "As disputas para governador em 2027 favorecem o Partido Republicano nas primeiras avaliações do ciclo: Cook Political Report",
+      "title": "As disputas para governador em 2027 tendem a favorecer o Partido Republicano nas primeiras avaliações do ciclo: Cook Political Report",
       "titleOriginal": "2027 governor's contests lean GOP in first ratings of cycle: Cook Political Report",
       "link": "https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/",
       "publishedAt": "2026-12-11T01:34:06.000Z"
@@ -64,13 +71,6 @@
       "titleOriginal": "DOJ charges UFC fighters with rigging fights for bribes",
       "link": "https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/",
       "publishedAt": "2026-12-11T01:27:20.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Câmara dos Deputados dos EUA apresenta pacote de saúde independente, com votação prevista para a próxima semana",
-      "titleOriginal": "House unveils standalone health package, eyes vote next week",
-      "link": "https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/",
-      "publishedAt": "2026-12-11T01:19:19.000Z"
     }
   ]
 }
