@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-10T10:48:53.088Z",
+  "updatedAt": "2026-12-11T03:29:36.879Z",
   "count": 10,
   "items": [
     {
+      "source": "AP News",
+      "title": "O pedido de desculpas do CEO da Nvidia, Jensen Huang, faz pouco para acalmar a ira crescente no Capitólio",
+      "titleOriginal": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
+      "publishedAt": "2026-12-11T03:07:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Rick Scott espera que os candidatos à presidência de 2028 tomem uma decisão \"nos próximos 90 dias\"",
+      "titleOriginal": "Rick Scott expects 2028 presidential candidates to decide in 'the next 90 days'",
+      "link": "https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline/",
+      "publishedAt": "2026-12-11T03:06:39.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A saída de Netanyahu pode amenizar parte da ira contra Israel em Washington",
+      "titleOriginal": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+      "publishedAt": "2026-12-11T02:32:20.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "\"Pés bonitos\": republicanos divulgam mensagens de texto destinadas a manchar a reputação de Fauci",
+      "titleOriginal": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
+      "publishedAt": "2026-12-11T02:26:29.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O representante cessante Scott Perry vai liderar o braço de captação de recursos do Caucus da Liberdade",
+      "titleOriginal": "Outgoing Rep. Scott Perry to lead Freedom Caucus's fundraising arm",
+      "link": "https://thehill.com/homenews/house/6273657-house-freedom-caucus-fund-scott-perry/",
+      "publishedAt": "2026-12-11T02:11:29.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O depoimento a portas fechadas de Huang não consegue conquistar os legisladores",
+      "titleOriginal": "Huang's closed-door testimony fails to win over lawmakers",
+      "link": "https://thehill.com/newsletters/technology/6273691-huang-nvida-house-intelligence-lawmakers-reaction/",
+      "publishedAt": "2026-12-11T01:50:33.000Z"
+    },
+    {
       "source": "Axios",
-      "title": "Democratas da Câmara planejam agenda energética após permitir divisão",
-      "titleOriginal": "House Democrats plot energy agenda after permitting split",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WalJGNHRqeDAzbTdOaHl5ODJUbVpwQ3JUNHdsdFNPZDJ4VUJ3M2J4SVlrNGFweTBkX2FmcjhHU0plTHpkc01IbnVGLTJMaUlZWUtDQ0hKR3V2VElRd1hHdzdMVThTX2ZMNEJuenBsQXB4S1N6M21USzE0VmNWdw?oc=5",
-      "publishedAt": "2026-12-10T10:18:47.000Z"
+      "title": "Trump convida Eisenkot para a Casa Branca, segundo ele disse à Axios",
+      "titleOriginal": "Trump invites Eisenkot to White House, he tells Axios",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVGR5Zmw0Q3dqXzBHdU4zWXl0THBwSVA0Wk5HTWljSEJ3T2hvaTZ1a3ZxZ29jMzdFcXBMT1h6RjNUdXRRVmwtY1BWTDU5RU1Vc29aSEtKSjQwb29iLWxWaXVUVDNCR3dUcmFVZFkzS2w2N09CZklOejN3?oc=5",
+      "publishedAt": "2026-12-11T01:38:23.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Democratas propõem projeto de lei que registre o Congresso contra uma IA Resgate",
-      "titleOriginal": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
-      "publishedAt": "2026-12-10T10:04:35.000Z"
+      "source": "The Hill",
+      "title": "As disputas para governador em 2027 favorecem o Partido Republicano nas primeiras avaliações do ciclo: Cook Political Report",
+      "titleOriginal": "2027 governor's contests lean GOP in first ratings of cycle: Cook Political Report",
+      "link": "https://thehill.com/homenews/campaign/6273623-cook-political-report-2027-governors/",
+      "publishedAt": "2026-12-11T01:34:06.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Trump venceu esses distritos eleitorais na Louisiana por 30 pontos. Os republicanos poderiam perder?",
-      "titleOriginal": "Trump Won These House Districts in Louisiana by 30 Points. Could Republicans Lose?",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/09pol-louisiana-house-runoffs.html",
-      "publishedAt": "2026-12-10T10:02:50.000Z"
+      "source": "The Hill",
+      "title": "O Departamento de Justiça dos EUA acusa lutadores do UFC de fraudar lutas em troca de subornos",
+      "titleOriginal": "DOJ charges UFC fighters with rigging fights for bribes",
+      "link": "https://thehill.com/policy/sports-gaming/6273621-doj-charges-ufc-fighters-bribery/",
+      "publishedAt": "2026-12-11T01:27:20.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Recentemente poderosos, os democratas estaduais enfrentam novos desafios",
-      "titleOriginal": "Newly Powerful, State Democrats Collide With Fresh Challenges",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
-      "publishedAt": "2026-12-10T10:02:18.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Ataques de drones no Mar Negro colocam navios civis em perigo e testam a OTAN",
-      "titleOriginal": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-      "publishedAt": "2026-12-10T10:02:08.000Z"
-    },
-    {
-      "source": "Politico",
-      "title": "Os republicanos dizem “sem anistia”. Perguntamos a eles o que isso significa.",
-      "titleOriginal": "Republicans say ‘no amnesty.’ We asked them what that means.",
-      "link": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
-      "publishedAt": "2026-12-10T10:00:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "ShinyHunters Hack do FBI comprometeu dados de pelo menos 100.000, afirma legislador",
-      "titleOriginal": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
-      "publishedAt": "2026-12-10T09:45:05.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Câmara vota para proibir vendas de carros chineses nos EUA",
-      "titleOriginal": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-      "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-      "publishedAt": "2026-12-10T09:40:33.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Putin deve realizar sua coletiva de imprensa anual de fim de ano",
-      "titleOriginal": "Putin is set to hold his annual year-end news conference",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5",
-      "publishedAt": "2026-12-10T07:27:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Os esportes profissionais adotam acordos lucrativos de apostas enquanto os atletas infringem as leis",
-      "titleOriginal": "Pro sports embrace lucrative betting deals as athletes break laws",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTdqQi1qcFpXeFRtNHY1YVl4ZEhYdHhDcTJTNHA1WGVxWGlJODB0SURyTFRRZ1pLbnpheVpuQ0JqTGtoaGxOUTU1dTNjbUV2QWJlWlJrU0drMWJaLWFLNV9lUFplcDRjOEVwUUdLY3E4OEVuc1JUakk1VS1ieXZzZTFKd0FTZw?oc=5",
-      "publishedAt": "2026-12-10T05:01:00.000Z"
+      "source": "The Hill",
+      "title": "Câmara dos Deputados dos EUA apresenta pacote de saúde independente, com votação prevista para a próxima semana",
+      "titleOriginal": "House unveils standalone health package, eyes vote next week",
+      "link": "https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/",
+      "publishedAt": "2026-12-11T01:19:19.000Z"
     }
   ]
 }
