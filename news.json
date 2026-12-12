@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-11T22:24:52.370Z",
+  "updatedAt": "2026-12-12T11:07:56.466Z",
   "count": 10,
   "items": [
     {
-      "source": "New York Times",
-      "title": "Os democratas abraçam a mudança geracional — só que não de uma só vez",
-      "titleOriginal": "Democrats Embrace Generational Change — Just Not All at Once",
-      "link": "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html",
-      "publishedAt": "2026-12-11T22:04:52.000Z"
+      "source": "The Hill",
+      "title": "Grupos de saúde externos entram em cena enquanto a resposta federal ao sarampo é alvo de escrutínio",
+      "titleOriginal": "Outside health groups step in as federal measles response draws scrutiny",
+      "link": "https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void/",
+      "publishedAt": "2026-12-12T11:00:00.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Tribunal ordena que o governo Trump libere fundos para as rodovias da Califórnia",
-      "titleOriginal": "Court Orders Trump Administration to Release California Highway Funds",
-      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
-      "publishedAt": "2026-12-11T21:42:44.000Z"
+      "title": "O MAGA pode sobreviver após Trump? Sarah Huckabee Sanders apresenta seus argumentos.",
+      "titleOriginal": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+      "link": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+      "publishedAt": "2026-12-12T10:15:08.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Defensores do direito ao aborto veem novas oportunidades após as eleições de meio de mandato",
+      "titleOriginal": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+      "link": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+      "publishedAt": "2026-12-12T10:01:26.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A guerra no Irã pode inaugurar uma nova ordem mundial no setor de energia",
+      "titleOriginal": "Iran War Could Usher in a New Energy World Order",
+      "link": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "publishedAt": "2026-12-12T10:01:04.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump amplia o uso de nomeados políticos em todo o governo federal",
+      "titleOriginal": "Trump Expands Use of Political Appointees Across Federal Government",
+      "link": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
+      "publishedAt": "2026-12-12T10:00:26.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A polícia recorre à IA em busca de mais ferramentas para ajudar a solucionar crimes com armas de fogo",
+      "titleOriginal": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "link": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "publishedAt": "2026-12-12T10:00:09.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump quer que as agências federais combatam os hackers de IA com IA",
+      "titleOriginal": "Trump wants federal agencies to fight AI hackers with AI",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUlVMd0hoXzRHbk1ObmVUdWk0MUx4V0NFVDZwVWt6WHcwb1FxN1EycWxLZVVUSTg3V2duTGVSZXVjbXdoLTJHOWQ3WkdkQ0xZN3N0OXRzRGdPQXl0TUtILUdtNUFRcjhRVzZaUENTWDh1NlJBRHptY2RwVQ?oc=5",
+      "publishedAt": "2026-12-12T08:53:48.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Proteções bipartidárias de IA bloqueadas pelo Congresso",
+      "titleOriginal": "Bipartisan AI safeguards jammed by Congress",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR?oc=5",
+      "publishedAt": "2026-12-12T06:50:30.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "De repente, o Congresso quer se comportar melhor",
+      "titleOriginal": "Congress suddenly wants to clean up its own act",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5ZnVXNV9lejAxcG1DM01aak1JWFpWQ01kYnh1dE1tZjFUWDZLVmFaZDlBTGZGN1IyWkJnYmtUaTA1MGM1bWhFY0htM2RZMTZQa1ctRDBWdmJCaE5zQjMzVGFGTnhrTDR1U25YcFVpU0lsenFydk9vUndNUQ?oc=5",
+      "publishedAt": "2026-12-12T06:13:04.000Z"
     },
     {
       "source": "AP News",
-      "title": "Suprema Corte vai avaliar pedido de Trump para manter procuradores dos EUA no poder sem a aprovação do Senado",
-      "titleOriginal": "Supreme Court to weigh Trump bid to keep US attorneys in power without Senate approval",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
-      "publishedAt": "2026-12-11T21:30:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Sindicatos e grupos progressistas pressionam os democratas por uma moratória sobre a IA",
-      "titleOriginal": "Unions, progressive groups press Democrats on AI moratorium",
-      "link": "https://thehill.com/policy/technology/6275603-progressive-groups-urge-ai-freeze/",
-      "publishedAt": "2026-12-11T21:28:49.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "30 estados mais o Distrito de Columbia adiam as exigências federais de trabalho do Medicaid para julho",
-      "titleOriginal": "30 states plus DC push back federal Medicaid work requirements to July",
-      "link": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/",
-      "publishedAt": "2026-12-11T21:26:47.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "O Mississippi aprova novos mapas legislativos estaduais apoiados pelo Partido Republicano",
-      "titleOriginal": "Mississippi greenlights new GOP-backed state Legislature maps",
-      "link": "https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting/",
-      "publishedAt": "2026-12-11T21:24:22.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Carville agora espera que Trump deixe o cargo em 15 de abril",
-      "titleOriginal": "Carville now expecting Trump to leave office on April 15",
-      "link": "https://thehill.com/homenews/administration/6275811-carville-predicts-trump-resignation-tax-day/",
-      "publishedAt": "2026-12-11T21:23:32.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "O comprimido de GLP-1 da Eli Lilly recebe aprovação para o diabetes tipo 2",
-      "titleOriginal": "Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaU1iMFJYdTRDZC1iLWNwNlhuWVNGV0FuOEhtS2w5LVlOeW1WWEVRMVVtaWZmZUJ5a2ZsQjhOZGM2U1lsOUF4anJXNG16aUo1YTNIUlBfZzUxdngxVUdSUDVPOU15NlNJSlJHa0E2amNrWVpIU1ZIdTNpbVR3dHd5N1lLRVdkQUU1emRZbk5qRGJoR1E0aElVV295SzVoVm8?oc=5",
-      "publishedAt": "2026-12-11T21:08:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump se opõe ao fechamento do governo por causa do projeto de lei sobre o horário de verão",
-      "titleOriginal": "Trump opposes shutting down government over daylight saving bill",
-      "link": "https://thehill.com/homenews/administration/6275807-trump-pushes-permanent-daylight-saving/",
-      "publishedAt": "2026-12-11T21:06:48.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Exclusivo | Trump vai adiar acordo nuclear com a Arábia Saudita por causa da normalização com Israel",
-      "titleOriginal": "Exclusive | Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3BVVVBHWjhUTVB6aFg4aVZaZ05wOHNsQ29DQWJKTUEyTVpmczVMdEpqSll0T2VObUNuZ0pvMjZPMVlTTktyWklHV0w2Sl9TNVFJRVRGWEo0emFfZkR5Sy01VmlGNXk3UG9WQ25RbWtJZVZvT3NqN2s5Qk02XzBhYlI1UXRwTjF2LWNxX0MzU0RGc0V1REVXNTVEeXZzRW9XTUhPdy1sVDZhdw?oc=5",
-      "publishedAt": "2026-12-11T20:49:00.000Z"
+      "title": "Homem de 19 anos mata uma pessoa e fere outra em um \"ataque direcionado\" a uma mesquita de Milwaukee, segundo a polícia",
+      "titleOriginal": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+      "publishedAt": "2026-12-12T04:56:00.000Z"
     }
   ]
 }
