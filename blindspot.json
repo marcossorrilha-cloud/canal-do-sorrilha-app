@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-13T04:54:46.618Z",
-  "slot": "2026-12-13-AM",
+  "updatedAt": "2026-12-13T17:46:09.346Z",
+  "slot": "2026-12-13-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Democratas se dividem sobre a decisão de aprovar projeto de lei de gastos sem limites para a guerra com o Irã",
-      "titleOriginal": "Democrats split over decision to pass spending bill without limits on Iran war",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGRLcHhMY25hb3BNdzBzNmZBUU1qVXBKUmQ1dU1SLWphc3R6bkRmUndkRWtuVG41dnI0UTFJcGpoS3JHUkZyellfWVpaVWo5eENxNkxjRUFvcnNTcWEzN2ZRQVZRQ2xSQ2lwRF9td01GdWNjZlN5eHQ2VGYzZ1U4T1lBYnA3cVZIMDlWYTR3dXh6ZDlxNjFIS1dxWlp2R1FLMHhqcnpHYXJyU0hEVkJJcFNHYWdnZWZ5MmZ5YUNrazQxUQ?oc=5",
-      "source": "Washington Post",
-      "coverage": 2
+      "title": "Belgian prime minister resigns, government collapses amid budget deadlock",
+      "titleOriginal": "Belgian prime minister resigns, government collapses amid budget deadlock",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHprVVVaY1RocXRlN19vRU9NXzhaTGVfUU83NEl0YXM2dmlIOVVFX2NSeFNhLVJqd3RTX2oxNWE4a25RWVFTdnRZdVd6Ykc4UWt1OF92MHlEd0RYNGZ0T0ZDUE9VQ2xNc0h4d1FHb0ZGd1BnQTY5bElsbUFLbUpSUllRQllQT28?oc=5",
+      "source": "CNN",
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Senado vota para evitar o fechamento com três horas de antecedência",
+      "title": "Senate Votes To Avert Shutdown With Three Hours To Spare",
       "titleOriginal": "Senate Votes To Avert Shutdown With Three Hours To Spare",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFp2OHB1X2l2SFJRTWc5c0stX19PZ0QyUmF0aW9SRVpDU1JqdUdwZVVHbGNWaV9JYVlZaTdVeW4tQ2RPR0VfQjRpOTViaG1wMTdmdkF1S2dudU5yY2c2YUM2RDgtOW5oT2RMMWF6WUtUTXR5cDN6YzFtMTFvaFd5VHBEZmFHR2YzQzY3cFVVYU8?oc=5",
       "source": "Daily Wire",
