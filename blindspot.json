@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-13T17:46:09.346Z",
-  "slot": "2026-12-13-PM",
+  "updatedAt": "2026-12-14T07:55:43.447Z",
+  "slot": "2026-12-14-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Belgian prime minister resigns, government collapses amid budget deadlock",
-      "titleOriginal": "Belgian prime minister resigns, government collapses amid budget deadlock",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHprVVVaY1RocXRlN19vRU9NXzhaTGVfUU83NEl0YXM2dmlIOVVFX2NSeFNhLVJqd3RTX2oxNWE4a25RWVFTdnRZdVd6Ykc4UWt1OF92MHlEd0RYNGZ0T0ZDUE9VQ2xNc0h4d1FHb0ZGd1BnQTY5bElsbUFLbUpSUllRQllQT28?oc=5",
+      "title": "Um cientista americano foi à China para o aniversário da mãe e nunca mais voltou. Sua esposa está contando com Trump para libertá-lo",
+      "titleOriginal": "An American scientist went to China for his mom’s birthday and never came back. His wife is counting on Trump to free him",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0gtWndWUkhKSDVzTFJvYW5UbkZiTTgwdFl2akMyN1ZTR2RqS0FHU3dyS29DLUw5eUNEQ0dWOGo2dXNMZ0RBaHJGdEYwMWVYaFhZNXZ4TmpURTJvQXRQNEE5OUlweDlhSGRRZ2R5b2xGc29QRG9TMFVELVVPSkV0ZGJubnRvT3BzRkx2OXdRdmM2OVBIQWhHY0plNkJ2N0xRcm5FZnZNOWZCLU9fTmRR?oc=5",
       "source": "CNN",
-      "coverage": 3
+      "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Senate Votes To Avert Shutdown With Three Hours To Spare",
-      "titleOriginal": "Senate Votes To Avert Shutdown With Three Hours To Spare",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeFp2OHB1X2l2SFJRTWc5c0stX19PZ0QyUmF0aW9SRVpDU1JqdUdwZVVHbGNWaV9JYVlZaTdVeW4tQ2RPR0VfQjRpOTViaG1wMTdmdkF1S2dudU5yY2c2YUM2RDgtOW5oT2RMMWF6WUtUTXR5cDN6YzFtMTFvaFd5VHBEZmFHR2YzQzY3cFVVYU8?oc=5",
+      "title": "Republicanos conquistam duas vitórias finais na Louisiana após eleições de meio de mandato acirradas",
+      "titleOriginal": "Republicans Secure Two Final Victories In Louisiana After Bruising Midterms",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXpKZU5Idm1xcXdiYjBHcElUMjBtdVdNWFE3WUtfVXlNM2w3ZW90ZGttdTJQX1JLcC0yN3kwOWFwZjRmUy1WN1VUNzdKUFpMdERsU2NIQkFWSFZ0YWsxZ05aVHduWUpvMUp3c3BZZFA0cWpHSDJLNW5OUW12NDkwSzBydU11YTl5eFczcWRyVTBzVmZCUm12ems4eE1rcGdRS01OeFZTdUY5QQ?oc=5",
       "source": "Daily Wire",
       "coverage": 3
     }
