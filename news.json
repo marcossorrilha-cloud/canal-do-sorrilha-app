@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-16T21:45:23.734Z",
+  "updatedAt": "2026-12-16T22:46:14.600Z",
   "count": 10,
   "items": [
+    {
+      "source": "New York Times",
+      "title": "Eles não se curvam mais diante de Trump, nem dentro nem fora do país",
+      "titleOriginal": "They’re No Longer Bowing Before Trump at Home or Abroad",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+      "publishedAt": "2026-12-16T22:41:31.000Z"
+    },
+    {
+      "source": "Politico",
+      "title": "Deluzio escolhe ex-diretor financeiro de Fetterman enquanto se prepara para disputar o Senado",
+      "titleOriginal": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+      "link": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+      "publishedAt": "2026-12-16T22:33:54.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Ossoff e DeSantis trocam farpas por causa da reportagem sobre o \"Alcatraz dos jacarés\"",
+      "titleOriginal": "Ossoff, DeSantis trade fire over Alligator Alcatraz report",
+      "link": "https://thehill.com/homenews/senate/6286185-ossoff-demands-desantis-answers/",
+      "publishedAt": "2026-12-16T22:25:37.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Democratas tentam impedir futuros cortes de Trump",
+      "titleOriginal": "Democrats attempting to prevent future Trump cuts",
+      "link": "https://thehill.com/newsletters/business-economy/6286194-democrats-attempting-to-prevent-future-trump-cuts/",
+      "publishedAt": "2026-12-16T22:25:11.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump vai encerrar o status de proteção para o Sudão, apesar da guerra e da crise humanitária",
+      "titleOriginal": "Trump to end protected status for Sudan despite war, humanitarian crisis",
+      "link": "https://thehill.com/policy/international/6286180-trump-dhs-sudan-tps/",
+      "publishedAt": "2026-12-16T22:23:20.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Aprovação de Trump cai para o nível mais baixo de todos os tempos em nova pesquisa",
+      "titleOriginal": "Trump approval drops to all-time low in new poll",
+      "link": "https://thehill.com/homenews/6285957-trump-approval-career-low-marquette-poll/",
+      "publishedAt": "2026-12-16T22:23:10.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Markey envia cartas a empresas pedindo informações sobre reembolsos de tarifas",
+      "titleOriginal": "Markey sends letters to companies asking for details on tariff refunds",
+      "link": "https://thehill.com/homenews/senate/6286155-senator-targets-amazon-apple-nike-refunds/",
+      "publishedAt": "2026-12-16T22:19:54.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Os enviados de Trump, Witkoff e Kushner, observam a troca de prisioneiros entre a Rússia e a Ucrânia",
+      "titleOriginal": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "publishedAt": "2026-12-16T21:23:32.000Z"
+    },
     {
       "source": "The Hill",
       "title": "Dezenas de legisladores da Câmara dos Deputados pressionam por um comitê conjunto de IA com o Senado",
@@ -15,62 +71,6 @@
       "titleOriginal": "Charlotte has a lot of grievances this Festivus",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkZYWTRiQW1CSUYzbzdGbENScXNHS09tbzE3eGhybXIxekxhYl9qcUI1VkV3aWw4NXdoUkhoNHdkWnBRNlNnWXF0NFVybjRaTHRScWlkV1U3SFE4MEtIYVZUOEZqanNTRnN3SUhHR2VLN3JSeDZxVkc4VDZiTFZNbi10VFl1VTd1OU5zVTRYUFZNMkREVDQybGkzYWw2UGxS?oc=5",
       "publishedAt": "2026-12-16T21:13:58.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Nenhum funcionário de Trump enfrentou o interrogatório rigoroso que Lutnick está prestes a passar",
-      "titleOriginal": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
-      "publishedAt": "2026-12-16T21:10:11.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "A Polícia de Nova York está adicionando 200 policiais ao sistema de metrô",
-      "titleOriginal": "NYPD adding 200 officers to subway system",
-      "link": "https://thehill.com/homenews/state-watch/6285933-nypd-expedites-subway-officers/",
-      "publishedAt": "2026-12-16T21:01:03.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "O Alasca afirma que os democratas não infringiram nenhuma lei ao recrutar um segundo Dan Sullivan",
-      "titleOriginal": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
-      "publishedAt": "2026-12-16T20:52:12.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Apenas 35% dos texanos consideram o Texas um estado republicano: pesquisa",
-      "titleOriginal": "Only 35 percent of Texans call it a red state: Poll",
-      "link": "https://thehill.com/homenews/state-watch/6285895-texas-poll-red-blue-purple/",
-      "publishedAt": "2026-12-16T20:48:14.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Artilharia israelense atinge instalação da ONU na Síria, matando 4 funcionários da ONU",
-      "titleOriginal": "Israeli artillery hits a UN facility in Syria, killing 4 UN personnel",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmpzVm9sRTZwaDFyM0RpNXpXVXJhMlFuMGp4TDJYYnpKMzY4SWtqVG5UbGw5UkMySldzREs4S2xfOUd2TElGSUV6V3g0T0F1Y19uWXpaVXZ1cFY4NWI3dWQ1WVdJZVBpb3Izc3pLdXg4WjR4RDAweUpmQ25OQzZOWTRseXVPOTk0Q21fUmw0Yzg5SnR6WjdMUFV2WEVzN2QxbEE?oc=5",
-      "publishedAt": "2026-12-16T20:48:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Testemunhos falsos, registros forjados: juízes dos EUA denunciam o ICE por um padrão de engano",
-      "titleOriginal": "False testimony, fabricated records: US judges call out ICE for pattern of deception",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWk1uUDJhV3V2dG1nR1FxUmZVT0hwdUZyV2JuOE1TTHg3QWRFdGFzaFAzd2hqaUc5djd2WjI4S2JxWE9VZFpkd1NfYTRHU0xqd3ZIMVcxTjZRZ3R2cEJ2U3djajNsV19fTHZCcGt1dGJpQzBZT0RlZ3VUZXRMOU8wMlRJSFdlS3IyUXQ1aWRKZVlycEFvVHFjM0VnTDlCMHozSTlNbXhFbHp2R1VkWGxBdzczVlI?oc=5",
-      "publishedAt": "2026-12-16T20:43:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "McCarthy tem \"certeza\" de que a China tem espiões no Congresso",
-      "titleOriginal": "McCarthy 'sure' China has spies in Congress",
-      "link": "https://thehill.com/homenews/house/6285800-mccarthy-china-spies-congress/",
-      "publishedAt": "2026-12-16T20:42:37.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Assista ao vivo: Massie fala enquanto o tempo passa para a ação de Trump em relação ao segundo projeto de lei sobre os arquivos de Epstein",
-      "titleOriginal": "Watch live: Massie speaks as clock ticks for Trump move on second Epstein files bill",
-      "link": "https://thehill.com/homenews/house/6285601-watch-live-thomas-massie-epstein-files-transparency-act-2-press-conference/",
-      "publishedAt": "2026-12-16T20:32:15.000Z"
     }
   ]
 }
