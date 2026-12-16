@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-16T12:26:17.243Z",
+  "updatedAt": "2026-12-16T14:52:38.815Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "O escândalo da Nvidia e A.I. Estão perturbando a distensão de Trump com a China",
+      "titleOriginal": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
+      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
+      "publishedAt": "2026-12-16T14:45:28.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A Suprema Corte ouvirá o recurso de Trump de pagamento de US$ 83 milhões a E. Jean Carroll",
+      "titleOriginal": "Supreme Court Will Hear Trump’s Appeal of $83 Million E. Jean Carroll Payment",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+      "publishedAt": "2026-12-16T14:41:36.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Chips Nvidia roubados no valor de US$ 200 milhões recuperados pela polícia",
+      "titleOriginal": "Stolen Nvidia chips worth $200M recovered by police",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpMlQ1bjFlU1RTc3oxUE5nY29TdS1qeXJYU0xDcHozeXVFbldqNHRaTGdSQTFLS2gxVjVrUnZVTUhmZk05emlwbWNfOG5UXzVpcEFzdFNoUGtvcXZSQTRGZFRtS3JLblRCMHd6NEE4UXl4bGptZHIzMlNR?oc=5",
+      "publishedAt": "2026-12-16T14:25:01.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Uma resposta republicana à crise de acessibilidade dos serviços de saúde",
-      "titleOriginal": "A Republican answer to the healthcare affordability crisis",
-      "link": "https://thehill.com/opinion/healthcare/6280429-a-republican-answer-to-the-healthcare-affordability-crisis/",
-      "publishedAt": "2026-12-16T12:00:00.000Z"
+      "title": "Bacon: Trump 'parece ser um defensor de Putin'",
+      "titleOriginal": "Bacon: Trump 'seems to be a defender of Putin'",
+      "link": "https://thehill.com/homenews/house/6284067-don-bacon-donald-trump-vladimir-putin-russia-ukraine-war-g20/",
+      "publishedAt": "2026-12-16T14:21:38.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Assista ao vivo: painel da Câmara avalia a competição entre EUA e China em meio à corrida pela IA",
+      "titleOriginal": "Watch live: House panel weighs US-China competition amid AI race",
+      "link": "https://thehill.com/homenews/house/6284110-watch-live-house-select-committee-us-china-competition-ai-nvidia-scandal-mccartthy-sullivan-trump/",
+      "publishedAt": "2026-12-16T14:11:16.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O insulto do G20 de Trump marca um novo ponto baixo para a América",
+      "titleOriginal": "Trump's insulting G20 marks a new low for America",
+      "link": "https://thehill.com/opinion/white-house/6282336-trump-g20-miami-failures/",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Atualizações ao vivo: House acelera NDAA, extensão FISA; Trump enfrenta prazo para projeto de lei sobre Epstein",
+      "titleOriginal": "Live updates: House fast-tracks NDAA, FISA extension; Trump faces Epstein bill deadline",
+      "link": "https://thehill.com/homenews/administration/6283770-live-updates-trump-house-ndaa-fisa/",
+      "publishedAt": "2026-12-16T13:47:16.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump sugere que ajudou restaurante de DC a ganhar estrela Michelin",
+      "titleOriginal": "Trump suggests he helped DC restaurant win Michelin star",
+      "link": "https://thehill.com/homenews/state-watch/6284081-donald-trump-washington-dc-michelin-star-restaurant-g20/",
+      "publishedAt": "2026-12-16T13:35:08.000Z"
     },
     {
       "source": "AP News",
-      "title": "Enviados de Trump vão à Bielorrússia para acompanhar importante troca de prisioneiros entre Rússia e Ucrânia",
-      "titleOriginal": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
+      "title": "Rússia e Ucrânia trocam 502 prisioneiros de cada lado em acordo supervisionado por enviados dos EUA, dizem autoridades",
+      "titleOriginal": "Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
-      "publishedAt": "2026-12-16T11:23:00.000Z"
+      "publishedAt": "2026-12-16T13:35:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Até mesmo os republicanos do Senado não sabem como Thune vai resolver o impasse no final do ano",
-      "titleOriginal": "Even Senate Republicans don’t know how Thune will clear his year-end logjam",
-      "link": "https://thehill.com/homenews/senate/6283501-senate-faces-tight-legislative-deadline/",
-      "publishedAt": "2026-12-16T11:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "O memorando: as batalhas jurídicas de Trump dão errado, de James Comey a um campo de golfe",
-      "titleOriginal": "The Memo: Trump’s legal fights misfire, from James Comey to a golf course",
-      "link": "https://thehill.com/homenews/analysis/6283352-trump-legal-misfires-setbacks/",
-      "publishedAt": "2026-12-16T11:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump se aproxima do prazo para vetar o projeto de lei sobre os arquivos de Epstein",
-      "titleOriginal": "Trump faces down veto deadline on Epstein files bill",
-      "link": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/",
-      "publishedAt": "2026-12-16T11:00:00.000Z"
-    },
-    {
-      "source": "Politico",
-      "title": "O mais novo problema dos republicanos para 2028: o Texas",
-      "titleOriginal": "Republicans’ newest 2028 problem: Texas",
-      "link": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
-      "publishedAt": "2026-12-16T10:55:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Exclusivo: o Partido Republicano deve adotar os subsídios ampliados do Obamacare, segundo pesquisador de opinião de Trump",
-      "titleOriginal": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdZaWdaOE9vcFEyNDRQVzhWMmlrc3RUN2pmZmdSTWRCOFlxbGxOejkyNUNBc3ZDR0pFS3AwemNJQ1VjX1lwZnAxRWhjanhCeVl0OEhLeEJKbTFNcHh4OVZQd1NnVm83UzZRTXhTN21mNmZRVUdlM2tmdGpyWVZNclpIV284QQ?oc=5",
-      "publishedAt": "2026-12-16T10:30:54.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Câmara dos Representantes vai submeter NDAA e FISA a votações aceleradas após rebeliões do Partido Republicano",
-      "titleOriginal": "House to bring NDAA, FISA for fast-track votes after GOP rebellions",
-      "link": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/",
-      "publishedAt": "2026-12-16T10:30:12.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "A doutrina da IA de \"vencer a China\" começa a se desmoronar à medida que a liderança dos EUA se amplia",
-      "titleOriginal": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95UlI3Um5NQTdqSTVwV1h0RDhvdm1QQXZpMDM5TmZ4czB5YWZxaFI5STduMV8tMG0xd0ZfOUVrdnlCX1REa0hxY1c0RnlHV29SYnIwdVlnMWN4RzFHWGFDbmJsMHkyaDhZbUNmRzNJelZpR2ZqNVhodVVmbw?oc=5",
-      "publishedAt": "2026-12-16T10:02:15.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Exclusivo: o senador Mark Warner planeja um \"sprint de IA\" de 60 dias como novo presidente da Comissão de Inteligência do Senado",
-      "titleOriginal": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNjE0WjRmY3FTNlc0SV92ZDRDWndzZVgza2F5Z3Myemx2QlJYLWJjV0lXWkliZmVybG1waGRiTW1kcWJqZUNuVWIwTjk1MzJuNjdrZWpjWlFrTG9DcWhSOUZmSzZLU0IyTXBtSFVuRVdMOF9CWnpMRWxvazlpZFJBWnhKUQ?oc=5",
-      "publishedAt": "2026-12-16T10:01:15.000Z"
+      "title": "Advogados pegos no fogo cruzado do escândalo do exame da ordem do Arkansas",
+      "titleOriginal": "Lawyers caught in the crossfire of Arkansas's bar exam scandal",
+      "link": "https://thehill.com/newsletters/the-gavel/6283335-arkansas-bar-exam-scandal-lawyers-license-suspension/",
+      "publishedAt": "2026-12-16T13:00:00.000Z"
     }
   ]
 }
