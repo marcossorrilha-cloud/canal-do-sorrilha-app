@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-16T03:12:09.640Z",
-  "slot": "2026-12-16-AM",
+  "updatedAt": "2026-12-16T21:45:33.172Z",
+  "slot": "2026-12-16-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Rússia e Ucrânia dizem que uma grande troca de prisioneiros está em andamento",
-      "titleOriginal": "Russia And Ukraine Say Major Prisoner Swap Is Underway",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYmRueDNOYVlxcnA0UW5UVUY1czV4aDBzMmJGdFpHUUlOZGJqQUZLLUlZR0xyMVJ6c0ViTHhyVk0yWHVhcTh4SlFqVDdUV09wMHgyVUQya2V1T3pOR2pPd0tYV1BqcnFERFNSX08zR0xHa1g3TUxuV0hWZ1pyZWs4REQ1ZnNjOGhJWmFvd3RMU2JBM3JC?oc=5",
-      "source": "HuffPost",
-      "coverage": 3
+      "title": "Toda a força policial de uma cidade de Oklahoma pede demissão após uma mulher de 70 anos ser atingida por um Taser",
+      "titleOriginal": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGZOblFfOXBUd0FZTEd6WTV4VTB2WkVVRThBMy1WQkt6Y1FCX0h6T2lsNV9uS05kS2lBMUpwaW9VQTdzYW9fOVd0WjJ4Mm9abmxvU0tKUWZyQ0lRWmVjNXcxenpKMEV4WmdjTGttdkkyVTliTTllRDVTTDEyTXpkaFdDc19uTFVjT3c?oc=5",
+      "source": "New York Times",
+      "coverage": 4
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Exclusivo | Trump considera nomear Bill Pulte para o cargo de embaixador na ONU",
-      "titleOriginal": "Exclusive | Trump Weighs Tapping Bill Pulte for U.N. Ambassador Role",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaHJ2TWY3Vi16SXlNMTV6N3hlMGZqMVVUS2h5N0pKX3J6RjYzVW9JOXdUSFRkUmhJSWl6NjRja3pXRVkyOHRwX3VxRlh2bFNrUjhJcEJ3Rlh6RDB2MmNSeEhIejBtSl9QeHlnWEsxVy1WT1dHcTdGek9Mdk1DX2ZiS2FMMkdwRzRxYVZEcDZjamEtQlJ3NFBxTXota1RJVEd4MFE?oc=5",
-      "source": "Wall Street Journal",
-      "coverage": 4
+      "title": "Supremo Tribunal rejeita pedido de lutadora adolescente para proibir atletas trans em esportes escolares",
+      "titleOriginal": "Supreme Court Rejects Teen Wrestler’s Call to Ban Trans Athletes in School Sports",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdTlFd2FtaFNRZ3djR3AtYVNoTHF0TEtVZkJBbWE3UzV2Q2dwOG9TSFpENVFUa0t5R3Vqcm4xc0g3b284UlEtQTBKN2t0TGRCQ05LZmJOMkNUb19LMklUT0J0Ml9TZW50VjUwUDA0R0U3VXlvTjlKQmpSeXFLYVBNQ0ZwT2hDTHZEYkdxRDhXVlJJLTJfTEtkb3diUm1IUEtPbXlSdmw4eFVIbE1reWFBSlEyYUYxcTJKYThKcUVqd3hKQnc?oc=5",
+      "source": "Breitbart",
+      "coverage": 3
     }
   ]
 }
