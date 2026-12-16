@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-16T03:12:00.352Z",
+  "updatedAt": "2026-12-16T12:26:17.243Z",
   "count": 10,
   "items": [
     {
-      "source": "Wall Street Journal",
-      "title": "A DeepSeek da China lança atualização do modelo de IA treinado em chips da Nvidia e da Huawei",
-      "titleOriginal": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
-      "publishedAt": "2026-12-16T02:50:08.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Trump traz o G20 para seu mundo, nos seus termos e com sua marca",
-      "titleOriginal": "Trump Brings the G20 Into His World, on His Terms, and With His Brand",
-      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
-      "publishedAt": "2026-12-16T02:47:48.000Z"
+      "source": "The Hill",
+      "title": "Uma resposta republicana à crise de acessibilidade dos serviços de saúde",
+      "titleOriginal": "A Republican answer to the healthcare affordability crisis",
+      "link": "https://thehill.com/opinion/healthcare/6280429-a-republican-answer-to-the-healthcare-affordability-crisis/",
+      "publishedAt": "2026-12-16T12:00:00.000Z"
     },
     {
       "source": "AP News",
-      "title": "Trump diz que está aberto a negociações sobre limites para a IA, mas rejeita o estabelecimento de uma ampla regulamentação global",
-      "titleOriginal": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
-      "publishedAt": "2026-12-16T02:39:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Trump defende seu relacionamento com Putin ao término da cúpula do G20",
-      "titleOriginal": "Trump Defends Putin Relationship as G-20 Summit Ends",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlJmYUh0emR4aThGRGxkb0lfTEhzQUxyTTYxa1Z4bWd5UW5PbkZ3ZzNNNGR3aWZfSkpRSGlyZWs1eHFodzNTT1VvNUNNWFYwWFVvX2xBTWtzVDhsSm51cUZGQTNFdnBTYzNNcU04Y2Q5R1ZzY0dzemJZTmU4NzlBVzAzYjNCOThiUk9EbEE2ZHVma3hmUXcyUENadGZzZw?oc=5",
-      "publishedAt": "2026-12-16T02:32:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Democratas de esquerda que se opunham a Jeffries dizem que agora vão apoiá-lo",
-      "titleOriginal": "Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him",
-      "link": "https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html",
-      "publishedAt": "2026-12-16T02:30:43.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Um agente de imigração é acusado de homicídio por atirar em Alex Pretti em Minneapolis",
-      "titleOriginal": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
-      "publishedAt": "2026-12-16T02:26:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Os inimigos de Lutnick aumentam a pressão antes da audiência no Congresso, que tem muito em jogo",
-      "titleOriginal": "Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUFPQzJBZ0hkSnp0VFkzR0N4ejFsT2owbzdsTThWQml6UEd0VUstV2VueWVjQ1g0RE5tRXliVW1jU0lyalpVdHB2STQtVTFZazIxOTVUc0FReDNRWXJqTHp1UGNoRy1rNUNwOE1USFVqQTg1UVZkaEtyQWw0WGlLNkdRZDZFMzdYb2RPWUU1VlAtTzdFN0E2VVZDNmE2R3NXRkNCaWpPM1JqSEFDNjFEbFBWQ0pzblBTWGVHSg?oc=5",
-      "publishedAt": "2026-12-16T02:00:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Câmara aprova ampla reforma dos esportes universitários",
-      "titleOriginal": "House passes sweeping college sports overhaul",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMaGVPUWRsQWk4bmtIRVNPSnh6OWNVeDRSbG1aaWJQRE1wNE9vMVZxYTQ4RUNUUGZTQ1g4anJVYlpXdV9SSllhT25wYzUwWVc0Vk9lVURaeUl1eFVBeDFJQlZaVEI2NEYyTjhaUmFIdHNhV2FkTzhla3lB?oc=5",
-      "publishedAt": "2026-12-16T01:44:40.000Z"
+      "title": "Enviados de Trump vão à Bielorrússia para acompanhar importante troca de prisioneiros entre Rússia e Ucrânia",
+      "titleOriginal": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
+      "publishedAt": "2026-12-16T11:23:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump rebate Collins, da CNN: \"Você é uma pessoa corrupta\"",
-      "titleOriginal": "Trump fires back at CNN's Collins: 'You're a corrupt person'",
-      "link": "https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/",
-      "publishedAt": "2026-12-16T01:29:01.000Z"
+      "title": "Até mesmo os republicanos do Senado não sabem como Thune vai resolver o impasse no final do ano",
+      "titleOriginal": "Even Senate Republicans don’t know how Thune will clear his year-end logjam",
+      "link": "https://thehill.com/homenews/senate/6283501-senate-faces-tight-legislative-deadline/",
+      "publishedAt": "2026-12-16T11:00:00.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Aposta de US$ 4 bilhões da Apollo na Brightspeed em risco de falência",
-      "titleOriginal": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU053M09YbFdKZGdlVmZJcW5Jb1lFTG9Fd3hNWGEwQ2xMZVhlVzlpVENzTS02Rmh6TzlndnZCWEZvU2tTUkhvRDBVM3J6eFpXWkJ4b2RlaS1iWU51R3hfRGdhRTdOLXZVLWRidkNyMWp2VkZpa2ZCVE82Zkw4a19ZeUxPdkNKR2JsLURjWUtnVmF3d3hkYXk4ejVSM3gzcmFPc0pxLTNtT3FxaTdmVkhfb0xXb0pCQQ?oc=5",
-      "publishedAt": "2026-12-16T01:10:00.000Z"
+      "source": "The Hill",
+      "title": "O memorando: as batalhas jurídicas de Trump dão errado, de James Comey a um campo de golfe",
+      "titleOriginal": "The Memo: Trump’s legal fights misfire, from James Comey to a golf course",
+      "link": "https://thehill.com/homenews/analysis/6283352-trump-legal-misfires-setbacks/",
+      "publishedAt": "2026-12-16T11:00:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump se aproxima do prazo para vetar o projeto de lei sobre os arquivos de Epstein",
+      "titleOriginal": "Trump faces down veto deadline on Epstein files bill",
+      "link": "https://thehill.com/homenews/administration/6283153-trump-epstein-files-act-deadline/",
+      "publishedAt": "2026-12-16T11:00:00.000Z"
+    },
+    {
+      "source": "Politico",
+      "title": "O mais novo problema dos republicanos para 2028: o Texas",
+      "titleOriginal": "Republicans’ newest 2028 problem: Texas",
+      "link": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
+      "publishedAt": "2026-12-16T10:55:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusivo: o Partido Republicano deve adotar os subsídios ampliados do Obamacare, segundo pesquisador de opinião de Trump",
+      "titleOriginal": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdZaWdaOE9vcFEyNDRQVzhWMmlrc3RUN2pmZmdSTWRCOFlxbGxOejkyNUNBc3ZDR0pFS3AwemNJQ1VjX1lwZnAxRWhjanhCeVl0OEhLeEJKbTFNcHh4OVZQd1NnVm83UzZRTXhTN21mNmZRVUdlM2tmdGpyWVZNclpIV284QQ?oc=5",
+      "publishedAt": "2026-12-16T10:30:54.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Câmara dos Representantes vai submeter NDAA e FISA a votações aceleradas após rebeliões do Partido Republicano",
+      "titleOriginal": "House to bring NDAA, FISA for fast-track votes after GOP rebellions",
+      "link": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/",
+      "publishedAt": "2026-12-16T10:30:12.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "A doutrina da IA de \"vencer a China\" começa a se desmoronar à medida que a liderança dos EUA se amplia",
+      "titleOriginal": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95UlI3Um5NQTdqSTVwV1h0RDhvdm1QQXZpMDM5TmZ4czB5YWZxaFI5STduMV8tMG0xd0ZfOUVrdnlCX1REa0hxY1c0RnlHV29SYnIwdVlnMWN4RzFHWGFDbmJsMHkyaDhZbUNmRzNJelZpR2ZqNVhodVVmbw?oc=5",
+      "publishedAt": "2026-12-16T10:02:15.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusivo: o senador Mark Warner planeja um \"sprint de IA\" de 60 dias como novo presidente da Comissão de Inteligência do Senado",
+      "titleOriginal": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNjE0WjRmY3FTNlc0SV92ZDRDWndzZVgza2F5Z3Myemx2QlJYLWJjV0lXWkliZmVybG1waGRiTW1kcWJqZUNuVWIwTjk1MzJuNjdrZWpjWlFrTG9DcWhSOUZmSzZLU0IyTXBtSFVuRVdMOF9CWnpMRWxvazlpZFJBWnhKUQ?oc=5",
+      "publishedAt": "2026-12-16T10:01:15.000Z"
     }
   ]
 }
