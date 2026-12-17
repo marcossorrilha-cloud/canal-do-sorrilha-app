@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-17T16:36:12.428Z",
+  "updatedAt": "2026-12-17T16:56:15.857Z",
   "count": 10,
   "items": [
+    {
+      "source": "New York Times",
+      "title": "Trump anuncia veto ao projeto de lei de arquivos de Epstein minutos antes de se tornar lei",
+      "titleOriginal": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "publishedAt": "2026-12-17T16:45:28.000Z"
+    },
     {
       "source": "The Hill",
       "title": "Novas regras propostas ameaçam o tratamento da obesidade para funcionários federais",
@@ -18,17 +25,17 @@
     },
     {
       "source": "New York Times",
+      "title": "Congresso envia projeto de lei que proíbe carros chineses para Trump",
+      "titleOriginal": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "publishedAt": "2026-12-17T16:25:06.000Z"
+    },
+    {
+      "source": "New York Times",
       "title": "Kamala Harris pede salário mínimo de US $ 25 enquanto avalia a corrida de 2028",
       "titleOriginal": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html",
-      "publishedAt": "2026-12-17T16:18:46.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Veto de Trump a Epstein é anulado pela Câmara",
-      "titleOriginal": "Trump's Epstein veto overridden by House",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1ZSWjhGV1FkLTBwZGJnaHI5czlYdmRoY2hyVy04TG5qaXB1cURmbGlnWTRTdXprMWtnOEZZTUdoc0FtNzl1d1JlUS1nRHpTWkx3aEpYV3Nob3ZNYWFzMWlMMGVwdnFNYUZ3QXc1UXB5MTBObXlwcXk3MjJSdzBSZg?oc=5",
-      "publishedAt": "2026-12-17T16:08:09.000Z"
+      "publishedAt": "2026-12-17T16:18:47.000Z"
     },
     {
       "source": "The Hill",
@@ -45,6 +52,13 @@
       "publishedAt": "2026-12-17T16:02:21.000Z"
     },
     {
+      "source": "AP News",
+      "title": "Trump demite Tammy Bruce como vice-embaixadora dos EUA na ONU após turbulência, diz autoridade",
+      "titleOriginal": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil, official says",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmFIMHJKb1BXVUdQTmt3dnFPc0JpR2ZuNlYzamhyVGNoZHExeDhUbDR3azdZTVZ5emdrMGwxYm55VjdoMGRxRTRFd2pSQmxBcnMzY25nRTlkWVRZR29zeGpSbVZ6VHpsdEhMV1ZXbHlfNzFLaEJTaDBhRmN2NW9RLTRuc2d2N01zUFgtZmdXckdHUVpQSlNnMEJvaUU4QnZJbHBTX1hB?oc=5",
+      "publishedAt": "2026-12-17T16:02:00.000Z"
+    },
+    {
       "source": "The Hill",
       "title": "O alívio das sanções para Ruanda não é uma moeda de troca – deve ser conquistado",
       "titleOriginal": "Sanctions relief for Rwanda is not a bargaining chip — it must be earned",
@@ -52,25 +66,11 @@
       "publishedAt": "2026-12-17T16:00:00.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Gases tóxicos e vazamentos de diesel: sob Trump, os poluidores ficam impunes",
-      "titleOriginal": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "publishedAt": "2026-12-17T15:46:57.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Os democratas não são mais impopulares à medida que a favorabilidade dos republicanos cai: participe da discussão ao vivo",
-      "titleOriginal": "Democrats no longer unpopular as Republicans' favorability falls: Join the live discussion",
-      "link": "https://thehill.com/homenews/campaign/data-nerds/6287674-democrats-see-favorability-rising-post-midterms-live-discussion/",
-      "publishedAt": "2026-12-17T15:40:36.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Lutnick enfrenta o Congresso por alegações de contrabando de chips da Nvidia",
-      "titleOriginal": "Lutnick faces Congress over Nvidia chip-smuggling allegations",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5EMFJoZDlVZll4a1ZWTktrbmdJbFZYR0hQOWl2WHVITTBFTFNSQTh0amFmaFdtUklWcjY5dGlabnFPUTExcWw5WlllX2RGeGF5LXp0T3MtdGM3RzEtelRvME15bDFnUEc2QVBMMU5vNW1CeEZDQjlHVklMRng?oc=5",
-      "publishedAt": "2026-12-17T15:37:35.000Z"
+      "source": "AP News",
+      "title": "Lutnick diz que Alice Huang, empresária chinesa envolvida no escândalo da Nvidia, será indiciada em breve",
+      "titleOriginal": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+      "publishedAt": "2026-12-17T15:54:00.000Z"
     }
   ]
 }
