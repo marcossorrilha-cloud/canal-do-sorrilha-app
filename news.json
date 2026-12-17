@@ -1,20 +1,41 @@
 {
-  "updatedAt": "2026-12-17T21:14:29.098Z",
+  "updatedAt": "2026-12-17T21:30:13.890Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "Michigan aprova projeto de lei que obriga políticos a divulgar pagamentos a influenciadores",
+      "titleOriginal": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+      "link": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+      "publishedAt": "2026-12-17T21:25:22.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "El-Sayed sobre o desentendimento com Stevens no meio do mandato: \"Tive que vencer meu adversário nas primárias duas vezes\"",
+      "title": "Wright afirma que os EUA estão em negociações para enviar petróleo bruto para a China para refino",
+      "titleOriginal": "Wright claims US in talks to send crude oil to China for refining",
+      "link": "https://thehill.com/policy/energy-environment/6289103-trump-energy-secretary-china-oil-trade/",
+      "publishedAt": "2026-12-17T21:16:15.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Israel avança na aprovação de mais casas para colonos na Cisjordânia e outras notícias do Oriente Médio",
+      "titleOriginal": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
+      "publishedAt": "2026-12-17T21:11:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "El-Sayed sobre o desentendimento com Stevens nas eleições de meio de mandato: \"Tive que vencer meu adversário nas primárias duas vezes\"",
       "titleOriginal": "El-Sayed on midterm beef with Stevens: 'I had to beat my primary opponent twice'",
       "link": "https://thehill.com/homenews/campaign/6289096-stevens-endorses-rogers-controversy/",
       "publishedAt": "2026-12-17T21:09:18.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "O Congresso anula o veto de Trump ao projeto de lei Epstein",
-      "titleOriginal": "Congress Overrides Trump’s Veto of Epstein Bill",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
-      "publishedAt": "2026-12-17T21:01:13.000Z"
+      "source": "Axios",
+      "title": "Notícia exclusiva: Trump contrata Caroline Wren, uma \"verdadeira guerreira do MAGA\"",
+      "titleOriginal": "Scoop: Trump hires 'true MAGA warrior' Caroline Wren",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFRGdmVIeW02UXdmcmNCVmkyUE54RGVRSnRwU1dBVmZkYmNYSnN4ZUQ4SWRfOHppMFMzaVd3WVRpNlM3SlJtWDlKZVpHa3RMUUkwNnFYcXhoYkp6UkpBbUd6cUlScENQd2h0TVpERE50bDk4Y0lEdzBWdDdBN3c0c0JxZ2I0ZnQ1c0E?oc=5",
+      "publishedAt": "2026-12-17T20:56:01.000Z"
     },
     {
       "source": "Axios",
@@ -22,6 +43,13 @@
       "titleOriginal": "AG Blanche says he has no knowledge on Alice Huang indictment",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUNqcmpaTElkSVMxemJRbFhOX1E1dDZpbGZxdTRKXzRqcEJzbTA0QjV5OGUwTmFsU1c4LS0tM2FJMV84bXFEY0VmNzN0OFlsQi0wRk1HVzBGc0tGdXJsUTVFdmhmYmtWQXFzVkI3WWF3MGFSNzdPTklBWkktZndMWVlDbmFpNzl2?oc=5",
       "publishedAt": "2026-12-17T20:53:53.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O controle de Trump sobre o Partido Republicano parece estar enfraquecendo, à medida que os republicanos derrubam o veto ao projeto de lei Epstein e questionam Lutnick",
+      "titleOriginal": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "publishedAt": "2026-12-17T20:51:26.000Z"
     },
     {
       "source": "The Hill",
@@ -32,45 +60,17 @@
     },
     {
       "source": "New York Times",
-      "title": "Ossoff e DeSantis se enfrentam sobre imigração em possível prévia de 2028",
+      "title": "Ossoff e DeSantis se enfrentam sobre imigração em possível antecipação para 2028",
       "titleOriginal": "Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
       "publishedAt": "2026-12-17T20:46:14.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "A pressão para limitar os custos da insulina fica parada no Senado em meio à correria de fim de ano",
-      "titleOriginal": "Push to cap insulin costs stalls in Senate amid end-of-year scramble",
-      "link": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls/",
-      "publishedAt": "2026-12-17T20:40:19.000Z"
-    },
-    {
       "source": "AP News",
-      "title": "O secretário de Comércio, Lutnick, transfere a culpa pelas vendas de chips de IA da Nvidia em uma audiência combativa no Senado",
-      "titleOriginal": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-      "publishedAt": "2026-12-17T20:35:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Vítimas de Epstein processam o Departamento de Justiça para retardar a divulgação de mais documentos",
-      "titleOriginal": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-      "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
-      "publishedAt": "2026-12-17T20:30:58.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "A tentativa de Trump de colocar um aliado da Casa Branca na agência de fiscalização fracassa",
-      "titleOriginal": "Trump’s Push to Install White House Ally at Watchdog Agency Collapses",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html",
-      "publishedAt": "2026-12-17T20:29:38.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Quando os novos documentos de Epstein serão divulgados? Pode levar um tempo.",
-      "titleOriginal": "When Will New Epstein Files Be Released? It Could Take a While.",
-      "link": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
-      "publishedAt": "2026-12-17T20:25:19.000Z"
+      "title": "Projeto de lei sobre os registros de Epstein se torna lei após o Congresso, unido, anular rapidamente o veto de Trump",
+      "titleOriginal": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
+      "publishedAt": "2026-12-17T20:41:00.000Z"
     }
   ]
 }
