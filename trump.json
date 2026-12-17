@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T03:32:36.000Z",
+  "updatedAt": "2026-12-17T16:36:15.000Z",
   "source": "Silver Bulletin",
   "sourceUrl": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
-  "approval": 36.7,
-  "disapproval": 60,
-  "net": -23.3,
-  "trend": "Aprovação líquida de -23,3 (Silver Bulletin, 17/12/2026).",
+  "approval": 36.9,
+  "disapproval": 59.9,
+  "net": -23,
+  "trend": "Aprovação líquida de -23,0 (Silver Bulletin, 17/12/2026).",
   "stale": false
 }
