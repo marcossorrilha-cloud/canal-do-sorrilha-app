@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-17T02:26:40.319Z",
+  "updatedAt": "2026-12-17T03:32:33.517Z",
   "count": 10,
   "items": [
     {
       "source": "New York Times",
-      "title": "Gases tóxicos e vazamentos de diesel: sob Trump, os poluidores ficam impunes",
+      "title": "A onda democrata nas eleições de meio de mandato foi ainda maior do que parecia",
+      "titleOriginal": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared",
+      "link": "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html",
+      "publishedAt": "2026-12-17T03:02:19.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Liderança da Câmara dos Representantes fecha acordo bipartidário sobre os poderes de espionagem da FISA 702",
+      "titleOriginal": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+      "link": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+      "publishedAt": "2026-12-17T02:52:12.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O presidente do NRCC, Hudson, sobre sua derrota na reeleição: \"Não esperava por isso\"",
+      "titleOriginal": "NRCC chair Hudson on his reelection loss: 'Didn't see it coming'",
+      "link": "https://thehill.com/homenews/house/6286604-richard-hudson-nrcc-loss/",
+      "publishedAt": "2026-12-17T02:32:33.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O tumultuado mandato de Mike Johnson como presidente da Câmara dos Deputados chega ao fim",
+      "titleOriginal": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
+      "publishedAt": "2026-12-17T02:25:04.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "O Irã amplia os ataques para atingir embarcações que transportam de tudo, desde gás até cabras",
+      "titleOriginal": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
+      "publishedAt": "2026-12-17T02:00:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Gases tóxicos e vazamentos de diesel: no governo Trump, os poluidores ficam impunes",
       "titleOriginal": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
       "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
       "publishedAt": "2026-12-17T01:16:25.000Z"
     },
     {
       "source": "Axios",
-      "title": "“Alguém precisa conversar”: House Dems enxameiam o ICE em quatro frentes",
+      "title": "\"Alguém tem que falar\": democratas da Câmara atacam o ICE em quatro frentes",
       "titleOriginal": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JYVRPV291OW94d2t5bmJ0WmNGSDJOR1B4djVtX3dLcElLWmtxanppN01qWk84Y3A2b29GLUZiT1dJUXZVbGV1NXpqZkZydktmUTVMb2xWS2cwelAzMVNxMnJ0X01OSW9SWFBqeDdQdFF1ZGtCcDY4Mg?oc=5",
       "publishedAt": "2026-12-17T00:43:01.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Uma última tentativa para o NDAA na Câmara",
+      "title": "Uma última tentativa para a NDAA na Câmara dos Deputados",
       "titleOriginal": "A last-ditch attempt for the NDAA in the House",
       "link": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/",
       "publishedAt": "2026-12-17T00:27:10.000Z"
     },
     {
       "source": "Axios",
-      "title": "\"Eles capitularam\": a festa do chá dos democratas da Câmara teve um começo difícil",
+      "title": "\"Eles capitularam\": o Tea Party dos democratas da Câmara dos Deputados teve um começo difícil",
       "titleOriginal": "\"They capitulated\": House Democrats' tea party is off to a rough start",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdU1URU1SUVhPWmRtbmduS21rZEJ4cE9TUWxmZHB5cWk0MEI0TWFEUTRUaXRlQ0lzdm5tS0FXVU9NWGhZRE5HdnhEaVljUDhjU1dqdnFOMlNZSzRTX2tYZVNPMzlUb2hVRXQ4SVluNFJhWU5QNTBXU3NUY3c5ZUx1QTZZQVdTQQ?oc=5",
       "publishedAt": "2026-12-17T00:26:47.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Tafoya afirma que rejeitou a oferta de Trump para fazer campanha com ela durante o semestre",
+      "title": "Tafoya afirma que recusou a oferta de Trump de fazer campanha com ela durante as eleições de meio de mandato",
       "titleOriginal": "Tafoya claims she rejected Trump's offer to campaign with her during midterms",
       "link": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/",
       "publishedAt": "2026-12-17T00:00:52.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Senado se despede de Mitch McConnell após mandato histórico",
-      "titleOriginal": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
-      "publishedAt": "2026-12-16T23:37:16.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Lutnick faz defesa em preparação para audiência no Senado",
-      "titleOriginal": "Lutnick plays defense in preparation for Senate hearing",
-      "link": "https://thehill.com/newsletters/technology/6286431-lutnick-plays-defense-in-preparation-for-senate-hearing/",
-      "publishedAt": "2026-12-16T23:34:15.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "O fraudador acusado de ser usado como canal para o Irã se reuniu com Vance e Bessent",
-      "titleOriginal": "Accused fraudster used as conduit to Iran met with Vance and Bessent",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUDJ5UmRsWjZJNkR2MWdSUm9HNUZJRnNfbEZzQnRTTFU3MnNrRjItYktUeWhOelNteTBzUWZTY3BfclI2TVpMV3VuYjBRTDItcG1rYmhQbWdGWERrYjU3ZUdZcFhBWHFaZFBrWkpLdHdyYVNNWEdDRDVKYWRGQmN2c3ExYmdybUNX?oc=5",
-      "publishedAt": "2026-12-16T23:25:13.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "NPS permite armas em instalações de serviço do parque",
-      "titleOriginal": "NPS lets guns into park service facilities",
-      "link": "https://thehill.com/newsletters/energy-environment/6286369-nps-lets-guns-into-park-service-facilities/",
-      "publishedAt": "2026-12-16T23:19:56.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Houston é processado por impor limites à cooperação do ICE após a vitória dos democratas no Texas",
-      "titleOriginal": "Houston is sued over putting limits on ICE cooperation after Democrats win in Texas",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ0Z2MWIzck5vd2k5c2hnNkFySG4xcVc3QnBndEdVN1Rxb2V6bXQyZFpzeWc4YXVqM3hlUG9TX2RGX2MtYzJZMUEwZ3JGU0VRMi1zX0NRLTBvM0YyNTBzUFZHRnZNTkpieGlEU3FQdUpSLV9pRWM2MmdjYVdPdkJLY05ydnM3YkQzbFFpUEpQVU03WnBaSTY2T2syZw?oc=5",
-      "publishedAt": "2026-12-16T23:14:00.000Z"
     }
   ]
 }

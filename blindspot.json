@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-16T21:45:33.172Z",
-  "slot": "2026-12-16-PM",
+  "updatedAt": "2026-12-17T03:32:44.785Z",
+  "slot": "2026-12-17-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Toda a força policial de uma cidade de Oklahoma pede demissão após uma mulher de 70 anos ser atingida por um Taser",
-      "titleOriginal": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGZOblFfOXBUd0FZTEd6WTV4VTB2WkVVRThBMy1WQkt6Y1FCX0h6T2lsNV9uS05kS2lBMUpwaW9VQTdzYW9fOVd0WjJ4Mm9abmxvU0tKUWZyQ0lRWmVjNXcxenpKMEV4WmdjTGttdkkyVTliTTllRDVTTDEyTXpkaFdDc19uTFVjT3c?oc=5",
-      "source": "New York Times",
-      "coverage": 4
+      "title": "Quatro integrantes da força de paz mortos por ataque israelense a instalação da ONU na Síria",
+      "titleOriginal": "Four peacekeepers killed by Israeli strike on U.N. facility in Syria",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTk5b3VCeHFkdllZVXhLdkprVFVuNkhSbGN3QlFaakxiS3ByWTZEMng1NHBhbnJWSkFCSGdrbGFhYTIxVW9XSkRpbF9OT1ZyMzZCUVlfVHcyTXBxYm1GbDFQSl9PMlRTdGU3Qy02bEFQMlFucExyd2JILXd4TUZfZ2p3M212Qmd2NFBmNFUxcmpOZ09VRERQbGVZZE5aZlZpZzNlX2NxRWhNVjd5MXBwb1ln?oc=5",
+      "source": "Washington Post",
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Supremo Tribunal rejeita pedido de lutadora adolescente para proibir atletas trans em esportes escolares",
-      "titleOriginal": "Supreme Court Rejects Teen Wrestler’s Call to Ban Trans Athletes in School Sports",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdTlFd2FtaFNRZ3djR3AtYVNoTHF0TEtVZkJBbWE3UzV2Q2dwOG9TSFpENVFUa0t5R3Vqcm4xc0g3b284UlEtQTBKN2t0TGRCQ05LZmJOMkNUb19LMklUT0J0Ml9TZW50VjUwUDA0R0U3VXlvTjlKQmpSeXFLYVBNQ0ZwT2hDTHZEYkdxRDhXVlJJLTJfTEtkb3diUm1IUEtPbXlSdmw4eFVIbE1reWFBSlEyYUYxcTJKYThKcUVqd3hKQnc?oc=5",
+      "title": "Trump diz que conversou com Xi Jinping sobre o CEO da Nvidia, Jensen Huang",
+      "titleOriginal": "Trump Says He Spoke with Xi Jinping About Nvidia CEO Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMndhOEdzeVFBMlNuQkNYRkpVZ1VvX1dWZHJqd3dvSm1EMVVhcUdmRG5faTRvQ3hCMWVUVU45aU5zbGY4NnZzTkRIVmRvdzlJMUdKc2dWOGw4c0hoUHNFZUZqZngyTXJ0bHozV3J0Q1JDZVEzakpITjNpT3YtY04zM0xiYkUtZUdBNEQwa0NpX0s2R09YQTN4a09wd1g5c1A4NktuN0RFR1c0bWdDRjBXSU9n?oc=5",
       "source": "Breitbart",
       "coverage": 3
     }
