@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-17T09:52:02.027Z",
+  "updatedAt": "2026-12-17T10:33:30.983Z",
   "count": 10,
   "items": [
+    {
+      "source": "Wall Street Journal",
+      "title": "O mercado de escritórios sofisticados de Manhattan está entrando em uma nova era de ouro",
+      "titleOriginal": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQm5QQkY0LWtUYlBOeUQySFlpYTZNSnFubFZ0dnl3RTBTT2pjSlktaERuUEZmbnRHREh1Q3M5NzkyVEg2LXJnVU0yRTA3aVljUHBjNGdiNjJpaF9faFFNNEFEMzBfRXpIZ2pkWjVJNU1tdXdGUzlKWHJITV9FbG9GR0d5ak5rbHVrTjRSV0hzTVhtWUc5bkFNM0xSTkE1S2xNZGFQak9zRU13Tlc1aWlodXpneHI?oc=5",
+      "publishedAt": "2026-12-17T10:30:46.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Opinião | Trump se curva à Rússia – de novo",
+      "titleOriginal": "Opinion | Trump Bows to Russia—Again",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BbnRSQkpyMFdKdXRXMkVDSjQ5amxDdUJBYVRJOHp2akM1bWZ4ekNTTEVzSTdtZGZqNHFDeFBQaXBHc3phc21JbXJkWFNHTGo0TUpvRzdXSjZiWFN5S0ZRaTNINDN1Vjc0WDJxbzBXOA?oc=5",
+      "publishedAt": "2026-12-17T10:29:43.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Exclusivo | All Purpose, uma startup que busca encurralar enxames de IA, é avaliada em US$ 1 bilhão",
+      "titleOriginal": "Exclusive | All Purpose, a Startup Seeking to Corral AI Swarms, Is Valued at $1 Billion",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHJNZlZHdUxBTW1UNjRCZnZZcGlJaXVEZl9fbXRQVU1yc0Rucm95UmpyRDM2QlQ1cjQ3Z0p4RXZ4a3NpMUlPNFhpQXFDMzJUbl8wU0Z3T0JmckxOZFZhZ0xNNGhsRk1LbHg3RUtZT0NNS044X3dQUEdmY1BUSWpjYmZ1akNlaDN4VnQwWDRsZUhJSFhWdTloeHJnWE1oS3BzOXhib3F6U2xfQ3dIZ0xBRWsxZEIyRWNHN3pyRlJ3?oc=5",
+      "publishedAt": "2026-12-17T10:19:56.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump anuncia veto ao projeto de lei de arquivos de Epstein minutos antes de se tornar lei",
+      "titleOriginal": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "publishedAt": "2026-12-17T10:13:08.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Trump defende relacionamento com Putin no final da Cúpula do G-20",
+      "titleOriginal": "Trump Defends Putin Relationship as G-20 Summit Ends",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlJmYUh0emR4aThGRGxkb0lfTEhzQUxyTTYxa1Z4bWd5UW5PbkZ3ZzNNNGR3aWZfSkpRSGlyZWs1eHFodzNTT1VvNUNNWFYwWFVvX2xBTWtzVDhsSm51cUZGQTNFdnBTYzNNcU04Y2Q5R1ZzY0dzemJZTmU4NzlBVzAzYjNCOThiUk9EbEE2ZHVma3hmUXcyUENadGZzZw?oc=5",
+      "publishedAt": "2026-12-17T10:09:28.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Howard Lutnick enfrentará críticas do Senado sobre Nvidia e Jensen Huang",
+      "titleOriginal": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "publishedAt": "2026-12-17T10:05:04.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O Departamento de Justiça de Trump ainda busca dados eleitorais confidenciais dos estados",
+      "titleOriginal": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+      "publishedAt": "2026-12-17T10:04:24.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Como a campanha de influência secreta e de alta pressão da Nvidia remodelou a IA Regras",
+      "titleOriginal": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "publishedAt": "2026-12-17T10:03:13.000Z"
+    },
     {
       "source": "Wall Street Journal",
       "title": "A cansada subclasse da China transforma amargura econômica em poesia",
@@ -10,67 +66,11 @@
       "publishedAt": "2026-12-17T09:51:13.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Senadores filipinos consideram Sara Duterte culpada de riqueza inexplicável após julgamento de impeachment",
-      "titleOriginal": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-      "publishedAt": "2026-12-17T09:19:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "O veto de Trump ao projeto de lei de arquivos de Epstein atrai condenação bipartidária imediata",
-      "titleOriginal": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-      "publishedAt": "2026-12-17T08:37:04.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Congresso aprova projeto de lei para veteranos após amarga luta de financiamento",
-      "titleOriginal": "Congress Clears Veterans Bill After Bitter Funding Fight",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-      "publishedAt": "2026-12-17T07:40:31.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Trump veta novo projeto de lei de transparência de registros de Epstein",
-      "titleOriginal": "Trump Vetoes New Epstein Records Transparency Bill",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYlRYNlFjcXlVNTBJaV9EN3J3WjBnOWUycC1fMEt5OEV0TTNsV2F6VHNlbFhuSnZQMDlDTUQ3c0FJT0l6VVMwY2l3TnBlXzdRTTE1Wjh1NF9hTDJ0SHo5UWt0ejhtb190eDIyYktyTEdXeUVkVkNqa2plRUhTQTg?oc=5",
-      "publishedAt": "2026-12-17T05:38:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Projeto de reforma da segurança da aviação baseado na colisão aérea em DC é aprovado na Câmara e encaminhado ao presidente Trump",
-      "titleOriginal": "Aviation safety reform bill based on the DC midair collision passes House, heads to President Trump",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU2luVHhKR0lfbEhxY3VZU3dpeEtYblhHOGNsWlFLQUFiSW5VZl9GXzJHSHNxM2ROUU9wNWJEbnczR0R4VERHQU9HTXg4UUJ4NFpMVjNQTkR2ejNEWFUxN2gwb00xeE5yWnk1TmNERUZ3RndjeEpUZWJXWFREVUpBOGJzc3ZVa1VsQVpqNTJ2eV9BbFJScy1FcG9QZm5zWWtNdEZEU3hrVExncTUxblE?oc=5",
-      "publishedAt": "2026-12-17T04:50:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Câmara aprova extensão de curto prazo de medida divisiva de vigilância da segurança nacional",
-      "titleOriginal": "House approves short-term extension of divisive national security surveillance measure",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFlqYTY4OTl1YmVJZkV3VGVHaEprWE1TNXVCUnFCOXd0YmlmOTRPZl91bGtldEZCV2YxZXNXQWRGeFk1QTVHSkZ1bll3bFdGSXEwU0Zjd3Izd0FxeWVPenZVNEFHVGEycUJYQVR4Tk0zX3BUZS1nY2hCaTVDZ0RLQ1RmcG16N2J3bTJzUXhTQQ?oc=5",
-      "publishedAt": "2026-12-17T04:08:00.000Z"
-    },
-    {
       "source": "The Hill",
-      "title": "Kamala Harris ‘pensando ativamente’ na corrida de 2028",
-      "titleOriginal": "Kamala Harris ‘actively thinking’ about 2028 run",
-      "link": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
-      "publishedAt": "2026-12-17T03:51:31.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Câmara aprova projeto de lei de aviação motivado por acidente fatal no ar em DC, enviando-o para Trump",
-      "titleOriginal": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
-      "link": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
-      "publishedAt": "2026-12-17T03:44:04.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Serviço de Parques Nacionais permite que visitantes levem armas para instalações públicas",
-      "titleOriginal": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
-      "link": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-      "publishedAt": "2026-12-17T03:35:06.000Z"
+      "title": "Raskin lança investigação sobre a forma como o FBI lidou com o caso Huang",
+      "titleOriginal": "Raskin launches probe into FBI handling of Huang affair",
+      "link": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe/",
+      "publishedAt": "2026-12-17T09:45:00.000Z"
     }
   ]
 }
