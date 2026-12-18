@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-18T22:48:53.067Z",
+  "updatedAt": "2026-12-18T23:05:12.492Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "O Departamento de Defesa dos EUA (DOD) recua no avanço de alguns projetos eólicos e mantém outros congelados, alegam grupos de energias renováveis",
+      "title": "Rand Paul bloqueia esforço bipartidário para limitar o preço da insulina a US$ 35",
+      "titleOriginal": "Rand Paul blocks bipartisan effort to cap insulin at $35",
+      "link": "https://thehill.com/policy/healthcare/6292114-rand-paul-blocks-insulin-act/",
+      "publishedAt": "2026-12-18T23:00:55.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O Departamento de Defesa dos EUA recua no avanço de alguns projetos eólicos e mantém outros congelados, alegam grupos de energias renováveis",
       "titleOriginal": "DOD walks back advancement of some wind projects and keeps freezing others, renewables groups allege",
       "link": "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
       "publishedAt": "2026-12-18T22:36:39.000Z"
@@ -25,21 +32,21 @@
     },
     {
       "source": "The Hill",
-      "title": "Senado se prepara para um longo fim de semana enquanto os democratas tentam ganhar tempo",
-      "titleOriginal": "Senate digs in for long weekend as Democrats seek to run out the clock",
+      "title": "O Senado se prepara para um longo fim de semana de trabalho, enquanto os democratas tentam ganhar tempo",
+      "titleOriginal": "Senate digs in for long working weekend as Democrats seek to run out the clock",
       "link": "https://thehill.com/homenews/senate/6291874-senate-republicans-threaten-long-weekend/",
       "publishedAt": "2026-12-18T22:13:01.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O Departamento de Justiça dos EUA adverte Smith sobre a publicação de um livro sem a revisão do manuscrito por parte do órgão",
+      "title": "O Departamento de Justiça dos EUA adverte Smith sobre a publicação de um livro sem que o órgão tenha revisado seu manuscrito",
       "titleOriginal": "DOJ warns Smith on publishing book without its review of his manuscript",
       "link": "https://thehill.com/homenews/administration/6291981-doj-warns-smith-manuscript/",
       "publishedAt": "2026-12-18T22:08:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Conselheiro econômico de Trump: Lutnick \"falou a verdade por si mesmo\"",
+      "title": "Conselheiro econômico de Trump: Lutnick \"falou sinceramente por si mesmo\"",
       "titleOriginal": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
       "link": "https://thehill.com/homenews/administration/6291849-hassett-defends-lutnick-testimony/",
       "publishedAt": "2026-12-18T21:37:30.000Z"
@@ -59,15 +66,8 @@
       "publishedAt": "2026-12-18T21:32:00.000Z"
     },
     {
-      "source": "Axios",
-      "title": "Mangione é condenado a mais de 35 anos pelo assassinato do CEO da UnitedHealthcare",
-      "titleOriginal": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oRlozWjlDSk1KdGVEUHNYdzNXRkFtMENleHJmUmJQam9JNGQ1U2hDTjVySXJRWk9zNUJHaHlXbzZiYWwwdFQybE9TZWxwMkUydGlYTW9uWlZWUkZmNTZtNzJhVkMxdFBzV2dKdmxkNWhSNHJ2M0FzNA?oc=5",
-      "publishedAt": "2026-12-18T21:31:04.000Z"
-    },
-    {
       "source": "AP News",
-      "title": "Tribunal de Recursos de Indiana anula condenações e sentença de 130 anos pelos assassinatos de adolescentes em Delphi",
+      "title": "Tribunal de Recursos de Indiana anula condenações e sentença de 130 anos por assassinatos de adolescentes em Delphi",
       "titleOriginal": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
       "publishedAt": "2026-12-18T21:24:00.000Z"
