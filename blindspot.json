@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-18T06:36:49.781Z",
-  "slot": "2026-12-18-AM",
+  "updatedAt": "2026-12-18T18:56:06.749Z",
+  "slot": "2026-12-18-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Legislador democrata exige briefing da Nvidia do procurador-geral e diretor do FBI",
-      "titleOriginal": "Democratic lawmaker demands Nvidia briefing from attorney general, FBI director",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnZtR2dVWWxBdF9pUTN5UGp1QVNpeTJDUU9hNUtKVmp6N3dVOUVuMWh3WWlKa2wyZ3JpdHVKMUJNUXJJTXlMaUhSeENXbllvUFI1TUVmd01TRGZOY2lrZmpEOUJ1clFlLWZFSF9kM2Nwc0Jub1JUbVdEdktISlNVNXBJU1FnUEdhTG51MFozWXNQUlRNdjgxV0htQTFrMVVmbW5wT3pVMXpWbEY2YktBbTBIRkxaM3VUR0daQnpISER2VUU?oc=5",
-      "source": "Washington Post",
+      "title": "O Departamento de Justiça dos EUA tentou interrogar o braço direito de Lutnick sobre seu papel na investigação de contrabando de chips da Nvidia, segundo fontes",
+      "titleOriginal": "DOJ Sought To Question Lutnick Lieutenant Over Role In Nvidia Chip Smuggling Probe, Sources Say",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRnVFa2F1NkNHUC1aNkIxRWRVeXBCbXh6bzNqMW15NDZrQW1FTm1ieHVLbmRMamlISTZUVXpXakxGYVRkWlpxejNVSVRyNGtKV0RsUGRodmthZVhiWDlfMm5xbFdZT2NRZm1rdFJreDlhaENPMndhM1pRTUdDcVhKVmlwQzZ0VnRMUVpaSTdLcUlQWUhpcXBMWTYySnRMUdIBowFBVV95cUxPWm9KUks5RnNvNUI5S2Nvc0d3VGZpNVpJbGlJX2R1Q2xjbWZxeWd0Z1V2a01pSEJnVWpVR3dfajl6ck1WN0ZJZ3J3TmpLcWo3ak8yQ08ySjlNR0kzMnhveG9qWS04eGozUzlQeXcwTjFzVlA1eTZ0T2ZVVVd2NFVTa0JJWWRpWW1BeHo4aWMxU2hPZzNBTHpJUURERWx4VGJvaDBv?oc=5",
+      "source": "HuffPost",
       "coverage": 4
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "SF DA diz que o agente federal foi ‘encurralado’ por um professor da Califórnia antes do tiroteio mortal e ‘não tinha o dever de recuar’",
-      "titleOriginal": "SF DA says federal agent was ‘boxed in’ by California teacher before deadly shooting and had ‘no duty to retreat’",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSHVYVUpzZTdsTXotaEJhN0lrYjZkZTBFaklaQkdVbTE0TlpFSmxBd1ZONFJBQ0RxaHg3R3lNaVFFdkl0V29tMDZoZVJILVhVWHh3VVlwaUh6QmJHdnk0aFU0VENiOEVYYXlURVBVSEpLcXNyYnNXTWphUUdoOGNBSnFwNVh3MjVwX2xZUVVpeWg1M3dVZHJkT1QyUQ?oc=5",
-      "source": "New York Post",
+      "title": "Howard Lutnick enfrenta escrutínio por exportações de chips para a China",
+      "titleOriginal": "Howard Lutnick Faces Scrutiny over Chip Exports to China",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLWVUWVVManl3Q2xJT2tvNzdXWjdpNjkxVlBkcmVWNWwxM0JLTEhpUnd1X1gweEJCTGJlN3BTTHFuSzlrMkMxZGpNeUZJUnhjZXF5RmN5QndkNnJ6a2RjbVJUaDdsblBWNFpLWmVNUFYxb3pBNjdnSnJMcHgzSEhMenEzaTNXbXZ5UHRHV0VNOE5NdmlUdWc?oc=5",
+      "source": "National Review",
       "coverage": 3
     }
   ]
