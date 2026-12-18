@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-17T21:30:13.890Z",
+  "updatedAt": "2026-12-18T00:40:27.737Z",
   "count": 10,
   "items": [
     {
+      "source": "The Hill",
+      "title": "Texas Republican calls for firing of Pentagon's No. 3 official",
+      "titleOriginal": "Texas Republican calls for firing of Pentagon's No. 3 official",
+      "link": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/",
+      "publishedAt": "2026-12-18T00:30:42.000Z"
+    },
+    {
       "source": "New York Times",
-      "title": "Michigan aprova projeto de lei que obriga políticos a divulgar pagamentos a influenciadores",
-      "titleOriginal": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
-      "link": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
-      "publishedAt": "2026-12-17T21:25:22.000Z"
+      "title": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
+      "titleOriginal": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
+      "publishedAt": "2026-12-18T00:12:24.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Wright afirma que os EUA estão em negociações para enviar petróleo bruto para a China para refino",
-      "titleOriginal": "Wright claims US in talks to send crude oil to China for refining",
-      "link": "https://thehill.com/policy/energy-environment/6289103-trump-energy-secretary-china-oil-trade/",
-      "publishedAt": "2026-12-17T21:16:15.000Z"
+      "title": "State Department takes systems offline over potential data breach: Report",
+      "titleOriginal": "State Department takes systems offline over potential data breach: Report",
+      "link": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/",
+      "publishedAt": "2026-12-18T00:01:21.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump Faces a Festivus of Republican Grievances",
+      "titleOriginal": "Trump Faces a Festivus of Republican Grievances",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans.html",
+      "publishedAt": "2026-12-17T23:38:16.000Z"
     },
     {
       "source": "AP News",
-      "title": "Israel avança na aprovação de mais casas para colonos na Cisjordânia e outras notícias do Oriente Médio",
-      "titleOriginal": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
-      "publishedAt": "2026-12-17T21:11:00.000Z"
+      "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+      "titleOriginal": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5",
+      "publishedAt": "2026-12-17T23:30:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "titleOriginal": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+      "publishedAt": "2026-12-17T23:21:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "El-Sayed sobre o desentendimento com Stevens nas eleições de meio de mandato: \"Tive que vencer meu adversário nas primárias duas vezes\"",
-      "titleOriginal": "El-Sayed on midterm beef with Stevens: 'I had to beat my primary opponent twice'",
-      "link": "https://thehill.com/homenews/campaign/6289096-stevens-endorses-rogers-controversy/",
-      "publishedAt": "2026-12-17T21:09:18.000Z"
+      "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
+      "titleOriginal": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
+      "link": "https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter/",
+      "publishedAt": "2026-12-17T23:20:04.000Z"
     },
     {
-      "source": "Axios",
-      "title": "Notícia exclusiva: Trump contrata Caroline Wren, uma \"verdadeira guerreira do MAGA\"",
-      "titleOriginal": "Scoop: Trump hires 'true MAGA warrior' Caroline Wren",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZFRGdmVIeW02UXdmcmNCVmkyUE54RGVRSnRwU1dBVmZkYmNYSnN4ZUQ4SWRfOHppMFMzaVd3WVRpNlM3SlJtWDlKZVpHa3RMUUkwNnFYcXhoYkp6UkpBbUd6cUlScENQd2h0TVpERE50bDk4Y0lEdzBWdDdBN3c0c0JxZ2I0ZnQ1c0E?oc=5",
-      "publishedAt": "2026-12-17T20:56:01.000Z"
+      "source": "The Hill",
+      "title": "Congress passes bipartisan parks bill",
+      "titleOriginal": "Congress passes bipartisan parks bill",
+      "link": "https://thehill.com/newsletters/energy-environment/6289532-congress-passes-bipartisan-parks-bill/",
+      "publishedAt": "2026-12-17T23:05:53.000Z"
     },
     {
-      "source": "Axios",
-      "title": "O procurador-geral Blanche afirma não ter conhecimento da acusação contra Alice Huang",
-      "titleOriginal": "AG Blanche says he has no knowledge on Alice Huang indictment",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUNqcmpaTElkSVMxemJRbFhOX1E1dDZpbGZxdTRKXzRqcEJzbTA0QjV5OGUwTmFsU1c4LS0tM2FJMV84bXFEY0VmNzN0OFlsQi0wRk1HVzBGc0tGdXJsUTVFdmhmYmtWQXFzVkI3WWF3MGFSNzdPTklBWkktZndMWVlDbmFpNzl2?oc=5",
-      "publishedAt": "2026-12-17T20:53:53.000Z"
+      "source": "The Hill",
+      "title": "California Attorney General Bonta suing Trump over frozen Medicaid funds",
+      "titleOriginal": "California Attorney General Bonta suing Trump over frozen Medicaid funds",
+      "link": "https://thehill.com/policy/healthcare/6289037-bonta-trump-medicaid-lawsuit/",
+      "publishedAt": "2026-12-17T22:53:19.000Z"
     },
     {
       "source": "New York Times",
-      "title": "O controle de Trump sobre o Partido Republicano parece estar enfraquecendo, à medida que os republicanos derrubam o veto ao projeto de lei Epstein e questionam Lutnick",
+      "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
       "titleOriginal": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
-      "publishedAt": "2026-12-17T20:51:26.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump diz que Lutnick \"se defendeu muito bem\" no Senado",
-      "titleOriginal": "Trump says Lutnick 'defended himself very well' in Senate",
-      "link": "https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing/",
-      "publishedAt": "2026-12-17T20:50:46.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Ossoff e DeSantis se enfrentam sobre imigração em possível antecipação para 2028",
-      "titleOriginal": "Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
-      "publishedAt": "2026-12-17T20:46:14.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Projeto de lei sobre os registros de Epstein se torna lei após o Congresso, unido, anular rapidamente o veto de Trump",
-      "titleOriginal": "Epstein records bill becomes law as a united Congress swiftly overrides Trump’s veto",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
-      "publishedAt": "2026-12-17T20:41:00.000Z"
+      "publishedAt": "2026-12-17T22:37:50.000Z"
     }
   ]
 }
