@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-19T02:39:53.927Z",
+  "updatedAt": "2026-12-19T07:56:04.245Z",
   "count": 10,
   "items": [
+    {
+      "source": "New York Times",
+      "title": "Juiz ordena que a administração Trump restaure bilhões em subsídios aos Estados Azuis",
+      "titleOriginal": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "publishedAt": "2026-12-19T05:26:16.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Drones russos transformaram esta cidade ucraniana em uma zona de matança para os poucos residentes restantes",
+      "titleOriginal": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
+      "publishedAt": "2026-12-19T05:01:00.000Z"
+    },
     {
       "source": "New York Times",
       "title": "Rochester, Nova York, processa Trump pela renomeação do Lago Ontário",
@@ -25,31 +39,31 @@
     },
     {
       "source": "Wall Street Journal",
-      "title": "EUA enviam fuzileiros navais para Guantánamo enquanto Trump suspende ameaça militar sobre Havana",
-      "titleOriginal": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
+      "title": "EUA enviam fuzileiros navais para a Baía de Guantánamo enquanto Trump suspende ameaça militar sobre Havana",
+      "titleOriginal": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXp2R2RqTEh4dld4MEhxUnVGX3p6Z0RDOEt4T3d6QVlmRlJJTnBacThfMFQ2RC1Vc3FiVWZRQlpQeEJoU3VsTjFXRHpURW0yc3hDQTZhRTAzVlppdzlnT3hidl9nei0xTnRaZmFqVURrMmRtRWQ0OTN3d0RUaGlKNFd5d24ycG9KVTJOVDdB?oc=5",
       "publishedAt": "2026-12-19T01:00:00.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Administração Trump ignora Congresso para adiantar quase US$ 7 bilhões em armas para Israel",
-      "titleOriginal": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-      "publishedAt": "2026-12-19T00:58:50.000Z"
+      "source": "AP News",
+      "title": "Motorista que matou mulher em encontro violento no trânsito ligou para o 911 após disparar uma arma, disse a polícia de São Francisco",
+      "titleOriginal": "Driver who killed woman in road rage encounter called 911 after firing gun, San Francisco police say",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUVrQkstZThjUFNzdDZ2Z25aVXJvQ0U2N0FWOUktVnRNQ0RUdWpZYnAtS2s1UHI3QlN0NlcwSzgxUG9zLTlTNnA3QWdqUTVSMjREQkN1YUtvSEhGSklNY190MTNfaFBkY3VrSndMZFc2cV9WeTZxMUo4ZTJ4TC0zLXdIZEtWZHJRM042NTZmTDh5Skxvd1k2bEJLUGpORlZhZDhGb3hkOFZ3LXRpc0NWYg?oc=5",
+      "publishedAt": "2026-12-19T00:51:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "'Skinny NDAA' ganha força, mas senadores importantes exigem votação do projeto de defesa completo de US $ 1,15 trilhão",
+      "title": "'Skinny NDAA' ganha força, mas senadores importantes exigem votação do projeto de defesa completo de US$ 1,15 trilhão",
       "titleOriginal": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
       "link": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
       "publishedAt": "2026-12-19T00:46:49.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Trump diz que se reunirá no próximo ano com Kim Jong Un enquanto ameaça retirar tropas da Coreia do Sul",
-      "titleOriginal": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-      "publishedAt": "2026-12-19T00:05:00.000Z"
+      "source": "Wall Street Journal",
+      "title": "O truque de mágica mais difícil de Hollywood: o remake de ‘Harry Potter’ de US$ 2 bilhões para a TV",
+      "titleOriginal": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2UyY0J2SVVpSGNhRnJiRzVwZ0phVmliZUNxbFNqQTM5T1h2V1A5djg1eWM1MG40NDkyZ3Y5bGJkVzhZLXo0dHRMcTc3ejNzd2k3VkpUYkloYXNwRV9hTUlmVFd4VzhaWjlOR0l6NE96Wk9xd3dkUldXRzVWNG1FZVprcGN2enNmdzBZbFlXVFhFcm90WC1YUnNn?oc=5",
+      "publishedAt": "2026-12-19T00:00:00.000Z"
     },
     {
       "source": "New York Times",
@@ -57,20 +71,6 @@
       "titleOriginal": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
       "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
       "publishedAt": "2026-12-18T23:41:05.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "O truque de mágica mais difícil de Hollywood: o remake de ‘Harry Potter’ de US$ 2 bilhões para a TV",
-      "titleOriginal": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2UyY0J2SVVpSGNhRnJiRzVwZ0phVmliZUNxbFNqQTM5T1h2V1A5djg1eWM1MG40NDkyZ3Y5bGJkVzhZLXo0dHRMcTc3ejNzd2k3VkpUYkloYXNwRV9hTUlmVFd4VzhaWjlOR0l6NE96Wk9xd3dkUldXRzVWNG1FZVprcGN2enNmdzBZbFlXVFhFcm90WC1YUnNn?oc=5",
-      "publishedAt": "2026-12-18T23:34:06.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Exclusivo | Kroger contrata ex-executivo do Walmart para escolher produtos e definir preços",
-      "titleOriginal": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkpjS1k3QS14dXdwdnVUVWwzaDNQSldHTUV6VC1lVWd4M2RVUHNPMWVDUk9OdTZVT0xKMEI0aHNJMGV2RU43eEpja0x3MW04dnVadVBISmN2ZFlnT28ydGx4eDBWTi1XTXhQQU0yUjlDUG9fc1ZEVG9DdS1GWlA3OFJFaFduR2xra05ENlF4LTVnR0NhTVJtZWFuYzhMTDlmVlJOTXJwaFA4VUVTcXAtR3VlOGM?oc=5",
-      "publishedAt": "2026-12-18T23:27:00.000Z"
     }
   ]
 }
