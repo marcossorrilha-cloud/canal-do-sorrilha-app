@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-19T02:12:10.263Z",
+  "updatedAt": "2026-12-19T02:39:53.927Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "Rochester, Nova York, processa Trump pela renomeação do Lago Ontário",
+      "titleOriginal": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+      "publishedAt": "2026-12-19T02:20:02.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Trump: NDAA needed to 'finish the job' in Iran",
+      "title": "Trump: NDAA precisava ‘terminar o trabalho’ no Irã",
       "titleOriginal": "Trump: NDAA needed to 'finish the job' in Iran",
       "link": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/",
       "publishedAt": "2026-12-19T01:45:34.000Z"
     },
     {
+      "source": "AP News",
+      "title": "O presidente da Suprema Corte do Arkansas desafia suspensão em meio a escândalo de exame da ordem",
+      "titleOriginal": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+      "publishedAt": "2026-12-19T01:05:00.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
+      "title": "EUA enviam fuzileiros navais para Guantánamo enquanto Trump suspende ameaça militar sobre Havana",
       "titleOriginal": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOXp2R2RqTEh4dld4MEhxUnVGX3p6Z0RDOEt4T3d6QVlmRlJJTnBacThfMFQ2RC1Vc3FiVWZRQlpQeEJoU3VsTjFXRHpURW0yc3hDQTZhRTAzVlppdzlnT3hidl9nei0xTnRaZmFqVURrMmRtRWQ0OTN3d0RUaGlKNFd5d24ycG9KVTJOVDdB?oc=5",
       "publishedAt": "2026-12-19T01:00:00.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "title": "Administração Trump ignora Congresso para adiantar quase US$ 7 bilhões em armas para Israel",
       "titleOriginal": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
       "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
       "publishedAt": "2026-12-19T00:58:50.000Z"
     },
     {
       "source": "The Hill",
-      "title": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
+      "title": "'Skinny NDAA' ganha força, mas senadores importantes exigem votação do projeto de defesa completo de US $ 1,15 trilhão",
       "titleOriginal": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
       "link": "https://thehill.com/homenews/senate/6292324-senate-skinny-ndaa-traction/",
       "publishedAt": "2026-12-19T00:46:49.000Z"
     },
     {
       "source": "AP News",
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "title": "Trump diz que se reunirá no próximo ano com Kim Jong Un enquanto ameaça retirar tropas da Coreia do Sul",
       "titleOriginal": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
       "publishedAt": "2026-12-19T00:05:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Donald Trump",
-      "titleOriginal": "Donald Trump",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
-      "publishedAt": "2026-12-19T00:00:47.000Z"
-    },
-    {
       "source": "New York Times",
-      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "title": "Trump não é o único presidente que Jensen Huang pressionou na China",
       "titleOriginal": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
       "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
       "publishedAt": "2026-12-18T23:41:05.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+      "title": "O truque de mágica mais difícil de Hollywood: o remake de ‘Harry Potter’ de US$ 2 bilhões para a TV",
       "titleOriginal": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU2UyY0J2SVVpSGNhRnJiRzVwZ0phVmliZUNxbFNqQTM5T1h2V1A5djg1eWM1MG40NDkyZ3Y5bGJkVzhZLXo0dHRMcTc3ejNzd2k3VkpUYkloYXNwRV9hTUlmVFd4VzhaWjlOR0l6NE96Wk9xd3dkUldXRzVWNG1FZVprcGN2enNmdzBZbFlXVFhFcm90WC1YUnNn?oc=5",
       "publishedAt": "2026-12-18T23:34:06.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
+      "title": "Exclusivo | Kroger contrata ex-executivo do Walmart para escolher produtos e definir preços",
       "titleOriginal": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkpjS1k3QS14dXdwdnVUVWwzaDNQSldHTUV6VC1lVWd4M2RVUHNPMWVDUk9OdTZVT0xKMEI0aHNJMGV2RU43eEpja0x3MW04dnVadVBISmN2ZFlnT28ydGx4eDBWTi1XTXhQQU0yUjlDUG9fc1ZEVG9DdS1GWlA3OFJFaFduR2xra05ENlF4LTVnR0NhTVJtZWFuYzhMTDlmVlJOTXJwaFA4VUVTcXAtR3VlOGM?oc=5",
       "publishedAt": "2026-12-18T23:27:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Congress hits crunch time on chip bills",
-      "titleOriginal": "Congress hits crunch time on chip bills",
-      "link": "https://thehill.com/newsletters/technology/6292199-senate-makes-last-ditch-effort-on-chip-bills/",
-      "publishedAt": "2026-12-18T23:19:11.000Z"
     }
   ]
 }
