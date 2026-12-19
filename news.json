@@ -1,13 +1,27 @@
 {
-  "updatedAt": "2026-12-19T22:10:33.057Z",
+  "updatedAt": "2026-12-19T22:32:33.099Z",
   "count": 10,
   "items": [
+    {
+      "source": "The Hill",
+      "title": "Suprema Corte aumenta a aposta na disputa com o Departamento de Justiça sobre o vazamento do caso Dobbs: NYT",
+      "titleOriginal": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
+      "link": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+      "publishedAt": "2026-12-19T22:18:22.000Z"
+    },
     {
       "source": "New York Times",
       "title": "JD Vance é vaiado durante discurso em conferência conservadora",
       "titleOriginal": "JD Vance Is Jeered During Speech at Conservative Conference",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
       "publishedAt": "2026-12-19T21:48:06.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "O Supremo Tribunal de Ohio mantém a proibição estadual de terapia hormonal e bloqueadores da puberdade para jovens trans",
+      "titleOriginal": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE?oc=5",
+      "publishedAt": "2026-12-19T21:36:00.000Z"
     },
     {
       "source": "Wall Street Journal",
@@ -31,8 +45,15 @@
       "publishedAt": "2026-12-19T20:37:33.000Z"
     },
     {
+      "source": "AP News",
+      "title": "Pequenas multidões na França desafiam as proibições de protestos contra o custo de vida, enquanto 70 mil policiais são mobilizados",
+      "titleOriginal": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
+      "publishedAt": "2026-12-19T20:06:00.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "Caso de assassinato no metrô de Nova York coloca em evidência as leis para jovens infratores",
+      "title": "Caso de assassinato no metrô de Nova York coloca em destaque as leis para jovens infratores",
       "titleOriginal": "New York Subway Killing Case Puts Spotlight on Youth Offender Laws",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbmZYQzE4M1pUUlJKeUpvVm5oNmZBVy1WTU9LVGgwOHB4cFRMVG1GOGRrY25MQ1VMblN6MnU1c3lRd1M5UDVVdkt5dmF1TjhhZ2xXdW9vOWpYSXQ2VDgydy12WUtfdnpqZnE3a1VJV2lWOFAtX1MtQUI2Z2pMdlhVYUZTQTE5bnQ5aHNoZThxZXpJT2gwYlpPNnR0N0ZjVmxhOVpFblh6bXpUSjQ?oc=5",
       "publishedAt": "2026-12-19T20:02:00.000Z"
@@ -46,31 +67,10 @@
     },
     {
       "source": "The Hill",
-      "title": "As políticas de imigração economicamente tolas de Trump estão prejudicando os Estados Unidos",
+      "title": "As políticas de imigração economicamente insensatas de Trump estão prejudicando os Estados Unidos",
       "titleOriginal": "Trump’s economically foolish immigration policies are hurting America",
       "link": "https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/",
       "publishedAt": "2026-12-19T19:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Rick Scott suspende o pacote de saúde e pede a inclusão de seu projeto de lei sobre medicamentos prescritos",
-      "titleOriginal": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
-      "link": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
-      "publishedAt": "2026-12-19T18:43:28.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Parceiro de negócios dos Emirados Árabes Unidos da família Trump é acusado de obter vantagem na disputa por uma mina de ouro venezuelana",
-      "titleOriginal": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEZ3bXlTWWpsWDVRdFJ2OUE2T3hsbUFIVnozSVpOUE1XajZiNURLRWdHWVNwZTFWSjNkaXBWVmFyZjlBVkFuMnlhZklvZmFZWng3OEZubUJaRkROSElHdGxUSjVrVHRNQ1JScEt2M0g3Uzl5dncwTDdJY255UklaM0FQVVlFWjhOTWFmWXpqSWN5LWdWVTFKX2NDR3hvQkF2UXJZRnRSdmRyOC1qYzZEOVRvZUM1Y05xNkpGWUcxbl9LZjhPdGNHVFVWUEFlMExBampNTjVVUUcwanBw?oc=5",
-      "publishedAt": "2026-12-19T18:43:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Pequenas multidões na França desafiam as proibições aos protestos contra o custo de vida, enquanto 70 mil policiais são mobilizados",
-      "titleOriginal": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ?oc=5",
-      "publishedAt": "2026-12-19T18:34:00.000Z"
     }
   ]
 }
