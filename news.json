@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-20T18:49:49.889Z",
+  "updatedAt": "2026-12-20T22:24:55.517Z",
   "count": 10,
   "items": [
     {
-      "source": "New York Times",
-      "title": "A pesquisa sobre o câncer foi prejudicada durante o governo Trump",
-      "titleOriginal": "Cancer Research Has Been Disrupted Under Trump",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-      "publishedAt": "2026-12-20T18:38:26.000Z"
+      "source": "The Hill",
+      "title": "Os democratas, após grandes vitórias nas eleições de meio de mandato, temem prometer demais aos eleitores",
+      "titleOriginal": "Democrats, after huge midterm victories, worry about over-promising to voters",
+      "link": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
+      "publishedAt": "2026-12-20T22:00:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Sanders diz que \"não tem desculpas\" depois de não aprovar o projeto de lei anual de defesa",
-      "titleOriginal": "Sanders says he has 'no apologies' after not passing annual defense bill",
-      "link": "https://thehill.com/homenews/senate/6293324-sanders-no-apology-ndaa-vote/",
-      "publishedAt": "2026-12-20T18:36:56.000Z"
+      "title": "Esta semana no Congresso: a Câmara realiza as últimas votações do ano",
+      "titleOriginal": "This week on the Hill: House holds last votes of the year",
+      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/",
+      "publishedAt": "2026-12-20T22:00:00.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Atualizações em tempo real: o governo em fim de mandato chega ao fim após as primeiras votações no Senado",
-      "titleOriginal": "Live updates: Lame-duck winds down after early Senate votes",
-      "link": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
-      "publishedAt": "2026-12-20T18:18:29.000Z"
+      "source": "Wall Street Journal",
+      "title": "Opinião | Vladimir Putin responde a perguntas",
+      "titleOriginal": "Opinion | Vladimir Putin Takes Questions",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcGhYRC1XdmVPREpQeVBIc2RPMkR5NnNad0dLNXd5cVE0Q19DajJPR2FtR09yZlVDYWdGeWtmR0RsWUhqdFloTnlyR3RrRUlGYWcyVmlrUG1wYkZQdWJ5ems1MmRHXzZiMEo2MHp2b084TFlvb1E?oc=5",
+      "publishedAt": "2026-12-20T21:46:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "\"Guerra Mundial Z\" faz sucesso nas bilheterias apesar das críticas negativas, enquanto \"Duna\" conquista o público",
-      "titleOriginal": "'Doomsday' leads a box-office bonanza despite bad reviews as 'Dune' scores with audiences",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTZpR0kxVnctWU12M3BFcW1BZXVBUGh2S1JJeVVyczV6NklOcWVES01zTHBwaUx1ZGJCb3NGcUt1aFc0YTlvZ1BNekY2cS1wakZVSGVuekpIMVI1d1BpWFg4LW9tZlRFOERheEFRLVAyWXpTcW0wUWVMX3pNbzV6a01CaXNqMVpIdU1ZSFljalNQcHpKVVdXcQ?oc=5",
-      "publishedAt": "2026-12-20T17:46:00.000Z"
+      "source": "Wall Street Journal",
+      "title": "Relatório de riscos da manhã: Lutnick enfrenta um interrogatório bipartidário",
+      "titleOriginal": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVd0ZkE5bU9yMmw4VkJib19xaUVHR3FqZnJMN1N2Vlo2VkM2R01jSWZFV0d5b1Y0UjR5YlZWaWYxT1VFTmoxREJIN0tCSmdreVNyV09MaWVvN1dfTXVDRk1qMVR0QVJzY2dCY3RqQ0JGMjlrbU5idHBFNlV0TG8zUEtzakx2amk4emtHR2JhbE4td29SamRYa0d2V2Y4NkZESVRxTXZlRzdmUzROZW80?oc=5",
+      "publishedAt": "2026-12-20T21:32:10.000Z"
     },
     {
-      "source": "Axios",
-      "title": "A mensagem de Eisenkot para Trump: \"Não vou mentir para você\"",
-      "titleOriginal": "Eisenkot's message to Trump: I won't BS you",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01LTNBUkxYWFRDYm9fOEUybW9neU15NnI5UVlRcHVxbzBmQTY2R2djWWVmQ0NPNjVVWWVubTlxVGxLaWwySEdFZzd6YXVpVGNBZURoakozR3lSM3hCQWpGVGxodGtDTEcwdzhzdXhfR2l5cW1YQzF1Nl9Mc0pkdw?oc=5",
-      "publishedAt": "2026-12-20T17:44:38.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Governos do norte do estado de Nova York processam Trump por renomear o Lago Ontário",
-      "titleOriginal": "Upstate New York governments sue Trump over renaming Lake Ontario",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5",
-      "publishedAt": "2026-12-20T17:29:00.000Z"
+      "source": "Wall Street Journal",
+      "title": "Banco Central da Rússia alerta para aumentos nas taxas em 2027",
+      "titleOriginal": "Russia’s Central Bank Warns of Rate Rises in 2027",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5",
+      "publishedAt": "2026-12-20T21:15:34.000Z"
     },
     {
       "source": "New York Times",
-      "title": "A bolha do MAGA na praia, onde o trumpismo segue vivo",
-      "titleOriginal": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-      "publishedAt": "2026-12-20T17:23:02.000Z"
+      "title": "John McEntee, um leal a Trump, atrapalha o retorno político de Vance",
+      "titleOriginal": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+      "publishedAt": "2026-12-20T21:08:29.000Z"
     },
     {
-      "source": "Axios",
-      "title": "Senado aprova amplo pacote de saúde de fim de ano",
-      "titleOriginal": "Senate ties up sweeping year-end health package",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vMVJNUUFDTmU1bnN1VXVEeG5KMWptTTZOVklneVh4dDdoQkROTjI5UDdyTzNnWTc3ZGx5Umhza3lZQ0x2cmMxU0pObnhMQy1tUVVhNjdVRDlueVdvRlpEOU12X29ubDBZNkRkNWsyQlA5Tk1sQlVmTVVpTTY?oc=5",
-      "publishedAt": "2026-12-20T17:11:43.000Z"
+      "source": "Wall Street Journal",
+      "title": "Exclusivo | Relatório do Senado alega abusos de cobrança por parte de uma grande operadora de clínicas de metadona",
+      "titleOriginal": "Exclusive | Senate Report Alleges Billing Abuses by a Big Methadone Clinic Operator",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2dldU1VTkw3MGhCZW5JVHJGN2t2VVNvRG5nN2U5TzJ4NDJoSW1VbjhvM256YnJHX3hWSXlCdndwWUVDQk5Ia2s5YXJGRUI3YlA5WWN0cWVzTWhEbXcydjFsdVdtR1YzUjFtWjEwREVwR2lRQ3NvU3dwT0NfNkRqWnZmZVVVaU9aT1lrd042b0Naa3hHdFRKVmhXTVB2MHp0RDZTMy0tOENDWXdELVBNNWF3?oc=5",
+      "publishedAt": "2026-12-20T21:00:39.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Senado aprova por unanimidade projetos de lei sobre chips em meio às repercussões da Nvidia",
-      "titleOriginal": "Senate unanimously passes chip bills amid Nvidia fallout",
-      "link": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-      "publishedAt": "2026-12-20T17:02:11.000Z"
+      "source": "Wall Street Journal",
+      "title": "Ele pôs fim a 139 anos de prefeitos brancos por 37 votos. Governar é ainda mais difícil.",
+      "titleOriginal": "He Ended 139 Years of White Mayors by 37 Votes. Governing Is Even Harder.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVEwX21EbDBVN0p5RlhmZVlIUHVuSWZUY0pjcGFqaWNBTjBpUWtqdHdZd0RvXzYzdi1VSHdLVk53ZkswZ0NlNERqdTZmX0UtdjVIWkI0UzZOeEpLX2REcGRKbVhTWlAyRERseHNjYXN1VG8weXpaN2xoTmVZWTdiUHR3TFlJM2t6UkQtVTVxTm5GOFZaZWVfSVhNVVRsUTZ3Q3VJQjF5VQ?oc=5",
+      "publishedAt": "2026-12-20T21:00:35.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Por que a moradia gratuita para congressistas é uma medida de reforma anticorrupção bipartidária de que os Estados Unidos precisam",
-      "titleOriginal": "Why free congressional housing is a bipartisan anti-corruption reform measure America needs",
-      "link": "https://thehill.com/opinion/congress-blog/6291488-lowering-barrier-public-service/",
-      "publishedAt": "2026-12-20T17:00:00.000Z"
+      "source": "New York Times",
+      "title": "A Venezuela deu a Trump o controle sobre o petróleo que ele cobiçava há muito tempo",
+      "titleOriginal": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "publishedAt": "2026-12-20T20:59:44.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "O primeiro-ministro de Israel condena o protesto antigovernamental que se tornou violento",
+      "titleOriginal": "Israel’s prime minister condemns anti-government protest that turned violent",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
+      "publishedAt": "2026-12-20T20:57:00.000Z"
     }
   ]
 }
