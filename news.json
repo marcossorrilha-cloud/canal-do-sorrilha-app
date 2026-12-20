@@ -1,10 +1,24 @@
 {
-  "updatedAt": "2026-12-20T18:23:40.943Z",
+  "updatedAt": "2026-12-20T18:49:49.889Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "A pesquisa sobre o câncer foi prejudicada durante o governo Trump",
+      "titleOriginal": "Cancer Research Has Been Disrupted Under Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "publishedAt": "2026-12-20T18:38:26.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Atualizações ao vivo: o governo em fim de mandato chega ao fim após as primeiras votações no Senado",
+      "title": "Sanders diz que \"não tem desculpas\" depois de não aprovar o projeto de lei anual de defesa",
+      "titleOriginal": "Sanders says he has 'no apologies' after not passing annual defense bill",
+      "link": "https://thehill.com/homenews/senate/6293324-sanders-no-apology-ndaa-vote/",
+      "publishedAt": "2026-12-20T18:36:56.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Atualizações em tempo real: o governo em fim de mandato chega ao fim após as primeiras votações no Senado",
       "titleOriginal": "Live updates: Lame-duck winds down after early Senate votes",
       "link": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
       "publishedAt": "2026-12-20T18:18:29.000Z"
@@ -24,11 +38,11 @@
       "publishedAt": "2026-12-20T17:44:38.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Kennedy: Trump \"não gostou da linguagem\" em parte do projeto de lei anual de defesa",
-      "titleOriginal": "Kennedy: Trump 'did not like the language' in part of the annual defense bill",
-      "link": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
-      "publishedAt": "2026-12-20T17:36:32.000Z"
+      "source": "AP News",
+      "title": "Governos do norte do estado de Nova York processam Trump por renomear o Lago Ontário",
+      "titleOriginal": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ0puMG5WWlp3SkZLeGYtakhENEFRUnNpVGpwdEVtRjRmSjNFZjRwM0JmRzlMNzVxS01HUzlYRUQzYVZCYzlPUEw2VjE4WmZiTm05ZlAyRUgzSmd3Vm5qZjZNZzFmWm13YlM5MDVwNXpXVGlTSEdxeWtvSUN1WmtTZzFhd0trcExNZ0QwbElldW8xalJSMlMwNnFB?oc=5",
+      "publishedAt": "2026-12-20T17:29:00.000Z"
     },
     {
       "source": "New York Times",
@@ -57,20 +71,6 @@
       "titleOriginal": "Why free congressional housing is a bipartisan anti-corruption reform measure America needs",
       "link": "https://thehill.com/opinion/congress-blog/6291488-lowering-barrier-public-service/",
       "publishedAt": "2026-12-20T17:00:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Como a Iowa, com baixo orçamento, abriu caminho para os playoffs do futebol universitário",
-      "titleOriginal": "How Low-Budget Iowa Scrapped Its Way to the College Football Playoff",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mSnQwb19QZkxIX2x1ZXA3LThqMWktdngtbmNCbDdvY1VCNGs0NEZjNWVhbTBQSnoxXzNQMzNQbUJyWENpVUtlX3BoNTJhMXJqeFRNVGVwNkRXZlRKMFM5QzI3MUtQNnptX3dJOHptU3RSMS05STRSbXFB?oc=5",
-      "publishedAt": "2026-12-20T16:57:07.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Manifestações violentas sinalizam novos riscos para Israel",
-      "titleOriginal": "Violent Demonstrations Signal Fresh Risks for Israel",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXVjUFo2Rzc1czMzMWpoSGtCWjVyOUxZSGhQalprU19CT2RBWkNGd09OOU1TTEVBeWNtR1pMSDhtMmNsR3ZuWHZ5NGdSdkEySzhlTG53UnNRZVB3YkE4RFhkX3Nack1QZGkzTnVxcVV5cjBuVTUyVllkYWlKcmNpTGlrckFkcHY5dzBzUWsxc2plWDA?oc=5",
-      "publishedAt": "2026-12-20T16:49:00.000Z"
     }
   ]
 }
