@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-20T22:24:55.517Z",
+  "updatedAt": "2026-12-20T22:50:23.090Z",
   "count": 10,
   "items": [
+    {
+      "source": "Axios",
+      "title": "Democratas inquietos veem uma primária presidencial de \"arrastar para a esquerda\"",
+      "titleOriginal": "Restless Dems see a \"swipe left\" presidential primary",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16VEl3bDl1cWE5S182aWtZT1Y3LTBlN2FoTFh6ZnM5bmpkNnZtTHRERE9ubVduNU45MkhxRVFERXhsM2RpUW1obUFfWXB0bjVzS0pQNUJUa2pveUVlUHhObEEyOEZpVXloRzNFSFl5ZVdFUUUw?oc=5",
+      "publishedAt": "2026-12-20T22:40:25.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Como dois funcionários do Citigroup levaram o banco a um esquema russo de US$ 1 bilhão",
+      "titleOriginal": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWVkZ1doTXpPN0VHdGdncWI5LVZ5anFzdzcyQk05bWRfWWFRd3U3TmExR1FmcHlpYnJyYng2UnVTaVNfWnplYzA3X3RfdWRScUxvTzg3UlZ0djdwOHdUWEZ4bnpNcXg0cXcwM2lIV3hVTE9pVWZQMWVBekdxMkExd04zNjhoUDJwX2h3ellWMVpZNmVYNzJBb3Y3QVdGZkt0c0FDclJlTGdlMjF4SDZQV0h1Vi1pb0JiN2doYg?oc=5",
+      "publishedAt": "2026-12-20T22:35:14.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Dingell critica Newsom por sua compreensão da política",
+      "titleOriginal": "Dingell criticizes Newsom over understanding of politics",
+      "link": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
+      "publishedAt": "2026-12-20T22:26:11.000Z"
+    },
     {
       "source": "The Hill",
       "title": "Os democratas, após grandes vitórias nas eleições de meio de mandato, temem prometer demais aos eleitores",
@@ -25,17 +46,17 @@
     },
     {
       "source": "Wall Street Journal",
-      "title": "Relatório de riscos da manhã: Lutnick enfrenta um interrogatório bipartidário",
+      "title": "Relatório matinal de riscos: Lutnick enfrenta questionamentos de ambos os partidos",
       "titleOriginal": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVd0ZkE5bU9yMmw4VkJib19xaUVHR3FqZnJMN1N2Vlo2VkM2R01jSWZFV0d5b1Y0UjR5YlZWaWYxT1VFTmoxREJIN0tCSmdreVNyV09MaWVvN1dfTXVDRk1qMVR0QVJzY2dCY3RqQ0JGMjlrbU5idHBFNlV0TG8zUEtzakx2amk4emtHR2JhbE4td29SamRYa0d2V2Y4NkZESVRxTXZlRzdmUzROZW80?oc=5",
       "publishedAt": "2026-12-20T21:32:10.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Banco Central da Rússia alerta para aumentos nas taxas em 2027",
-      "titleOriginal": "Russia’s Central Bank Warns of Rate Rises in 2027",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5",
-      "publishedAt": "2026-12-20T21:15:34.000Z"
+      "title": "Ele pôs fim a 139 anos de prefeitos brancos por 37 votos. Governar é ainda mais difícil.",
+      "titleOriginal": "He Ended 139 Years of White Mayors by 37 Votes. Governing Is Even Harder.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVEwX21EbDBVN0p5RlhmZVlIUHVuSWZUY0pjcGFqaWNBTjBpUWtqdHdZd0RvXzYzdi1VSHdLVk53ZkswZ0NlNERqdTZmX0UtdjVIWkI0UzZOeEpLX2REcGRKbVhTWlAyRERseHNjYXN1VG8weXpaN2xoTmVZWTdiUHR3TFlJM2t6UkQtVTVxTm5GOFZaZWVfSVhNVVRsUTZ3Q3VJQjF5VQ?oc=5",
+      "publishedAt": "2026-12-20T21:28:58.000Z"
     },
     {
       "source": "New York Times",
@@ -45,32 +66,11 @@
       "publishedAt": "2026-12-20T21:08:29.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Exclusivo | Relatório do Senado alega abusos de cobrança por parte de uma grande operadora de clínicas de metadona",
-      "titleOriginal": "Exclusive | Senate Report Alleges Billing Abuses by a Big Methadone Clinic Operator",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2dldU1VTkw3MGhCZW5JVHJGN2t2VVNvRG5nN2U5TzJ4NDJoSW1VbjhvM256YnJHX3hWSXlCdndwWUVDQk5Ia2s5YXJGRUI3YlA5WWN0cWVzTWhEbXcydjFsdVdtR1YzUjFtWjEwREVwR2lRQ3NvU3dwT0NfNkRqWnZmZVVVaU9aT1lrd042b0Naa3hHdFRKVmhXTVB2MHp0RDZTMy0tOENDWXdELVBNNWF3?oc=5",
-      "publishedAt": "2026-12-20T21:00:39.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Ele pôs fim a 139 anos de prefeitos brancos por 37 votos. Governar é ainda mais difícil.",
-      "titleOriginal": "He Ended 139 Years of White Mayors by 37 Votes. Governing Is Even Harder.",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVEwX21EbDBVN0p5RlhmZVlIUHVuSWZUY0pjcGFqaWNBTjBpUWtqdHdZd0RvXzYzdi1VSHdLVk53ZkswZ0NlNERqdTZmX0UtdjVIWkI0UzZOeEpLX2REcGRKbVhTWlAyRERseHNjYXN1VG8weXpaN2xoTmVZWTdiUHR3TFlJM2t6UkQtVTVxTm5GOFZaZWVfSVhNVVRsUTZ3Q3VJQjF5VQ?oc=5",
-      "publishedAt": "2026-12-20T21:00:35.000Z"
-    },
-    {
       "source": "New York Times",
       "title": "A Venezuela deu a Trump o controle sobre o petróleo que ele cobiçava há muito tempo",
       "titleOriginal": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
       "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
       "publishedAt": "2026-12-20T20:59:44.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "O primeiro-ministro de Israel condena o protesto antigovernamental que se tornou violento",
-      "titleOriginal": "Israel’s prime minister condemns anti-government protest that turned violent",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
-      "publishedAt": "2026-12-20T20:57:00.000Z"
     }
   ]
 }
