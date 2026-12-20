@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-20T13:20:57.427Z",
+  "updatedAt": "2026-12-20T13:47:08.479Z",
   "count": 10,
   "items": [
     {
+      "source": "The Hill",
+      "title": "Os 5 democratas que votaram a favor da NDAA apoiada pelo Partido Republicano que não foi aprovada",
+      "titleOriginal": "The 5 Democrats who voted for the failed GOP-backed NDAA",
+      "link": "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/",
+      "publishedAt": "2026-12-20T13:40:03.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "Os inimigos de Lutnick aumentam a pressão antes da audiência no Congresso, que envolve altos interesses",
-      "titleOriginal": "Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUFPQzJBZ0hkSnp0VFkzR0N4ejFsT2owbzdsTThWQml6UEd0VUstV2VueWVjQ1g0RE5tRXliVW1jU0lyalpVdHB2STQtVTFZazIxOTVUc0FReDNRWXJqTHp1UGNoRy1rNUNwOE1USFVqQTg1UVZkaEtyQWw0WGlLNkdRZDZFMzdYb2RPWUU1VlAtTzdFN0E2VVZDNmE2R3NXRkNCaWpPM1JqSEFDNjFEbFBWQ0pzblBTWGVHSg?oc=5",
-      "publishedAt": "2026-12-20T13:14:27.000Z"
+      "title": "Aqui no G20 de Trump, a tensão está por toda parte",
+      "titleOriginal": "Here at Trump’s G-20, Tension Is Everywhere",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkt5RUFIZ2FhNTliZjJib2ZmdmNTbi0taENMVUc1bEtUM3F3cTNLY0QtSi1zVmIwR1ZvTVhQZXFFcmsxRGIyOENzY3hqZWdmT1JYdW12ZDVEMGQ1clBKRnVWUk9RMVNEYlM1QVFOaXRUUHprWUF1Ml9FejlkZFJaMy1tTzJ2RjRuY1dNZ3VHNA?oc=5",
+      "publishedAt": "2026-12-20T13:19:06.000Z"
     },
     {
       "source": "New York Times",
@@ -22,13 +29,6 @@
       "titleOriginal": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
       "publishedAt": "2026-12-20T12:26:37.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "O primeiro-ministro de Israel condena o protesto em Tel Aviv que se tornou violento",
-      "titleOriginal": "Israel’s prime minister condemns Tel Aviv protest that turned violent",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
-      "publishedAt": "2026-12-20T12:10:00.000Z"
     },
     {
       "source": "Wall Street Journal",
@@ -46,16 +46,9 @@
     },
     {
       "source": "The Hill",
-      "title": "Ação penal de Minnesota pelo assassinato de Pretti provavelmente provocará uma batalha jurídica com o governo Trump",
+      "title": "Ação penal de Minnesota pelo assassinato de Pretti provavelmente desencadeará uma batalha jurídica com o governo Trump",
       "titleOriginal": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration",
       "link": "https://thehill.com/regulation/court-battles/6291586-trump-administration-pretti-killing-charge-battle/",
-      "publishedAt": "2026-12-20T11:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "O Senado encerra a sessão de 2026 com votações até tarde da noite para aprovar as prioridades restantes de Trump",
-      "titleOriginal": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
-      "link": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
       "publishedAt": "2026-12-20T11:00:00.000Z"
     },
     {
@@ -66,8 +59,15 @@
       "publishedAt": "2026-12-20T11:00:00.000Z"
     },
     {
+      "source": "The Hill",
+      "title": "O Senado encerra a sessão de 2026 com votações até tarde da noite para aprovar as prioridades restantes de Trump",
+      "titleOriginal": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
+      "link": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+      "publishedAt": "2026-12-20T11:00:00.000Z"
+    },
+    {
       "source": "AP News",
-      "title": "A Rússia mata 4 pessoas na Ucrânia enquanto Kiev ataca a ponte de Kerch, na Crimeia, com 200 drones e mísseis",
+      "title": "Rússia mata 4 pessoas na Ucrânia enquanto Kiev ataca a ponte de Kerch, na Crimeia, com 200 drones e mísseis",
       "titleOriginal": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5",
       "publishedAt": "2026-12-20T10:47:00.000Z"
