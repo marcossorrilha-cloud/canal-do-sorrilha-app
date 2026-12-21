@@ -1,20 +1,55 @@
 {
-  "updatedAt": "2026-12-20T22:50:23.090Z",
+  "updatedAt": "2026-12-21T02:06:47.118Z",
   "count": 10,
   "items": [
     {
-      "source": "Axios",
-      "title": "Democratas inquietos veem uma primária presidencial de \"arrastar para a esquerda\"",
-      "titleOriginal": "Restless Dems see a \"swipe left\" presidential primary",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16VEl3bDl1cWE5S182aWtZT1Y3LTBlN2FoTFh6ZnM5bmpkNnZtTHRERE9ubVduNU45MkhxRVFERXhsM2RpUW1obUFfWXB0bjVzS0pQNUJUa2pveUVlUHhObEEyOEZpVXloRzNFSFl5ZVdFUUUw?oc=5",
-      "publishedAt": "2026-12-20T22:40:25.000Z"
+      "source": "Wall Street Journal",
+      "title": "O investidor de capital de risco John Doerr quer melhorar a atenção primária com IA",
+      "titleOriginal": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUJtUGF6ZDJyN3F6Qk8wTnZOWUFzU01zR2pvOFYyQzhDRDdfcVItMzBIQUlVR3NPNWlRdE85ZllmSDRGR3RmVUg5RVp4dm9GTG5vNEFvN0lTVTc5MEhxXzZBM2cwWV9FdXZsUDN2Y2FueE1XbUxXWkd1YTcwdmZ5enZhQ0RVWnBhNjlwSGk4WEEzTFZqSWIxcFhIXzhqbjlpZWFDU0JLYw?oc=5",
+      "publishedAt": "2026-12-21T01:18:41.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Como dois funcionários do Citigroup levaram o banco a um esquema russo de US$ 1 bilhão",
-      "titleOriginal": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWVkZ1doTXpPN0VHdGdncWI5LVZ5anFzdzcyQk05bWRfWWFRd3U3TmExR1FmcHlpYnJyYng2UnVTaVNfWnplYzA3X3RfdWRScUxvTzg3UlZ0djdwOHdUWEZ4bnpNcXg0cXcwM2lIV3hVTE9pVWZQMWVBekdxMkExd04zNjhoUDJwX2h3ellWMVpZNmVYNzJBb3Y3QVdGZkt0c0FDclJlTGdlMjF4SDZQV0h1Vi1pb0JiN2doYg?oc=5",
-      "publishedAt": "2026-12-20T22:35:14.000Z"
+      "title": "Exclusivo | RFK Jr. está se alinhando com JD Vance para 2028",
+      "titleOriginal": "Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2FrRXF1UGxCRkhsaE5RUi1SRVZZUVg3SldTV0libzdxVndmQmI5N2hyQmZtQ20wSzhMMjVfdVk1WDF0TDFMck4wQlk0YUVHVHF4dnNSQUVXMHFQdC1LWldpZnhmbEJlRTJ4TFNYbURqcGk3TWJsdzQ0N2NVb0xRTUdPemhKUE4yaVE?oc=5",
+      "publishedAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Após um longo período de paralisação, o Tribunal Superior Eleitoral pode retomar seus trabalhos",
+      "titleOriginal": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+      "publishedAt": "2026-12-21T00:40:07.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump comemora as derrotas políticas dos críticos do Partido Republicano: \"O CEMITÉRIO DE TRUMP\"",
+      "titleOriginal": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
+      "link": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
+      "publishedAt": "2026-12-20T23:13:31.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Spencer Pratt culpa a \"velha guarda\" do Partido Republicano pelas derrotas nas eleições de meio de mandato durante a conferência do Turning Point",
+      "titleOriginal": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjEybEhkakx6eDkxR19hSVFiRC1CdTJjVkhBMVFOcWJ0ZENUVDBsNzU1dmF1RXpIV29rRnRJNUtiNWdrSFVsVXZ6VGxpcVU2N1hvcV9wc3lISUhzdmZKWlFpTkI3Z3hLZ1ZhS1NWZFlPbk1NRUlwVDRPMWxFSzVBaWRfa2FZN0VXYTA1anNNUndOTkVJRGYyM0xIZkVXeWRsbzJXM0Fud3pVdVB6?oc=5",
+      "publishedAt": "2026-12-20T22:51:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Aliados de Vance acham que os veículos de comunicação de Murdoch estão tentando sabotar o vice-presidente",
+      "titleOriginal": "Vance allies think Murdoch outlets are trying to sabotage the VP",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KN1RPUWNrMHplS1Bibk5PS3FIVkFKSGMwaHVnaDMwSTY2NmVTT1pCZjFJd2dMb1lYOU1ScTVEX0l6US1jb2dlQUQyTEsydkw4eW9nV19xNXZPTHY5YkJNV1EyQXhCZmY4Ymh3Yg?oc=5",
+      "publishedAt": "2026-12-20T22:50:32.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Democratas inquietos veem uma primária presidencial de \"deslizar para a esquerda\"",
+      "titleOriginal": "Restless Dems see a \"swipe left\" presidential primary",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16VEl3bDl1cWE5S182aWtZT1Y3LTBlN2FoTFh6ZnM5bmpkNnZtTHRERE9ubVduNU45MkhxRVFERXhsM2RpUW1obUFfWXB0bjVzS0pQNUJUa2pveUVlUHhObEEyOEZpVXloRzNFSFl5ZVdFUUUw?oc=5",
+      "publishedAt": "2026-12-20T22:40:25.000Z"
     },
     {
       "source": "The Hill",
@@ -36,41 +71,6 @@
       "titleOriginal": "This week on the Hill: House holds last votes of the year",
       "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/",
       "publishedAt": "2026-12-20T22:00:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Opinião | Vladimir Putin responde a perguntas",
-      "titleOriginal": "Opinion | Vladimir Putin Takes Questions",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcGhYRC1XdmVPREpQeVBIc2RPMkR5NnNad0dLNXd5cVE0Q19DajJPR2FtR09yZlVDYWdGeWtmR0RsWUhqdFloTnlyR3RrRUlGYWcyVmlrUG1wYkZQdWJ5ems1MmRHXzZiMEo2MHp2b084TFlvb1E?oc=5",
-      "publishedAt": "2026-12-20T21:46:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Relatório matinal de riscos: Lutnick enfrenta questionamentos de ambos os partidos",
-      "titleOriginal": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVd0ZkE5bU9yMmw4VkJib19xaUVHR3FqZnJMN1N2Vlo2VkM2R01jSWZFV0d5b1Y0UjR5YlZWaWYxT1VFTmoxREJIN0tCSmdreVNyV09MaWVvN1dfTXVDRk1qMVR0QVJzY2dCY3RqQ0JGMjlrbU5idHBFNlV0TG8zUEtzakx2amk4emtHR2JhbE4td29SamRYa0d2V2Y4NkZESVRxTXZlRzdmUzROZW80?oc=5",
-      "publishedAt": "2026-12-20T21:32:10.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Ele pôs fim a 139 anos de prefeitos brancos por 37 votos. Governar é ainda mais difícil.",
-      "titleOriginal": "He Ended 139 Years of White Mayors by 37 Votes. Governing Is Even Harder.",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVEwX21EbDBVN0p5RlhmZVlIUHVuSWZUY0pjcGFqaWNBTjBpUWtqdHdZd0RvXzYzdi1VSHdLVk53ZkswZ0NlNERqdTZmX0UtdjVIWkI0UzZOeEpLX2REcGRKbVhTWlAyRERseHNjYXN1VG8weXpaN2xoTmVZWTdiUHR3TFlJM2t6UkQtVTVxTm5GOFZaZWVfSVhNVVRsUTZ3Q3VJQjF5VQ?oc=5",
-      "publishedAt": "2026-12-20T21:28:58.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "John McEntee, um leal a Trump, atrapalha o retorno político de Vance",
-      "titleOriginal": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
-      "publishedAt": "2026-12-20T21:08:29.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "A Venezuela deu a Trump o controle sobre o petróleo que ele cobiçava há muito tempo",
-      "titleOriginal": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-      "publishedAt": "2026-12-20T20:59:44.000Z"
     }
   ]
 }
