@@ -1,10 +1,24 @@
 {
-  "updatedAt": "2026-12-21T02:06:47.118Z",
+  "updatedAt": "2026-12-21T02:40:10.363Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "Após um longo período de paralisação, o Tribunal Superior Eleitoral pode retomar seus trabalhos",
+      "titleOriginal": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+      "publishedAt": "2026-12-21T02:32:58.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "O investidor de capital de risco John Doerr quer melhorar a atenção primária com IA",
+      "title": "A morte repentina de um bilionário das criptomoedas deixou sua fortuna e sua empresa em situação incerta",
+      "titleOriginal": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5",
+      "publishedAt": "2026-12-21T02:21:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "O investidor de capital de risco John Doerr quer melhorar a atenção primária com a IA",
       "titleOriginal": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUJtUGF6ZDJyN3F6Qk8wTnZOWUFzU01zR2pvOFYyQzhDRDdfcVItMzBIQUlVR3NPNWlRdE85ZllmSDRGR3RmVUg5RVp4dm9GTG5vNEFvN0lTVTc5MEhxXzZBM2cwWV9FdXZsUDN2Y2FueE1XbUxXWkd1YTcwdmZ5enZhQ0RVWnBhNjlwSGk4WEEzTFZqSWIxcFhIXzhqbjlpZWFDU0JLYw?oc=5",
       "publishedAt": "2026-12-21T01:18:41.000Z"
@@ -17,11 +31,11 @@
       "publishedAt": "2026-12-21T01:00:00.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Após um longo período de paralisação, o Tribunal Superior Eleitoral pode retomar seus trabalhos",
-      "titleOriginal": "After Long Standstill, Federal Election Commission Can Resume Its Work",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
-      "publishedAt": "2026-12-21T00:40:07.000Z"
+      "source": "Wall Street Journal",
+      "title": "A Nvidia fez fortuna na China com atalhos e soluções alternativas de conformidade",
+      "titleOriginal": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5",
+      "publishedAt": "2026-12-20T23:23:08.000Z"
     },
     {
       "source": "The Hill",
@@ -31,6 +45,20 @@
       "publishedAt": "2026-12-20T23:13:31.000Z"
     },
     {
+      "source": "Axios",
+      "title": "Democratas inquietos veem uma prévia presidencial de \"deslizar para a esquerda\"",
+      "titleOriginal": "Restless Dems see a \"swipe left\" presidential primary",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16VEl3bDl1cWE5S182aWtZT1Y3LTBlN2FoTFh6ZnM5bmpkNnZtTHRERE9ubVduNU45MkhxRVFERXhsM2RpUW1obUFfWXB0bjVzS0pQNUJUa2pveUVlUHhObEEyOEZpVXloRzNFSFl5ZVdFUUUw?oc=5",
+      "publishedAt": "2026-12-20T23:09:39.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Aliados de Vance acham que os veículos de comunicação de Murdoch estão tentando sabotar o vice-presidente",
+      "titleOriginal": "Vance allies think Murdoch outlets are trying to sabotage the VP",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KN1RPUWNrMHplS1Bibk5PS3FIVkFKSGMwaHVnaDMwSTY2NmVTT1pCZjFJd2dMb1lYOU1ScTVEX0l6US1jb2dlQUQyTEsydkw4eW9nV19xNXZPTHY5YkJNV1EyQXhCZmY4Ymh3Yg?oc=5",
+      "publishedAt": "2026-12-20T23:07:42.000Z"
+    },
+    {
       "source": "AP News",
       "title": "Spencer Pratt culpa a \"velha guarda\" do Partido Republicano pelas derrotas nas eleições de meio de mandato durante a conferência do Turning Point",
       "titleOriginal": "Spencer Pratt blames GOP’s ‘old guard’ for midterm losses during Turning Point conference",
@@ -38,39 +66,11 @@
       "publishedAt": "2026-12-20T22:51:00.000Z"
     },
     {
-      "source": "Axios",
-      "title": "Aliados de Vance acham que os veículos de comunicação de Murdoch estão tentando sabotar o vice-presidente",
-      "titleOriginal": "Vance allies think Murdoch outlets are trying to sabotage the VP",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KN1RPUWNrMHplS1Bibk5PS3FIVkFKSGMwaHVnaDMwSTY2NmVTT1pCZjFJd2dMb1lYOU1ScTVEX0l6US1jb2dlQUQyTEsydkw4eW9nV19xNXZPTHY5YkJNV1EyQXhCZmY4Ymh3Yg?oc=5",
-      "publishedAt": "2026-12-20T22:50:32.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Democratas inquietos veem uma primária presidencial de \"deslizar para a esquerda\"",
-      "titleOriginal": "Restless Dems see a \"swipe left\" presidential primary",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16VEl3bDl1cWE5S182aWtZT1Y3LTBlN2FoTFh6ZnM5bmpkNnZtTHRERE9ubVduNU45MkhxRVFERXhsM2RpUW1obUFfWXB0bjVzS0pQNUJUa2pveUVlUHhObEEyOEZpVXloRzNFSFl5ZVdFUUUw?oc=5",
-      "publishedAt": "2026-12-20T22:40:25.000Z"
-    },
-    {
       "source": "The Hill",
       "title": "Dingell critica Newsom por sua compreensão da política",
       "titleOriginal": "Dingell criticizes Newsom over understanding of politics",
       "link": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
       "publishedAt": "2026-12-20T22:26:11.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Os democratas, após grandes vitórias nas eleições de meio de mandato, temem prometer demais aos eleitores",
-      "titleOriginal": "Democrats, after huge midterm victories, worry about over-promising to voters",
-      "link": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
-      "publishedAt": "2026-12-20T22:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Esta semana no Congresso: a Câmara realiza as últimas votações do ano",
-      "titleOriginal": "This week on the Hill: House holds last votes of the year",
-      "link": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/",
-      "publishedAt": "2026-12-20T22:00:00.000Z"
     }
   ]
 }
