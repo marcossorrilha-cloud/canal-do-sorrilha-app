@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-21T08:56:09.864Z",
-  "slot": "2026-12-21-AM",
+  "updatedAt": "2026-12-21T18:58:44.099Z",
+  "slot": "2026-12-21-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Vance desafiador enquanto manifestantes tentam interromper o discurso do Turning Point",
-      "titleOriginal": "Vance defiant as hecklers try to overtake Turning Point speech",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjlpcmctT3hOTlloU0xqcnAxTXFVSXZxNmZuYWdSY0JmNncyX3l6YTdLdVZHN0VmeVVSemI2UnpZN0dfM0tELXgtUDRrN2pseERkREY5dTNZX0xEYUF6SFBBU3QtV01oRE84YWprU2hzQkVnQVlZdlNrMlV1ejRuMVVsbnBaa2lJWEFBTElod0l3U3JLckVhNzNhVEl4MTI3MlJKZmI2N3dOWlE1?oc=5",
+      "title": "Ataques ucranianos interrompem o serviço ferroviário na Ponte da Crimeia",
+      "titleOriginal": "Ukrainian strikes knock out rail service on Crimean Bridge",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM2dfM2w5Vm94dmJmcUhLYWtpazlIdEcza2JnRmZOVUdzOXUxQ290VG12YUpsWWNTOXNROGtBQTM3N2xrX2MySlVhWWppUkd2WDM3ZEJZWFhUMDg1QldKcnRaRktLTG9NeW1SXzlpUkVOSFlJSFh5NW80LUFJOVZBOTZUb3NXZThJczZBUDBNeWlaWmlnMnFxRjZ6V3RLRzBDd2dJUExPMA?oc=5",
       "source": "Washington Post",
-      "coverage": 4
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Senador de Minnesota diz que as acusações contra o agente da Patrulha de Fronteira \"não têm a ver com política\"",
-      "titleOriginal": "Minnesota senator says Border Patrol agent charges ‘not about politics’",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2x6UGdBZ2xDTm5XVHRqbXE5LUV3b19nVFZZRVFud25wLTBMMjFpbTZyN0F2Wm5HMDVWdFB0UWFkT2VzYmdnWFNOOU5oY2s2bXMzcmFhal9LNDRSM3J1U0lGSTFQTXFMVEJHdVZRdFl1V3dVUENQSzFQZzdKeEpDQXRvNEF1TU82MXAyNjZiTkFoWVpzLXlMZkdRYUpRZ2N0VUpEN1dtbmlUa2lJeXhXd0JyZw?oc=5",
-      "source": "Washington Examiner",
-      "coverage": 2
+      "title": "Alex Bruesewitz, assessor de longa data de Trump, foi escolhido para se juntar à Casa Branca",
+      "titleOriginal": "Longtime Trump Adviser Alex Bruesewitz Tapped to Join White House",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLThULUtaclBmZXhWVlptSmc5aTdxTlpXQXBNRGZaWjBfbEhxanh0XzlqS0dyWkxpLTJKb2NjV05TMm0tNTN5YUQtTzQxaEtGZGU4NExJZ1JLRjZSNC1SblZ6QmZJbURodTUwdGhpWnh2dExUMlprdWV4ZC02amZwUlAxNTh2a0wtdWtXR2NaekNtYS1nU1pLbGh5aUphTXBFR0dJNlZRMUpGRUIycm91ekNn?oc=5",
+      "source": "Breitbart",
+      "coverage": 3
     }
   ]
 }
