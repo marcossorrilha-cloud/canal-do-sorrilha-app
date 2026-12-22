@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-22T21:58:40.583Z",
+  "updatedAt": "2026-12-22T22:27:57.084Z",
   "count": 10,
   "items": [
+    {
+      "source": "New York Times",
+      "title": "No Congresso, a Trifecta republicana de Trump manca até o fim",
+      "titleOriginal": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
+      "publishedAt": "2026-12-22T22:24:58.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Em meio a indultos aos aliados de Trump, rejeições a presidiários negros de longa data",
+      "titleOriginal": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+      "publishedAt": "2026-12-22T22:00:03.000Z"
+    },
     {
       "source": "New York Times",
       "title": "Pentágono ignora regras próprias para aprovar apresentação musical no evento Turning Point USA",
@@ -52,25 +66,11 @@
       "publishedAt": "2026-12-22T21:00:05.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Hochul perdoa 50 Cent em antigo caso de drogas",
-      "titleOriginal": "Hochul pardons 50 Cent in old drug case",
-      "link": "https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent/",
-      "publishedAt": "2026-12-22T20:54:04.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Perguntas do DoorDash do DoJ, compra da Micro1 e CEO da Beyond Meat renuncia",
-      "titleOriginal": "DoJ's DoorDash questions, Micro1's buy, and Beyond Meat's CEO Steps down",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNXJBdUFrU1RCdHVuQUxtR05idDlaSVBiVWxOTGEzUER5VU51OGNKbEJDOWJBbnpHTFNWQ05wR1hYZVNCTUd1SGVRR0JJdWgwbnJ0SFBJN3hSZXp5NWo1d3dIME1Xd3ZlQnV4Rjdhamo5Xy02TkJJWmZuc2kwVHM?oc=5",
-      "publishedAt": "2026-12-22T20:36:59.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Newsom diz que tomará uma decisão sobre o futuro político ‘nos próximos meses’",
-      "titleOriginal": "Newsom says he’ll make decision on political future 'in next few months'",
-      "link": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans/",
-      "publishedAt": "2026-12-22T20:31:10.000Z"
+      "source": "Wall Street Journal",
+      "title": "Opinião | A vantagem da China na corrida da IA",
+      "titleOriginal": "Opinion | China’s Advantage in the AI Race",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNEdIMGNmNFVDTGFiREdZZTVaLTVSbHg0djhTUkpDczg5N0RCM29aMzdCOGhCRDNteWRkR1I4R2UxT29MMmZFdkZKdnZ6SVFMVXFqZGNCTVlDYWlBakNIdzh1OWhPemlBb2NnQ01oZi1KZFR6eGl3?oc=5",
+      "publishedAt": "2026-12-22T21:00:00.000Z"
     }
   ]
 }
