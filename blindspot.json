@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-21T18:58:44.099Z",
-  "slot": "2026-12-21-PM",
+  "updatedAt": "2026-12-22T08:55:38.037Z",
+  "slot": "2026-12-22-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Ataques ucranianos interrompem o serviço ferroviário na Ponte da Crimeia",
-      "titleOriginal": "Ukrainian strikes knock out rail service on Crimean Bridge",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM2dfM2w5Vm94dmJmcUhLYWtpazlIdEcza2JnRmZOVUdzOXUxQ290VG12YUpsWWNTOXNROGtBQTM3N2xrX2MySlVhWWppUkd2WDM3ZEJZWFhUMDg1QldKcnRaRktLTG9NeW1SXzlpUkVOSFlJSFh5NW80LUFJOVZBOTZUb3NXZThJczZBUDBNeWlaWmlnMnFxRjZ6V3RLRzBDd2dJUExPMA?oc=5",
-      "source": "Washington Post",
+      "title": "A Rússia suspende o tráfego ferroviário na ponte de Kerch após o mais recente ataque da Ucrânia",
+      "titleOriginal": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+      "source": "The Guardian",
       "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Alex Bruesewitz, assessor de longa data de Trump, foi escolhido para se juntar à Casa Branca",
-      "titleOriginal": "Longtime Trump Adviser Alex Bruesewitz Tapped to Join White House",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLThULUtaclBmZXhWVlptSmc5aTdxTlpXQXBNRGZaWjBfbEhxanh0XzlqS0dyWkxpLTJKb2NjV05TMm0tNTN5YUQtTzQxaEtGZGU4NExJZ1JLRjZSNC1SblZ6QmZJbURodTUwdGhpWnh2dExUMlprdWV4ZC02amZwUlAxNTh2a0wtdWtXR2NaekNtYS1nU1pLbGh5aUphTXBFR0dJNlZRMUpGRUIycm91ekNn?oc=5",
+      "title": "Boebert deixa o Congresso imediatamente: \"Os Estados Unidos não estão perdendo uma lutadora\"",
+      "titleOriginal": "Boebert Quits Congress Immediately: ‘America Is Not Losing a Fighter’",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaGZFSVd0ZFR5MmtKU2NnSFpvcndmLUtGT3ZQdXRCVVE3NjNteURWMGxrYklkeHhsVUk0REtkd0lEOGItUEVCSHdqNTdtRzZiMTBYNG5OdGxVa1NHdDUyN0JkZU9ld1lLT0Y3aXVySXJhV1dVWF9iUHJjNGc4bGxmN2tjUlp1Q3ktdW05YXdBWGw5M2p3WTRnSnBSYTNwMDB6eWc?oc=5",
       "source": "Breitbart",
       "coverage": 3
     }
