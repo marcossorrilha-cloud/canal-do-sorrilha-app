@@ -1,10 +1,38 @@
 {
-  "updatedAt": "2026-12-22T16:47:28.962Z",
+  "updatedAt": "2026-12-22T17:14:47.083Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "Um número crescente de republicanos da Câmara pede ao Congresso que volte a aprovar a NDAA",
+      "title": "McCaul, do Partido Republicano, prevê ações militares contra Cuba \"em um futuro próximo\"",
+      "titleOriginal": "GOP's McCaul predicts military actions against Cuba 'in the near future'",
+      "link": "https://thehill.com/homenews/house/6297417-mccaul-predicts-cuba-military-action/",
+      "publishedAt": "2026-12-22T17:05:13.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O governo Trump lança uma ferramenta para alterar o sobrenome após o casamento",
+      "titleOriginal": "Trump administration launches tool for changing last name after marriage",
+      "link": "https://thehill.com/homenews/administration/6295214-trump-administration-name-changing-tool-married-gsa-ssa/",
+      "publishedAt": "2026-12-22T17:03:29.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O que o próximo Congresso precisa saber sobre as vendas de chips da Nvidia",
+      "titleOriginal": "What the next Congress needs to know about Nvidia’s chip sales",
+      "link": "https://thehill.com/opinion/national-security/6296203-ai-chip-export-control-reform/",
+      "publishedAt": "2026-12-22T17:00:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Trump e Eisenkot, de Israel, vão discutir o Irã, Gaza e a Síria em suas primeiras conversas presenciais",
+      "titleOriginal": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+      "publishedAt": "2026-12-22T16:55:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Um número crescente de republicanos da Câmara pede ao Congresso que retome a aprovação da NDAA",
       "titleOriginal": "Growing bloc of House Republicans urges Congress to return to pass NDAA",
       "link": "https://thehill.com/policy/defense/6297228-house-republicans-congress-recess-ndaa/",
       "publishedAt": "2026-12-22T16:42:16.000Z"
@@ -21,7 +49,7 @@
       "title": "SAP concorda em comprar a Pigment por € 3 bilhões",
       "titleOriginal": "SAP agrees to buy Pigment for €3 billion",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d2pteU9USmFuQ3Q1NmF3dGQxX2Z1STNfYjdCTDM3TnRtUENxODQ5SWZJNjdxaU0zY0FOcVhvX0lxNnR1RHRJSG1lYzZ4TUdHa3E2WFlORnVHdVd4?oc=5",
-      "publishedAt": "2026-12-22T16:32:26.000Z"
+      "publishedAt": "2026-12-22T16:32:34.000Z"
     },
     {
       "source": "AP News",
@@ -32,45 +60,17 @@
     },
     {
       "source": "The Hill",
-      "title": "O Congresso realmente fez alguma coisa durante a sessão de transição de governo.",
-      "titleOriginal": "Congress actually did something during the lame duck session",
+      "title": "O Congresso realmente fez alguma coisa durante a sessão de transição.",
+      "titleOriginal": "Congress actually did something during the lame-duck session",
       "link": "https://thehill.com/opinion/congress-blog/6296115-congress-actually-did-something/",
       "publishedAt": "2026-12-22T16:30:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Sheinbaum alerta Trump sobre Cuba: \"Intervenções nunca levam a nada de bom\"",
+      "title": "Sheinbaum adverte Trump sobre Cuba: \"Intervenções nunca levam a nada de bom\"",
       "titleOriginal": "Sheinbaum warns Trump on Cuba: 'Interventions never lead to anything good'",
       "link": "https://thehill.com/policy/international/6297062-claudia-sheinbaum-mexico-us-cuba-internvention-trump-administration/",
       "publishedAt": "2026-12-22T16:19:45.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Democratas da Câmara dos Representantes pedem ao GAO que investigue o uso de fundos do TikTok pelo governo Trump",
-      "titleOriginal": "House Democrats ask GAO to investigate Trump administration use of TikTok funds",
-      "link": "https://thehill.com/homenews/house/6297136-house-democrats-question-tiktok-funds/",
-      "publishedAt": "2026-12-22T16:17:21.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Scaramucci chama Rubio de \"republicano a ser observado\" e diz que Vance \"se eliminou da disputa\"",
-      "titleOriginal": "Scaramucci calls Rubio 'Republican to watch,' says Vance has 'voted himself off the island'",
-      "link": "https://thehill.com/homenews/campaign/6297086-scaramucci-rubio-2028-gop/",
-      "publishedAt": "2026-12-22T16:04:29.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Zelenskyy afirma que houve o primeiro ataque bem-sucedido contra um alvo russo usando um míssil balístico ucraniano",
-      "titleOriginal": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-      "publishedAt": "2026-12-22T15:58:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Reed convoca Hegseth, comandante do Centcom, para audiências sobre a guerra no Irã",
-      "titleOriginal": "Reed summons Hegseth, Centcom commander for Iran war hearings",
-      "link": "https://thehill.com/policy/defense/6297076-reed-calls-pentagon-iran-hearings/",
-      "publishedAt": "2026-12-22T15:57:48.000Z"
     }
   ]
 }
