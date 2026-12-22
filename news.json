@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-22T17:14:47.083Z",
+  "updatedAt": "2026-12-22T21:58:40.583Z",
   "count": 10,
   "items": [
     {
-      "source": "The Hill",
-      "title": "McCaul, do Partido Republicano, prevê ações militares contra Cuba \"em um futuro próximo\"",
-      "titleOriginal": "GOP's McCaul predicts military actions against Cuba 'in the near future'",
-      "link": "https://thehill.com/homenews/house/6297417-mccaul-predicts-cuba-military-action/",
-      "publishedAt": "2026-12-22T17:05:13.000Z"
+      "source": "New York Times",
+      "title": "Pentágono ignora regras próprias para aprovar apresentação musical no evento Turning Point USA",
+      "titleOriginal": "Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html",
+      "publishedAt": "2026-12-22T21:48:54.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O governo Trump lança uma ferramenta para alterar o sobrenome após o casamento",
-      "titleOriginal": "Trump administration launches tool for changing last name after marriage",
-      "link": "https://thehill.com/homenews/administration/6295214-trump-administration-name-changing-tool-married-gsa-ssa/",
-      "publishedAt": "2026-12-22T17:03:29.000Z"
+      "title": "A FCC apela à ordem que bloqueia a revisão antecipada das licenças ABC",
+      "titleOriginal": "FCC appeals order blocking early review of ABC licenses",
+      "link": "https://thehill.com/regulation/court-battles/6298214-fcc-abc-early-license-review-appeal/",
+      "publishedAt": "2026-12-22T21:45:14.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O que o próximo Congresso precisa saber sobre as vendas de chips da Nvidia",
-      "titleOriginal": "What the next Congress needs to know about Nvidia’s chip sales",
-      "link": "https://thehill.com/opinion/national-security/6296203-ai-chip-export-control-reform/",
-      "publishedAt": "2026-12-22T17:00:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Trump e Eisenkot, de Israel, vão discutir o Irã, Gaza e a Síria em suas primeiras conversas presenciais",
-      "titleOriginal": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-      "publishedAt": "2026-12-22T16:55:00.000Z"
+      "title": "O principal democrata do Senado solicita feedback sobre o gasto de bilhões para financiamento da saúde pública",
+      "titleOriginal": "Top Senate Democrat requests feedback on spending billions for public health funding",
+      "link": "https://thehill.com/policy/healthcare/6298142-murray-bill-cdc-funding/",
+      "publishedAt": "2026-12-22T21:32:27.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Um número crescente de republicanos da Câmara pede ao Congresso que retome a aprovação da NDAA",
-      "titleOriginal": "Growing bloc of House Republicans urges Congress to return to pass NDAA",
-      "link": "https://thehill.com/policy/defense/6297228-house-republicans-congress-recess-ndaa/",
-      "publishedAt": "2026-12-22T16:42:16.000Z"
+      "title": "Polymarket proíbe candidato republicano ao Congresso por apostar em sua própria corrida",
+      "titleOriginal": "Polymarket bans GOP congressional candidate for betting on his own race",
+      "link": "https://thehill.com/business/6298001-polymarket-bans-jeff-frese/",
+      "publishedAt": "2026-12-22T21:30:02.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Schumer critica a venda da sede da Cruz Vermelha: \"Ilegal e ultrajante\"",
-      "titleOriginal": "Schumer slams Red Cross headquarters sale: 'Illegal and outrageous'",
-      "link": "https://thehill.com/homenews/senate/6297184-schumer-decries-red-cross-sale/",
-      "publishedAt": "2026-12-22T16:40:06.000Z"
+      "title": "Cruz chama Trump de ‘o maior presidente dos direitos civis do século 21’",
+      "titleOriginal": "Cruz calls Trump ‘the greatest civil rights president of the 21st century’",
+      "link": "https://thehill.com/homenews/administration/6297918-cruz-lauds-trump-civil-rights/",
+      "publishedAt": "2026-12-22T21:11:06.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Republicano de Ohio admite corrida invertida por 2.567 votos incontáveis",
+      "titleOriginal": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html",
+      "publishedAt": "2026-12-22T21:02:03.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Chips dos EUA alimentaram drones iranianos que atacaram as forças americanas",
+      "titleOriginal": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "publishedAt": "2026-12-22T21:00:05.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Hochul perdoa 50 Cent em antigo caso de drogas",
+      "titleOriginal": "Hochul pardons 50 Cent in old drug case",
+      "link": "https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent/",
+      "publishedAt": "2026-12-22T20:54:04.000Z"
     },
     {
       "source": "Axios",
-      "title": "SAP concorda em comprar a Pigment por € 3 bilhões",
-      "titleOriginal": "SAP agrees to buy Pigment for €3 billion",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d2pteU9USmFuQ3Q1NmF3dGQxX2Z1STNfYjdCTDM3TnRtUENxODQ5SWZJNjdxaU0zY0FOcVhvX0lxNnR1RHRJSG1lYzZ4TUdHa3E2WFlORnVHdVd4?oc=5",
-      "publishedAt": "2026-12-22T16:32:34.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Eventos de esgrima foram transferidos da Europa após as sanções entrarem em conflito com a participação de atletas russos",
-      "titleOriginal": "Fencing events moved from Europe after sanctions clash with Russian athletes’ participation",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2pWU1h3NjVRY1M5NDN4NkJkMUs3SnNxRlNhTldRVElKbGlnbXBRbVg1NE03OXJCTS1yRDhaYjdOT3FBMFo2NkVKMEtyOTY1a0FRd1JTNHl0RkRuUHgtbUV0MGlCSG5UbHY2OG9DSllrSEVsMDdLUXZfRlIyV3BLVWZLOVZuTXk4b3N2Q3dRZEpPbjVySmFFa0ozVlZQdlJKY2ZmRktB?oc=5",
-      "publishedAt": "2026-12-22T16:32:00.000Z"
+      "title": "Perguntas do DoorDash do DoJ, compra da Micro1 e CEO da Beyond Meat renuncia",
+      "titleOriginal": "DoJ's DoorDash questions, Micro1's buy, and Beyond Meat's CEO Steps down",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNXJBdUFrU1RCdHVuQUxtR05idDlaSVBiVWxOTGEzUER5VU51OGNKbEJDOWJBbnpHTFNWQ05wR1hYZVNCTUd1SGVRR0JJdWgwbnJ0SFBJN3hSZXp5NWo1d3dIME1Xd3ZlQnV4Rjdhamo5Xy02TkJJWmZuc2kwVHM?oc=5",
+      "publishedAt": "2026-12-22T20:36:59.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O Congresso realmente fez alguma coisa durante a sessão de transição.",
-      "titleOriginal": "Congress actually did something during the lame-duck session",
-      "link": "https://thehill.com/opinion/congress-blog/6296115-congress-actually-did-something/",
-      "publishedAt": "2026-12-22T16:30:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Sheinbaum adverte Trump sobre Cuba: \"Intervenções nunca levam a nada de bom\"",
-      "titleOriginal": "Sheinbaum warns Trump on Cuba: 'Interventions never lead to anything good'",
-      "link": "https://thehill.com/policy/international/6297062-claudia-sheinbaum-mexico-us-cuba-internvention-trump-administration/",
-      "publishedAt": "2026-12-22T16:19:45.000Z"
+      "title": "Newsom diz que tomará uma decisão sobre o futuro político ‘nos próximos meses’",
+      "titleOriginal": "Newsom says he’ll make decision on political future 'in next few months'",
+      "link": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans/",
+      "publishedAt": "2026-12-22T20:31:10.000Z"
     }
   ]
 }
