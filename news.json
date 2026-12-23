@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-22T22:27:57.084Z",
+  "updatedAt": "2026-12-23T02:21:55.511Z",
   "count": 10,
   "items": [
     {
       "source": "New York Times",
-      "title": "No Congresso, a Trifecta republicana de Trump manca até o fim",
-      "titleOriginal": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
-      "publishedAt": "2026-12-22T22:24:58.000Z"
+      "title": "Trump anuncia acordo para vender a sede da Cruz Vermelha à sua Fundação da Biblioteca por US$ 25 milhões",
+      "titleOriginal": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+      "publishedAt": "2026-12-23T01:39:42.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Em meio a indultos aos aliados de Trump, rejeições a presidiários negros de longa data",
-      "titleOriginal": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
-      "publishedAt": "2026-12-22T22:00:03.000Z"
+      "title": "ICE demite policial novato que atirou fatalmente em motorista colombiano no Maine",
+      "titleOriginal": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+      "link": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
+      "publishedAt": "2026-12-23T00:47:33.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump diz que \"não há plano imediato\" para o Irã após reunião com Eisenkot",
+      "titleOriginal": "Trump says there's \"no immediate plan\" on Iran after meeting Eisenkot",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zdDZObmp0UHNuXzZqbDREcmJWb1E0QUxSVVF3NEhSWGdOWDRka2FlMVdEUE1XNG1LbXN3dGZtcmRkYktiYllTNXQzQy0yOU1hREZGODNOTHhPVzlSQ3g4MldRa3Ftamh3OXBwT0xoSWVxUnFWS2dZ?oc=5",
+      "publishedAt": "2026-12-23T00:46:51.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Apresentador de rádio do MAGA critica Trump Jr., Vance por querer \"recuperar\" o Partido Republicano",
+      "titleOriginal": "MAGA radio host digs into Trump Jr., Vance for wanting to take GOP 'back'",
+      "link": "https://thehill.com/homenews/administration/6298379-rosenberg-vance-trump-jr-gop-reclaiming/",
+      "publishedAt": "2026-12-23T00:02:52.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Pentágono ignora regras próprias para aprovar apresentação musical no evento Turning Point USA",
-      "titleOriginal": "Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html",
-      "publishedAt": "2026-12-22T21:48:54.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "A FCC apela à ordem que bloqueia a revisão antecipada das licenças ABC",
-      "titleOriginal": "FCC appeals order blocking early review of ABC licenses",
-      "link": "https://thehill.com/regulation/court-battles/6298214-fcc-abc-early-license-review-appeal/",
-      "publishedAt": "2026-12-22T21:45:14.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "O principal democrata do Senado solicita feedback sobre o gasto de bilhões para financiamento da saúde pública",
-      "titleOriginal": "Top Senate Democrat requests feedback on spending billions for public health funding",
-      "link": "https://thehill.com/policy/healthcare/6298142-murray-bill-cdc-funding/",
-      "publishedAt": "2026-12-22T21:32:27.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Polymarket proíbe candidato republicano ao Congresso por apostar em sua própria corrida",
-      "titleOriginal": "Polymarket bans GOP congressional candidate for betting on his own race",
-      "link": "https://thehill.com/business/6298001-polymarket-bans-jeff-frese/",
-      "publishedAt": "2026-12-22T21:30:02.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Cruz chama Trump de ‘o maior presidente dos direitos civis do século 21’",
-      "titleOriginal": "Cruz calls Trump ‘the greatest civil rights president of the 21st century’",
-      "link": "https://thehill.com/homenews/administration/6297918-cruz-lauds-trump-civil-rights/",
-      "publishedAt": "2026-12-22T21:11:06.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Republicano de Ohio admite corrida invertida por 2.567 votos incontáveis",
+      "title": "Republicano de Ohio admite derrota em disputa decidida por 2.567 votos não contabilizados",
       "titleOriginal": "Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes",
       "link": "https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html",
-      "publishedAt": "2026-12-22T21:02:03.000Z"
+      "publishedAt": "2026-12-22T23:26:43.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Chips dos EUA alimentaram drones iranianos que atacaram as forças americanas",
-      "titleOriginal": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "publishedAt": "2026-12-22T21:00:05.000Z"
+      "source": "The Hill",
+      "title": "Senado vai questionar Hegseth sobre a guerra no Irã",
+      "titleOriginal": "Senate to grill Hegseth over Iran war",
+      "link": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
+      "publishedAt": "2026-12-22T23:26:12.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Opinião | A vantagem da China na corrida da IA",
-      "titleOriginal": "Opinion | China’s Advantage in the AI Race",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zNEdIMGNmNFVDTGFiREdZZTVaLTVSbHg0djhTUkpDczg5N0RCM29aMzdCOGhCRDNteWRkR1I4R2UxT29MMmZFdkZKdnZ6SVFMVXFqZGNCTVlDYWlBakNIdzh1OWhPemlBb2NnQ01oZi1KZFR6eGl3?oc=5",
-      "publishedAt": "2026-12-22T21:00:00.000Z"
+      "source": "The Hill",
+      "title": "Legislação sobre chips recebe críticas internacionais",
+      "titleOriginal": "Chip legislation gets international criticism",
+      "link": "https://thehill.com/newsletters/technology/6298427-chip-legislation-gets-international-criticism/",
+      "publishedAt": "2026-12-22T23:19:42.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Governo Trump redireciona milhões destinados à infraestrutura hídrica dos estados democratas para a Flórida, afirmam os democratas",
+      "titleOriginal": "Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say",
+      "link": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/",
+      "publishedAt": "2026-12-22T23:15:02.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "A China alerta sobre possíveis contramedidas caso os Estados Unidos prossigam com os controles de exportação de IA aprovados pelo Congresso",
+      "titleOriginal": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+      "publishedAt": "2026-12-22T22:56:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Advogados entram com ação judicial contestando o plano do governo Trump de deportar refugiados somalis",
+      "titleOriginal": "Advocates file lawsuit challenging Trump administration’s plan to deport Somali refugees",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjBqWFNtUldiUnE1anBkZm5MNkJuM1hmdDNsZGdQeFFXZzlINGdvNEU4ai1BeGlhRmxIZnItNm1leUN4WmNMQVR5UklKQ00xeFBYZmcwczZoaGhuUDFhRGp4NVFJTlJ0X1lHV3FncGI1N003Wk1pcTZHZHJzNDZTSEQ3SXJ2bG5meVdwSk16TjZPenNZQTZOZWVhLVNCVl95MkE?oc=5",
+      "publishedAt": "2026-12-22T22:55:00.000Z"
     }
   ]
 }
