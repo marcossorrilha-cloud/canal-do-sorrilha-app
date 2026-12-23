@@ -1,10 +1,45 @@
 {
-  "updatedAt": "2026-12-23T10:01:24.984Z",
+  "updatedAt": "2026-12-23T10:54:59.666Z",
   "count": 10,
   "items": [
     {
+      "source": "Politico",
+      "title": "‘Lawfare’ está chegando",
+      "titleOriginal": "‘Lawfare’ is coming",
+      "link": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
+      "publishedAt": "2026-12-23T10:45:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Democratas traçam um limite na Cruz Vermelha",
+      "titleOriginal": "Democrats draw a line at the Red Cross",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UdkRwR21UdHJkc3VHX0xmU2JuYTc3ZzdnTmZ1MjE0UHMxOUJYUTVkT2dCVGkyQ2RaMHpJaUk3YUt3LUhxcnFqckdPV1AwLUhiZElkRnNUUWgzdTBJdDlpUWNZMGxuX2lDYTYxY3dOVXVMdmpaZUZRMVRR?oc=5",
+      "publishedAt": "2026-12-23T10:10:06.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "Conheça o ex-Trump ‘Body Man’, de 36 anos, aproveitando a raiva dos jovens",
+      "title": "Exclusivo | Emirati Royal sai do Trump Crypto Venture antes das iminentes investigações democráticas",
+      "titleOriginal": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
+      "publishedAt": "2026-12-23T10:00:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Exclusivo: Vance promove Luke Schroeder enquanto Taylor Van Kirk parte para o setor privado",
+      "titleOriginal": "Exclusive: Vance promotes Luke Schroeder as Taylor Van Kirk leaves for private sector",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wM0xmTE43NHVtWFJwRVBZdVpzNTU0emdFZkRsRTZHc3NXLTFQbnk2QXJjanpaTjltbHQtbUk5Y0pBdVhEeWgyTWhyeE1uUFNEbkhOMzlaQTZ3XzdKZTVWb3daTkNWOUNCTnlsRE1lYVJUY1lKVkxVbA?oc=5",
+      "publishedAt": "2026-12-23T09:57:07.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Raskin lança investigação sobre aliados de Trump sobre 'indústria caseira de corrupção'",
+      "titleOriginal": "Raskin launches probe into Trump allies over 'cottage industry of corruption'",
+      "link": "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/",
+      "publishedAt": "2026-12-23T09:45:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Conheça o ex-Trump ‘Body Man’, de 36 anos, explorando a raiva dos jovens",
       "titleOriginal": "Meet the 36-Year-Old Former Trump ‘Body Man’ Tapping Young Men’s Anger",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblJybkM3OW02N1FrSUs3WDZJMHRuZFlOdnFsNDliaHJxN1MwYU1ZV0lXeVppQlpWNHNWUDg3YUJPSVljcnI2WGZtZDFCcG1CQm8xMFo5UVN6T3VRTGltUjRMV0s4NEkyLTEtT1ZKVmJFMlVDS0taR1dVYktOUlJGZ0JRQXNQcVk4S3k0SWVmbV9SUkZGS2VBbElZRzNpVEdBN2JKcjFZZ1g2OWYxdzVBY3BR?oc=5",
       "publishedAt": "2026-12-23T08:18:08.000Z"
@@ -17,11 +52,18 @@
       "publishedAt": "2026-12-23T07:32:00.000Z"
     },
     {
+      "source": "Axios",
+      "title": "Eisenkot diz que ele e Trump concordaram em frustrar o programa de armas químicas do Irã",
+      "titleOriginal": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tdGdQTHRPTzd5ZTZtVTRWRUwxSXgxd2tNYXcyaGFhRVcwMXlEcEdPS3JhY2x0Zm01T3A1RE1Oa1VhNzQ0SUtGODNtaUJVX1l2NHJQNXZXZ2VFRUkzVHdSeDZFckNSbUtKZE5HSzVpZURQdjZWNFJuUQ?oc=5",
+      "publishedAt": "2026-12-23T06:01:07.000Z"
+    },
+    {
       "source": "Wall Street Journal",
       "title": "Takaichi, do Japão, apresenta orçamento recorde para enfrentar o custo de vida e impulsionar o crescimento",
       "titleOriginal": "Japan’s Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUh2UXE5RlVOb212WERGX283ZGV0a3ZHbTMzQ3ZjZm9vNi1xRWhDOWdHaHBVVHFsOFVWcGYyYWF0eW5nZy0yR1ZZaE5KT096WTUxWHVGRkFyZGpodXBSR2U5SWdPTjZ6RHhJYmpLdG9tV1llT2FBQUxsZXZYQUkyc2gxN3daS1ZOSEhxM3dGS18zNVdCLTRURkxJYUhvWjdrb183SkRBWDB3bF9qWUt4dE1aOXljVkdsRGZpWWxpWTJXVi04?oc=5",
-      "publishedAt": "2026-12-23T05:12:00.000Z"
+      "publishedAt": "2026-12-23T05:07:50.000Z"
     },
     {
       "source": "Wall Street Journal",
@@ -29,48 +71,6 @@
       "titleOriginal": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5",
       "publishedAt": "2026-12-23T04:55:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Mullin estabelece prazo de autodeportação para refugiados somalis em meados de fevereiro de 2027",
-      "titleOriginal": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-      "link": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-      "publishedAt": "2026-12-23T04:12:47.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Trump anuncia acordo para vender sede da Cruz Vermelha para sua biblioteca por US$ 25 milhões",
-      "titleOriginal": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-      "publishedAt": "2026-12-23T03:39:32.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Trump diz que ele e Eisenkot de Israel “não têm plano imediato” para nova ação militar contra o Irã",
-      "titleOriginal": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-      "publishedAt": "2026-12-23T03:03:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "NCAA diz que a nova lei abre caminho para os atletas jogarem pelo quinto ano e talvez acabar com a onda de ações judiciais",
-      "titleOriginal": "NCAA says new law clears way for athletes to play a fifth year and perhaps end spate of lawsuits",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVk4X3owcllKbWRCMlBGQWlCZElLYldFQ3RqbEc2OU9tNU5kZFVGQjh3TS1sY1o1NkhZV1p4NlZNZ2Q5dTVza0NUY05RWjFtejJHcXhRMzlPekdHbGwzNHpROVJPMF96LTR3RXIwVF9uZU1HUnBncGtVZjFJOFpjZmc5WnYwQ2prLTJDNWxLQXA?oc=5",
-      "publishedAt": "2026-12-23T01:37:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Preços do petróleo mistos; Excedente de oferta provavelmente limitará ganhos em 2027",
-      "titleOriginal": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5",
-      "publishedAt": "2026-12-23T01:21:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Impasses armados e supostas difamações: a crescente batalha contra a corrupção na Ucrânia",
-      "titleOriginal": "Armed Standoffs and Alleged Smears: The Growing Battle Over Corruption in Ukraine",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORXVlTXJITFg2NDNLYTd6Yjk1SHJWTkRXLWFXbEFDaHItN0VXMzNDTXdyOVhuLVM1UFJDTVd1aTZiYnVka0U3enVFSnNxRTg4amlwWkpkbmFGR2U0VFJlWFdUREo0blJJN09kaWZmMWQyd25UZkptYndacks2eTlwM3BMTEJWUy1sOGRic1R2R2dxa3VKXzRENXdfa3ZwMjNQQ2JaelBZNnpCa1dzY2NLRF9XMHYzcXRkM3RmQUtHZw?oc=5",
-      "publishedAt": "2026-12-23T01:01:36.000Z"
     }
   ]
 }
