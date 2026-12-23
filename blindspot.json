@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-23T10:05:27.752Z",
-  "slot": "2026-12-23-AM",
+  "updatedAt": "2026-12-23T17:18:34.456Z",
+  "slot": "2026-12-23-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Hegseth convocado para testemunhar perante o Congresso sobre a guerra no Irã",
-      "titleOriginal": "Hegseth summoned to testify before Congress on Iran war",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU80bjFHVE9BeExYdHJfc0dESU5QTFd6emhKdnpVLWpGVlFMbXNVRlhLd2VEemZEcDVsSTN4WUNkZTJudF9jUVF4N1I4RVJ3bE9XZ21ZNV8tckVYQzJSSzg0Z2UxbmxNUDRhLUdSWk92Q3B4ZlVNWlRoTm8wd3E1d0tUYjl6cEJuU0E?oc=5",
+      "title": "Rússia desencadeia ataque mortal horas antes do cessar-fogo de Natal na Ucrânia",
+      "titleOriginal": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRy1XN3BiSnljRWFVSU1zWlF5bG1Wa0NKRkltVUh5Q1NLUnloWHhTTVF6dnZCWnRsd3Q5T1RGa0NQejJKRkdyZFJhMl9HZEUtZ2lJSHZvYjlxMEtoOVN3LWhGNFNxVnJPZzh2RHhDSmNoY1BlYXFYQUpaZFRXZVhackdTSTgtYTQteWQwQW1R?oc=5",
       "source": "CNN",
-      "coverage": 3
+      "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Biblioteca local se opõe à substituição do Centro Presidencial de Biden",
-      "titleOriginal": "Local Library Opposes Being Replaced by Biden’s Presidential Center",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSkZmX0RkMHJWV19BSXFHaGhyUTNVMDNLdVVZMml0UHVoUnNjMzlrUFZ0M2hYQU5tN3lGeU5tOVRad0k4cnJDck5sci0wZnBjY0JOOFRzWS1pZFZDWlZ2MWJxOVNNeXIteHcza0VnX2l6R0FyWDVScjdlUXNiT1RkQTRLMG90MlVCMFRHTE5SWHV6akN6c3JoWGFQWVNFQ2k1c1JmbnJFeEhUbFBmOGxKM1dKSWkzcFEweXRqTDZZcw?oc=5",
+      "title": "Zelensky diz que a Ucrânia atacou a Rússia com um novo míssil balístico produzido internamente pela primeira vez",
+      "titleOriginal": "Zelensky Says Ukraine Has Attacked Russia With a New Domestically Produced Ballistic Missile For the First Time",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmJUVzMzMEtNS0w2YVBMYklVd3NNT191dnJQU01idlJVcGVUajMybW1DNkJVbWlfc3l3REUyZ19FQzd2dGVZZUM5TVJpVUthOUN1NGZ5cDBReGxvYnpNN1dFTFplS2VmbmEtQlNaQUcyZ0xsSzAwOUx4T05ZVzdkaTU3VHBKUDJOOVo1MFYyd19nLWxLbWh1eGYxcXFGM2lscFoxeGw3N1ltbmpsektsd2xkMnNXOHl5Vnh6VWYtbVB2NWN2V0NHQ1lfVTU3M2JXM05wS3N2SW9LTEVxcHVJTjNKTmNmNk8yVERKXw?oc=5",
       "source": "Breitbart",
       "coverage": 2
     }

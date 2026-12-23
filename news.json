@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-23T10:54:59.666Z",
+  "updatedAt": "2026-12-23T17:18:24.908Z",
   "count": 10,
   "items": [
     {
-      "source": "Politico",
-      "title": "‘Lawfare’ está chegando",
-      "titleOriginal": "‘Lawfare’ is coming",
-      "link": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
-      "publishedAt": "2026-12-23T10:45:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Democratas traçam um limite na Cruz Vermelha",
-      "titleOriginal": "Democrats draw a line at the Red Cross",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UdkRwR21UdHJkc3VHX0xmU2JuYTc3ZzdnTmZ1MjE0UHMxOUJYUTVkT2dCVGkyQ2RaMHpJaUk3YUt3LUhxcnFqckdPV1AwLUhiZElkRnNUUWgzdTBJdDlpUWNZMGxuX2lDYTYxY3dOVXVMdmpaZUZRMVRR?oc=5",
-      "publishedAt": "2026-12-23T10:10:06.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Exclusivo | Emirati Royal sai do Trump Crypto Venture antes das iminentes investigações democráticas",
-      "titleOriginal": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
-      "publishedAt": "2026-12-23T10:00:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Exclusivo: Vance promove Luke Schroeder enquanto Taylor Van Kirk parte para o setor privado",
-      "titleOriginal": "Exclusive: Vance promotes Luke Schroeder as Taylor Van Kirk leaves for private sector",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wM0xmTE43NHVtWFJwRVBZdVpzNTU0emdFZkRsRTZHc3NXLTFQbnk2QXJjanpaTjltbHQtbUk5Y0pBdVhEeWgyTWhyeE1uUFNEbkhOMzlaQTZ3XzdKZTVWb3daTkNWOUNCTnlsRE1lYVJUY1lKVkxVbA?oc=5",
-      "publishedAt": "2026-12-23T09:57:07.000Z"
+      "source": "The Hill",
+      "title": "Partido Republicano 'não é mais o partido de Donald Trump': Stephen A. Smith",
+      "titleOriginal": "Republican Party 'no longer the party of Donald Trump': Stephen A. Smith",
+      "link": "https://thehill.com/homenews/administration/6299640-smith-calls-gop-mess/",
+      "publishedAt": "2026-12-23T16:59:43.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Raskin lança investigação sobre aliados de Trump sobre 'indústria caseira de corrupção'",
-      "titleOriginal": "Raskin launches probe into Trump allies over 'cottage industry of corruption'",
-      "link": "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/",
-      "publishedAt": "2026-12-23T09:45:00.000Z"
+      "title": "Navarro: Tarifas serão o ‘maior legado’ de Trump",
+      "titleOriginal": "Navarro: Tariffs will be Trump's 'greatest legacy'",
+      "link": "https://thehill.com/homenews/administration/6299597-navarro-trump-tariffs-legacy/",
+      "publishedAt": "2026-12-23T16:53:24.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Vance precisa ‘realmente romper’ com Trump para chegar à presidência: Grisham",
+      "titleOriginal": "Vance needs to 'really break' from Trump for path to presidency: Grisham",
+      "link": "https://thehill.com/homenews/campaign/6299574-stephanie-grisham-jd-vance-donald-trump-2028-ambitions/",
+      "publishedAt": "2026-12-23T16:37:03.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O que vem a seguir na luta de Trump pelo reembolso de tarifas? Participe da discussão ao vivo",
+      "titleOriginal": "What's next in Trump's tariff refund fight? Join the live discussion",
+      "link": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6299497-donald-trump-tariff-refund-fight-whats-next-live-discussion/",
+      "publishedAt": "2026-12-23T16:07:51.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "A Arábia Saudita quer a paz com Israel. Israel está disposto a pagar o preço?",
+      "titleOriginal": "Saudi Arabia wants peace with Israel. Is Israel willing to pay the price?",
+      "link": "https://thehill.com/opinion/international/6297913-trump-eisenkot-middle-east-peace/",
+      "publishedAt": "2026-12-23T15:30:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O Senado confirmou uma série de indicados a Trump. Eles podem ser os últimos.",
+      "titleOriginal": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+      "link": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+      "publishedAt": "2026-12-23T15:09:16.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Conheça o ex-Trump ‘Body Man’, de 36 anos, explorando a raiva dos jovens",
-      "titleOriginal": "Meet the 36-Year-Old Former Trump ‘Body Man’ Tapping Young Men’s Anger",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNblJybkM3OW02N1FrSUs3WDZJMHRuZFlOdnFsNDliaHJxN1MwYU1ZV0lXeVppQlpWNHNWUDg3YUJPSVljcnI2WGZtZDFCcG1CQm8xMFo5UVN6T3VRTGltUjRMV0s4NEkyLTEtT1ZKVmJFMlVDS0taR1dVYktOUlJGZ0JRQXNQcVk4S3k0SWVmbV9SUkZGS2VBbElZRzNpVEdBN2JKcjFZZ1g2OWYxdzVBY3BR?oc=5",
-      "publishedAt": "2026-12-23T08:18:08.000Z"
+      "title": "Carros de brinquedo de luxo transformam crianças em outdoors para os pais",
+      "titleOriginal": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZhSzEyM25maV96bF9DbHJ4b29ESnNxX0I0ek04QW9PNE5XekJzUFR5dnNnRDJsaVRieVBsdmtESnVFTWhUYzd6NW0wVVVIZlFfdXlfQkZLTEx4a2ZzSE1fb3VaTkZyWWpudTZ5ZFBBbXNWTndYQ1ZBd1BmbXY0S2dLb1RSa3VDTTI4eDVBZXhmdUFwdzFqdFllQWg2OWJWQWlLX3BGZw?oc=5",
+      "publishedAt": "2026-12-23T15:01:52.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Congresso filipino rapidamente confirma Sotto como novo vice-presidente após expulsar Duterte",
-      "titleOriginal": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5",
-      "publishedAt": "2026-12-23T07:32:00.000Z"
+      "source": "The Hill",
+      "title": "Nosso sistema de imigração está preso no passado. O Congresso deveria reiniciar",
+      "titleOriginal": "Our immigration system is stuck in the past. Congress should give it a reboot",
+      "link": "https://thehill.com/opinion/immigration/6297491-skilled-immigrant-pipeline-growth/",
+      "publishedAt": "2026-12-23T15:00:00.000Z"
     },
     {
-      "source": "Axios",
-      "title": "Eisenkot diz que ele e Trump concordaram em frustrar o programa de armas químicas do Irã",
-      "titleOriginal": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tdGdQTHRPTzd5ZTZtVTRWRUwxSXgxd2tNYXcyaGFhRVcwMXlEcEdPS3JhY2x0Zm01T3A1RE1Oa1VhNzQ0SUtGODNtaUJVX1l2NHJQNXZXZ2VFRUkzVHdSeDZFckNSbUtKZE5HSzVpZURQdjZWNFJuUQ?oc=5",
-      "publishedAt": "2026-12-23T06:01:07.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Takaichi, do Japão, apresenta orçamento recorde para enfrentar o custo de vida e impulsionar o crescimento",
-      "titleOriginal": "Japan’s Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUh2UXE5RlVOb212WERGX283ZGV0a3ZHbTMzQ3ZjZm9vNi1xRWhDOWdHaHBVVHFsOFVWcGYyYWF0eW5nZy0yR1ZZaE5KT096WTUxWHVGRkFyZGpodXBSR2U5SWdPTjZ6RHhJYmpLdG9tV1llT2FBQUxsZXZYQUkyc2gxN3daS1ZOSEhxM3dGS18zNVdCLTRURkxJYUhvWjdrb183SkRBWDB3bF9qWUt4dE1aOXljVkdsRGZpWWxpWTJXVi04?oc=5",
-      "publishedAt": "2026-12-23T05:07:50.000Z"
+      "source": "The Hill",
+      "title": "Organizações sem fins lucrativos processam o IRS e o Departamento do Tesouro por restringir o acesso dos imigrantes a créditos fiscais",
+      "titleOriginal": "Nonprofits sue IRS, Treasury Department over restricting immigrants’ access to tax credits",
+      "link": "https://thehill.com/regulation/court-battles/6299190-nonprofits-sue-irs-tax-credits-immigrants/",
+      "publishedAt": "2026-12-23T14:55:29.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Ações asiáticas mistas enquanto Trump expressa ceticismo sobre restrições de chips",
-      "titleOriginal": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5",
-      "publishedAt": "2026-12-23T04:55:00.000Z"
+      "title": "Nasdaq cai após leitura de alta inflação enquanto Trump lança incerteza sobre Chip Bill",
+      "titleOriginal": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
+      "publishedAt": "2026-12-23T14:49:00.000Z"
     }
   ]
 }
