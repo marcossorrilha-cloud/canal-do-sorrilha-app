@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-23T17:18:24.908Z",
+  "updatedAt": "2026-12-23T18:13:17.096Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "Partido Republicano 'não é mais o partido de Donald Trump': Stephen A. Smith",
+      "title": "Joe Rogan critica a posição do Partido Republicano sobre a legalização da maconha",
+      "titleOriginal": "Joe Rogan slams GOP stance on marijuana legalization",
+      "link": "https://thehill.com/homenews/media/6299803-rogan-blasts-gop-marijuana/",
+      "publishedAt": "2026-12-23T18:11:36.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump vai sancionar uma ampla lei agrícola com cortes no SNAP adiados",
+      "titleOriginal": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+      "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+      "publishedAt": "2026-12-23T17:41:33.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Ex-prefeito de Oakland é considerado culpado em caso de corrupção",
+      "titleOriginal": "Former Oakland mayor found guilty in corruption case",
+      "link": "https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/",
+      "publishedAt": "2026-12-23T17:30:28.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump se irrita com os controles de exportação de chips",
+      "titleOriginal": "Trump sours on chip export controls",
+      "link": "https://thehill.com/newsletters/1230-report/6299732-trump-sours-on-chip-export-controls/",
+      "publishedAt": "2026-12-23T17:30:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O Partido Republicano \"não é mais o partido de Donald Trump\": Stephen A. Smith",
       "titleOriginal": "Republican Party 'no longer the party of Donald Trump': Stephen A. Smith",
       "link": "https://thehill.com/homenews/administration/6299640-smith-calls-gop-mess/",
       "publishedAt": "2026-12-23T16:59:43.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Navarro: Tarifas serão o ‘maior legado’ de Trump",
+      "title": "Navarro: As tarifas serão o \"maior legado\" de Trump",
       "titleOriginal": "Navarro: Tariffs will be Trump's 'greatest legacy'",
       "link": "https://thehill.com/homenews/administration/6299597-navarro-trump-tariffs-legacy/",
       "publishedAt": "2026-12-23T16:53:24.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Vance precisa ‘realmente romper’ com Trump para chegar à presidência: Grisham",
+      "title": "Vance precisa \"se afastar de vez\" de Trump para seguir o caminho rumo à presidência: Grisham",
       "titleOriginal": "Vance needs to 'really break' from Trump for path to presidency: Grisham",
       "link": "https://thehill.com/homenews/campaign/6299574-stephanie-grisham-jd-vance-donald-trump-2028-ambitions/",
       "publishedAt": "2026-12-23T16:37:03.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O que vem a seguir na luta de Trump pelo reembolso de tarifas? Participe da discussão ao vivo",
+      "title": "Qual é o próximo passo na disputa de Trump pela restituição de tarifas? Participe do debate ao vivo",
       "titleOriginal": "What's next in Trump's tariff refund fight? Join the live discussion",
       "link": "https://thehill.com/newsletters/the-gavel/the-gavel-live-briefing/6299497-donald-trump-tariff-refund-fight-whats-next-live-discussion/",
       "publishedAt": "2026-12-23T16:07:51.000Z"
     },
     {
+      "source": "AP News",
+      "title": "Um bombardeio russo que durou horas na véspera de um cessar-fogo de Natal mata 17 pessoas na Ucrânia",
+      "titleOriginal": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+      "publishedAt": "2026-12-23T16:00:00.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "A Arábia Saudita quer a paz com Israel. Israel está disposto a pagar o preço?",
+      "title": "A Arábia Saudita quer paz com Israel. Israel está disposto a pagar o preço?",
       "titleOriginal": "Saudi Arabia wants peace with Israel. Is Israel willing to pay the price?",
       "link": "https://thehill.com/opinion/international/6297913-trump-eisenkot-middle-east-peace/",
       "publishedAt": "2026-12-23T15:30:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "O Senado confirmou uma série de indicados a Trump. Eles podem ser os últimos.",
-      "titleOriginal": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-      "publishedAt": "2026-12-23T15:09:16.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Carros de brinquedo de luxo transformam crianças em outdoors para os pais",
-      "titleOriginal": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOFZhSzEyM25maV96bF9DbHJ4b29ESnNxX0I0ek04QW9PNE5XekJzUFR5dnNnRDJsaVRieVBsdmtESnVFTWhUYzd6NW0wVVVIZlFfdXlfQkZLTEx4a2ZzSE1fb3VaTkZyWWpudTZ5ZFBBbXNWTndYQ1ZBd1BmbXY0S2dLb1RSa3VDTTI4eDVBZXhmdUFwdzFqdFllQWg2OWJWQWlLX3BGZw?oc=5",
-      "publishedAt": "2026-12-23T15:01:52.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Nosso sistema de imigração está preso no passado. O Congresso deveria reiniciar",
-      "titleOriginal": "Our immigration system is stuck in the past. Congress should give it a reboot",
-      "link": "https://thehill.com/opinion/immigration/6297491-skilled-immigrant-pipeline-growth/",
-      "publishedAt": "2026-12-23T15:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Organizações sem fins lucrativos processam o IRS e o Departamento do Tesouro por restringir o acesso dos imigrantes a créditos fiscais",
-      "titleOriginal": "Nonprofits sue IRS, Treasury Department over restricting immigrants’ access to tax credits",
-      "link": "https://thehill.com/regulation/court-battles/6299190-nonprofits-sue-irs-tax-credits-immigrants/",
-      "publishedAt": "2026-12-23T14:55:29.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Nasdaq cai após leitura de alta inflação enquanto Trump lança incerteza sobre Chip Bill",
-      "titleOriginal": "Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
-      "publishedAt": "2026-12-23T14:49:00.000Z"
     }
   ]
 }
