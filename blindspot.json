@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-22T16:47:39.049Z",
-  "slot": "2026-12-22-PM",
+  "updatedAt": "2026-12-23T10:05:27.752Z",
+  "slot": "2026-12-23-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "A governadora eleita de Minnesota, Klobuchar, escolhe a deputada Kelly Morrison como sua sucessora no Senado",
-      "titleOriginal": "Minnesota Gov.-elect Klobuchar picks Rep. Kelly Morrison for Senate successor",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcmEwR2tUS0NhVElwNnNjakNRVnF1S1UzdGxOcHFzbFRFQ21DR0Nra3hKWWJJWThCVGY0VmNRdUd3bGdXcTBseU5RVlpZWUpZT3NiVXUzQm5QUTl4b25XUDhyb1p0bUhmQ0U1ZG9YbVYtaW84RWtCZjdlSHNGX3R0WEhzdUc3NEVJcjBEN0t2cTlrMFN4elQ1U0d6eTg0X3QzTURGaU8wcWx0RmpmRkY4RXlmWjIxWmpkeTkzaVQycEQ?oc=5",
-      "source": "Washington Post",
+      "title": "Hegseth convocado para testemunhar perante o Congresso sobre a guerra no Irã",
+      "titleOriginal": "Hegseth summoned to testify before Congress on Iran war",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU80bjFHVE9BeExYdHJfc0dESU5QTFd6emhKdnpVLWpGVlFMbXNVRlhLd2VEemZEcDVsSTN4WUNkZTJudF9jUVF4N1I4RVJ3bE9XZ21ZNV8tckVYQzJSSzg0Z2UxbmxNUDRhLUdSWk92Q3B4ZlVNWlRoTm8wd3E1d0tUYjl6cEJuU0E?oc=5",
+      "source": "CNN",
       "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "O senador Kennedy faz um alerta grave enquanto os democratas bloqueiam o projeto de lei de defesa pela primeira vez em 65 anos",
-      "titleOriginal": "Sen. Kennedy Has A Dire Warning As Dems Block Defense Bill For First Time In 65 Years",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXF6RVUwV210a1VGbktDa1FpcEFGTHVleGJkUTNOc05Sa3RtSFp5UkNRRS02ZFJlZmRfLU5mUy1rWGlTTGVNaExFYUdVb1B3NVZMTUxwcmFHNm1lUGtRSGlOVzZTT3RzeHpKLVdnMGdLSXdLbmJjUlN2NU9sUHkxR0s2eEdRel8xNl92a1l2T3d6R3lLOUlJU3JmYURTTG81MFBJcFNQV1JRZ3NkWE9vVmFYWHRRQQ?oc=5",
-      "source": "Daily Wire",
-      "coverage": 3
+      "title": "Biblioteca local se opõe à substituição do Centro Presidencial de Biden",
+      "titleOriginal": "Local Library Opposes Being Replaced by Biden’s Presidential Center",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSkZmX0RkMHJWV19BSXFHaGhyUTNVMDNLdVVZMml0UHVoUnNjMzlrUFZ0M2hYQU5tN3lGeU5tOVRad0k4cnJDck5sci0wZnBjY0JOOFRzWS1pZFZDWlZ2MWJxOVNNeXIteHcza0VnX2l6R0FyWDVScjdlUXNiT1RkQTRLMG90MlVCMFRHTE5SWHV6akN6c3JoWGFQWVNFQ2k1c1JmbnJFeEhUbFBmOGxKM1dKSWkzcFEweXRqTDZZcw?oc=5",
+      "source": "Breitbart",
+      "coverage": 2
     }
   ]
 }
