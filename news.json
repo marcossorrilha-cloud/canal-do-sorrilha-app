@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-23T22:57:37.245Z",
+  "updatedAt": "2026-12-23T23:30:41.532Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "Democratas perguntam aos Centros de Serviços Medicare e Medicaid (CMS): Quem se inscreveu na cobertura da Lei de Proteção e Cuidado Acessível (ACA)?",
+      "title": "O Pentágono analisa opções militares para Cuba à medida que os sinais de ação se multiplicam",
+      "titleOriginal": "Pentagon deliberates Cuba military options as signs of action multiply",
+      "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
+      "publishedAt": "2026-12-23T23:21:05.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Democratas perguntam aos CMS: Quem se inscreveu na cobertura da ACA?",
       "titleOriginal": "Democrats ask CMS: Who's signed up for ACA coverage?",
       "link": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
       "publishedAt": "2026-12-23T22:55:33.000Z"
@@ -18,10 +25,17 @@
     },
     {
       "source": "AP News",
-      "title": "Um projeto de lei agrícola de 5 anos para expandir o uso de etanol na gasolina e adiar as mudanças no SNAP (Programa de Assistência Nutricional Suplementar) se torna lei",
+      "title": "Um projeto de lei agrícola de 5 anos para aumentar a proporção de etanol na gasolina e adiar as mudanças no SNAP se torna lei",
       "titleOriginal": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
       "publishedAt": "2026-12-23T22:37:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Fontes da AP afirmam que se suspeita que uma sabotagem russa esteja por trás das explosões fatais em uma fábrica de explosivos sérvia",
+      "titleOriginal": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5",
+      "publishedAt": "2026-12-23T22:33:00.000Z"
     },
     {
       "source": "AP News",
@@ -57,20 +71,6 @@
       "titleOriginal": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wM1IwX2tnZWtKTEhGRHVROFFUbFNLV2RMeFBiSEVSc1Nua1c3bmJ6eFlmNVhSS1pKRlZ1ZUczS2wyQVFLeEJTb3hDcDJ4OVNfRU13dmdBWGRmU1FwbnZmYUNsM0RYXzl3SS1fNkV3WldUSHJrWU5ZS1hWaw?oc=5",
       "publishedAt": "2026-12-23T21:58:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Os doadores de Marco Rubio veem uma oportunidade em 2028 enquanto JD Vance enfrenta dificuldades",
-      "titleOriginal": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-      "publishedAt": "2026-12-23T21:56:41.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Bessent anuncia prorrogação do acordo comercial entre os EUA e a China",
-      "titleOriginal": "Bessent announces extension of US-China trade deal",
-      "link": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/",
-      "publishedAt": "2026-12-23T21:55:20.000Z"
     }
   ]
 }
