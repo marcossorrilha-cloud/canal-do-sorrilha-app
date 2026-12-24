@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-24T03:16:10.474Z",
+  "updatedAt": "2026-12-24T03:42:26.729Z",
   "count": 10,
   "items": [
+    {
+      "source": "New York Times",
+      "title": "Juiz rejeita ação judicial contra a Biblioteca Presidencial de Trump",
+      "titleOriginal": "Judge Dismisses Lawsuit Against Trump Presidential Library",
+      "link": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
+      "publishedAt": "2026-12-24T03:27:29.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump chama o Fed de \"maior problema\"",
+      "titleOriginal": "Trump calls the Fed the ‘Biggest Problem'",
+      "link": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
+      "publishedAt": "2026-12-24T02:56:22.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Trump está considerando ataques militares a Cuba enquanto seus principais assessores pedem cautela",
+      "titleOriginal": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJXQ0JCWlppbGtmZERIUXQyMnl5d0pEYTY0cmhvdE9YeE9nMFdnOXgycndGeHpvZ0ROOEE?oc=5",
+      "publishedAt": "2026-12-24T02:00:00.000Z"
+    },
     {
       "source": "The Hill",
       "title": "Departamento de Justiça dos EUA solicita as listas de eleitores do Texas, citando as inscrições \"extremamente aceleradas\" do estado",
@@ -32,45 +53,24 @@
     },
     {
       "source": "The Hill",
-      "title": "Pentágono delibera sobre opções militares para Cuba à medida que os sinais de ação se multiplicam",
+      "title": "O Pentágono analisa opções militares para Cuba à medida que os sinais de ação se multiplicam",
       "titleOriginal": "Pentagon deliberates Cuba military options as signs of action multiply",
       "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
       "publishedAt": "2026-12-23T23:21:05.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Democratas perguntam aos CMS: Quem se inscreveu na cobertura da ACA?",
+      "title": "Democratas perguntam aos Centros de Serviços Medicare e Medicaid (CMS): Quem se inscreveu na cobertura da Lei de Proteção e Cuidado de Saúde Acessível (ACA)?",
       "titleOriginal": "Democrats ask CMS: Who's signed up for ACA coverage?",
       "link": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
       "publishedAt": "2026-12-23T22:55:33.000Z"
     },
     {
       "source": "AP News",
-      "title": "Fontes da AP afirmam que se suspeita de sabotagem russa por trás das explosões fatais em uma fábrica de explosivos na Sérvia",
+      "title": "Fontes da AP afirmam que se suspeita que uma sabotagem russa esteja por trás das explosões fatais em uma fábrica de explosivos sérvia",
       "titleOriginal": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5",
       "publishedAt": "2026-12-23T22:33:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump pego em briga por chips",
-      "titleOriginal": "Trump caught in chip fight",
-      "link": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
-      "publishedAt": "2026-12-23T22:13:56.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Embaixador dos EUA na Bélgica ameaça o país: \"Não nos testem, nem a mim nem ao presidente Trump\"",
-      "titleOriginal": "US ambassador to Belgium threatens country: 'Do not test me and President Trump'",
-      "link": "https://thehill.com/homenews/administration/6300478-white-warns-belgium-f-35-purchase/",
-      "publishedAt": "2026-12-23T22:12:29.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Outro processo contra manifestantes do ICE fracassa, desta vez em Spokane",
-      "titleOriginal": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
-      "publishedAt": "2026-12-23T22:11:50.000Z"
     }
   ]
 }
