@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-24T10:57:26.095Z",
+  "updatedAt": "2026-12-24T17:45:45.122Z",
   "count": 10,
   "items": [
     {
-      "source": "Axios",
-      "title": "As novas celebridades do Instagram no Senado",
-      "titleOriginal": "The Senate's new Instagram celebrities",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JQlB6eWtJM0FsRUFhdkpDb1ZiWEE4akpqRVVma0VkWDZ1eWNKRkplR2lYMmExRHU2VFhyTlRZczQtcVB6aXVLdmxtWE5fdVVObGN6Szg5U1VFZ1JWRkN5ZnVpSUR1dkU1VEpUQlh2a216Sll6QlVsUFJZSGRadmc?oc=5",
-      "publishedAt": "2026-12-24T10:45:35.000Z"
+      "source": "The Hill",
+      "title": "Hegseth aprova a assistência do Pentágono ao ICE para voos de deportação",
+      "titleOriginal": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+      "link": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+      "publishedAt": "2026-12-24T17:28:13.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Apoiadores lançam campanhas de \"candidatura\" incentivando prováveis candidatos de 2028 a concorrer",
-      "titleOriginal": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
-      "publishedAt": "2026-12-24T10:01:36.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Como Trump encontrou um parceiro na ONU para sua campanha de deportação",
-      "titleOriginal": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-      "publishedAt": "2026-12-24T10:00:51.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Três mortos e três feridos no Texas após o desabamento de um armazém em construção",
-      "titleOriginal": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
-      "publishedAt": "2026-12-24T05:52:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Presidente do Banco do Japão vê a IA como um fator-chave na formulação de políticas",
-      "titleOriginal": "BOJ Governor Sees AI as Key Factor in Policymaking",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB?oc=5",
-      "publishedAt": "2026-12-24T04:54:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Explosão em fábrica de produtos químicos atinge o norte da China, deixando cinco pessoas desaparecidas",
-      "titleOriginal": "A chemical plant explosion rips through northern China, leaving 5 missing",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOGQwQXNETmJyd2pQcHJNbTBJbk1yQnl6bUk3Sjc0N3JMaDdZVVluOUlsdkhXOEJYVFBJc2tEdm5laUc3LWdsa3U0ZTUwNjlFWFZtTGkyNDFwYnJMMHRJdHRUYkpMTTdialNhMkw0QW1Jd0FUenpabFdCSjczbTFFYXF1NkxyU3hVaDN6alFrcVIxMEFab21jeXJVXzBKVkIzX2hUa18zcGVwcm92Vl9wX3F3?oc=5",
-      "publishedAt": "2026-12-24T04:43:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Trump está considerando ataques militares a Cuba, enquanto seus principais assessores pedem cautela",
-      "titleOriginal": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJXQ0JCWlppbGtmZERIUXQyMnl5d0pEYTY0cmhvdE9YeE9nMFdnOXgycndGeHpvZ0ROOEE?oc=5",
-      "publishedAt": "2026-12-24T04:29:00.000Z"
+      "title": "O histórico contraditório da Suprema Corte em relação ao respeito aos precedentes",
+      "titleOriginal": "The Supreme Court’s Mixed Record on Respecting Precedent",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
+      "publishedAt": "2026-12-24T17:00:02.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump, Kushner e Witkoff comemoram o início do primeiro cessar-fogo entre Rússia e Ucrânia durante as festas de fim de ano",
-      "titleOriginal": "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire",
-      "link": "https://thehill.com/policy/international/6300825-trump-administration-commemorate-ceasefire/",
-      "publishedAt": "2026-12-24T03:59:09.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Juiz arquiva processo contra a Biblioteca Presidencial de Trump",
-      "titleOriginal": "Judge Dismisses Lawsuit Against Trump Presidential Library",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html",
-      "publishedAt": "2026-12-24T03:27:29.000Z"
+      "title": "Os Estados Unidos pressionaram a Ucrânia para que se tornasse um país não nuclear. Agora não pode se esquivar",
+      "titleOriginal": "America pressured Ukraine to become nonnuclear. It cannot now walk away",
+      "link": "https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/",
+      "publishedAt": "2026-12-24T17:00:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump chama o Fed de \"maior problema\"",
-      "titleOriginal": "Trump calls the Fed the ‘Biggest Problem'",
-      "link": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/",
-      "publishedAt": "2026-12-24T02:56:22.000Z"
+      "title": "Não se deve permitir que a nova regra retire dos pacientes o controle sobre seus dados de saúde",
+      "titleOriginal": "New rule must not be allowed to strip patients' control of their healthcare data",
+      "link": "https://thehill.com/opinion/healthcare/6286635-care-coordination-rule-patient-privacy/",
+      "publishedAt": "2026-12-24T16:00:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Pentágono busca um papel mais importante para o setor privado nas operações cibernéticas militares",
+      "titleOriginal": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+      "publishedAt": "2026-12-24T15:31:18.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Tribunal holandês proíbe a venda de óculos da Meta na Holanda devido a preocupações com a privacidade",
+      "titleOriginal": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+      "publishedAt": "2026-12-24T15:31:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Ramaswamy emprestou a si mesmo US$ 65,4 milhões na disputa pelo governo de Ohio",
+      "titleOriginal": "Ramaswamy loaned himself $65.4 million in Ohio governor's race",
+      "link": "https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/",
+      "publishedAt": "2026-12-24T15:21:30.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump ordena que a EPA conclua 4 revisões de pesticidas até o início de 2029 em meio à ira do MAHA com a extensão do prazo do projeto de lei agrícola",
+      "titleOriginal": "Trump orders EPA to finish 4 pesticide reviews by early 2029 amid MAHA ire over farm bill deadline extension",
+      "link": "https://thehill.com/policy/energy-environment/6301319-epa-to-expedite-herbicide-assessments/",
+      "publishedAt": "2026-12-24T15:18:37.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "A IA já está alimentando o tráfico de pessoas — o Congresso precisa agir",
+      "titleOriginal": "AI is already fueling human trafficking — Congress must act",
+      "link": "https://thehill.com/opinion/criminal-justice/6280583-ai-is-already-fueling-human-trafficking-congress-must-act/",
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Juiz rejeita contestação à biblioteca planejada de Trump em Miami",
+      "titleOriginal": "Judge dismisses challenge to planned Trump library in Miami",
+      "link": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/",
+      "publishedAt": "2026-12-24T14:25:12.000Z"
     }
   ]
 }
