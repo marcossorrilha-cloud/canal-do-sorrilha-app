@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-24T22:56:31.982Z",
+  "updatedAt": "2026-12-24T23:15:28.086Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "Newsom escolhe o deputado cessante Mike Thompson para a Comissão de Jogos da Califórnia",
+      "title": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
+      "titleOriginal": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
+      "link": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
+      "publishedAt": "2026-12-24T23:07:26.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "titleOriginal": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "publishedAt": "2026-12-24T23:06:11.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+      "titleOriginal": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "publishedAt": "2026-12-24T22:59:38.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+      "titleOriginal": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
+      "link": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
+      "publishedAt": "2026-12-24T22:56:59.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Newsom taps outgoing Rep. Mike Thompson for California gambling commission",
       "titleOriginal": "Newsom taps outgoing Rep. Mike Thompson for California gambling commission",
       "link": "https://thehill.com/homenews/state-watch/6301818-newsom-appoints-mike-thompson/",
       "publishedAt": "2026-12-24T22:03:23.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Rove desconsidera a aparição de McEntee na TPUSA e os rumores sobre 2028 como \"política de performance\"",
+      "title": "Rove dismisses McEntee's TPUSA appearance, 2028 buzz as 'performance politics'",
       "titleOriginal": "Rove dismisses McEntee's TPUSA appearance, 2028 buzz as 'performance politics'",
       "link": "https://thehill.com/homenews/campaign/6301817-rove-dismisses-mcentee-presidential-rumors/",
       "publishedAt": "2026-12-24T22:01:17.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O prefeito de Kansas City diz que decidirá sobre a candidatura em todo o estado do Missouri nos próximos meses",
+      "title": "Kansas City mayor says he'll decide on Missouri statewide run in next few months",
       "titleOriginal": "Kansas City mayor says he'll decide on Missouri statewide run in next few months",
       "link": "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/",
       "publishedAt": "2026-12-24T21:18:41.000Z"
     },
     {
+      "source": "Wall Street Journal",
+      "title": "You Asked About Xi Jinping’s China. Here Are Some Answers.",
+      "titleOriginal": "You Asked About Xi Jinping’s China. Here Are Some Answers.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbnQ4TTROb3J5cXd5R1ZxZlJDZzc4TldhZ0ZTMFNqM1VfOEVpa0NZN1hXODM1cS1KRFdyWklUaW9CejIwMTJyS1RSU2h5RTY5WEFUbTdpclM2eTh4STdCRFFfaTJpVngzT3JWdjJKbDNzVkRFODBDa0RxU2VTblVEWUlVRWRnc3NuZFJTcVg3R3VnWGM1UUZKVGtVcFY?oc=5",
+      "publishedAt": "2026-12-24T20:56:36.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Greene levanta a teoria de que o interesse de Trump em Cuba está ligado à corrida da IA com a China",
+      "title": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
       "titleOriginal": "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
       "link": "https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race/",
       "publishedAt": "2026-12-24T20:56:22.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Trump diz que planeja assinar o projeto de lei de controle de exportações de chips de IA",
-      "titleOriginal": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-      "publishedAt": "2026-12-24T20:27:49.000Z"
-    },
-    {
       "source": "AP News",
-      "title": "Ataques atingem Gaza e a Arábia Saudita, a árvore de Natal de Beirute é substituída e outras notícias do Oriente Médio",
+      "title": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
       "titleOriginal": "Attacks hit Gaza and Saudi Arabia, Beirut's Christmas tree is replaced, and other Mideast news",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEJIalBXdkdSVjNiZXY5US1rUUpKSVVmdFl6RGZqTHN1QVFUZC1CV196UW5FX2dyOUJfYnBQaF9hYjhQVE9ZS1lxcjFGZGxrS3dpeWZoODRnSG9NNUxSSGxqY1hkdU9hM0pPTkVfVzJxNmxIT1BWVVJ0dFpwbHpyZFIxR2tmZ01raVJ6d1FuYTl4aHhrd2pCaVQ5SGpwUC1YQVVkakpJQnJwOUZCdDRzSWd3?oc=5",
       "publishedAt": "2026-12-24T20:19:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "De acordo com memorandos, as forças armadas dos EUA apoiarão a fiscalização da imigração com aviões e tropas da Guarda Nacional",
-      "titleOriginal": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUpWaGtnaWVrNHd3WHhKX0FCVVhOLVBIR01FZk9iWnFaMVRsSFgtemtTclF1bktTcnBDbEt1bG9BTzRhbGxuWTJhN1BFUmFpMUwzM0JlSXBWLWpsLWlhOE9VNHBpNC1WVERTSVRpYjhmcVVNQWM3WUEzdHBXWWtob2xRVFRVQzR6cjEtLTVQVGlqcENLcFRMS09UTktadS1UaTEwbVBn?oc=5",
-      "publishedAt": "2026-12-24T20:16:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Stephen A. Smith alerta os democratas contra a arrogância política após as vitórias nas eleições de meio de mandato",
-      "titleOriginal": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
-      "link": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/",
-      "publishedAt": "2026-12-24T20:12:06.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Pentágono nomeia diretor do seu novo Escritório de Assuntos Religiosos",
-      "titleOriginal": "Pentagon names director of its new Office of Religious Affairs",
-      "link": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs/",
-      "publishedAt": "2026-12-24T19:33:30.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Sua casa de US$ 3,5 milhões em Montauk foi montada como uma estante da IKEA",
-      "titleOriginal": "His $3.5 Million Montauk House Was Assembled Like an IKEA Bookcase",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNXzJDUzEzUmp4VjJFQmtkMExyYW1mRU9IZGd1WFBJbkstRWYzRHJXT0xUZnJVdWx1Z1M0VHlmLVRER2JLQmtGcThBUlJ4cW9zVTUzYkdnOVN6eXZvdWJTUDA2YzBCQWgwY0hQdzdlMl9WRzhkYTVvSnhDNERlYjJKUFM4b3V4bUUx?oc=5",
-      "publishedAt": "2026-12-24T19:31:42.000Z"
     }
   ]
 }
