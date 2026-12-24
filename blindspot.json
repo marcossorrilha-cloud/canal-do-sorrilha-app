@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-23T17:18:34.456Z",
-  "slot": "2026-12-23-PM",
+  "updatedAt": "2026-12-24T03:20:08.619Z",
+  "slot": "2026-12-24-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Rússia desencadeia ataque mortal horas antes do cessar-fogo de Natal na Ucrânia",
-      "titleOriginal": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRy1XN3BiSnljRWFVSU1zWlF5bG1Wa0NKRkltVUh5Q1NLUnloWHhTTVF6dnZCWnRsd3Q5T1RGa0NQejJKRkdyZFJhMl9HZEUtZ2lJSHZvYjlxMEtoOVN3LWhGNFNxVnJPZzh2RHhDSmNoY1BlYXFYQUpaZFRXZVhackdTSTgtYTQteWQwQW1R?oc=5",
-      "source": "CNN",
+      "title": "Governador de Ohio pede reformas no CPS após 13 denúncias de abuso de 16 irmãos",
+      "titleOriginal": "Ohio Governor Urges CPS Reforms After 13 Reports Alleging Abuse Of 16 Siblings",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEtBamN5VloweUIybTBzNnZ0N1ZpaGh3d05jSjhyRWpsZTJYdk85bDdlR3FiVmtVLU5aYnc1dlhjb19TOTAtTlhyVk9abWZYVFk3RzBidE9zbmNKUEI2N3U3MGNobF8zYXFmZ0FUcGlrUjF2LUl3TDVwdGpnR2ZnQmFxZ3JFWFZNQ2FlajBXdG85OEJmSHJtWFhIRjNJcWEwc2NiUEhtVXRiR3dWWVVaVklQOUdubmFBYlEyZ9IBwgFBVV95cUxObFB0RkFqbkxMMUhwdnhoNTBocjVELTI5SDRvOTVPWjgwUW54cnRGNFZZdnFVcjhpckpkakZzZzRZODBIcmVLNC13c0VUcUhQRXBYR3dGTFE0bkFzYTk5LVBEbFpHdThfTWxaX0pGZUtFeU4zbEdXc2ROY0dENzdyVmhkNm1iVmYzODAtc2VzeloxUDk1UmRSZU04dzZhS1lOSk1MbVlucGN6UmlfejNZbDZtckZDVmoxVEl4eWd3ZjJsdw?oc=5",
+      "source": "HuffPost",
       "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Zelensky diz que a Ucrânia atacou a Rússia com um novo míssil balístico produzido internamente pela primeira vez",
-      "titleOriginal": "Zelensky Says Ukraine Has Attacked Russia With a New Domestically Produced Ballistic Missile For the First Time",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbmJUVzMzMEtNS0w2YVBMYklVd3NNT191dnJQU01idlJVcGVUajMybW1DNkJVbWlfc3l3REUyZ19FQzd2dGVZZUM5TVJpVUthOUN1NGZ5cDBReGxvYnpNN1dFTFplS2VmbmEtQlNaQUcyZ0xsSzAwOUx4T05ZVzdkaTU3VHBKUDJOOVo1MFYyd19nLWxLbWh1eGYxcXFGM2lscFoxeGw3N1ltbmpsektsd2xkMnNXOHl5Vnh6VWYtbVB2NWN2V0NHQ1lfVTU3M2JXM05wS3N2SW9LTEVxcHVJTjNKTmNmNk8yVERKXw?oc=5",
+      "title": "Notícia: A Intel bloqueia grandes pedidos de chips de IA da China enquanto a Nvidia interrompe os envios",
+      "titleOriginal": "Report: Intel Locks Down Massive Orders for AI Chips from China as Nvidia Shuts Down Shipments",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMWRJbGhSQXdpZTNZNnlBWXlBa2JIM1dSblRFeXNiUUNYczV2cGdyYzlJUWNyOHNIbG52OHRKUGx3YmdXd3c0MC1DbndSamMtNWhDU3Z5QVMwUDVKUlhFZXhHZ3U4cDlHdFVIM0VWY0NXUERKaElubVlGRlNoaHpJcFh3MGw3SnZKU2VRcFVSNUxKa1dsSnR0ZmdhUFEyZzZ0OUNSVndzdzJTQkFKWGJ6cWF2ZjdXTkNiRGd6ZG81bDJnVE1oUDFlX2VIX1ZoMlY4ZXc?oc=5",
       "source": "Breitbart",
-      "coverage": 2
+      "coverage": 3
     }
   ]
 }

@@ -1,10 +1,38 @@
 {
-  "updatedAt": "2026-12-23T23:30:41.532Z",
+  "updatedAt": "2026-12-24T03:16:10.474Z",
   "count": 10,
   "items": [
     {
       "source": "The Hill",
-      "title": "O Pentágono analisa opções militares para Cuba à medida que os sinais de ação se multiplicam",
+      "title": "Departamento de Justiça dos EUA solicita as listas de eleitores do Texas, citando as inscrições \"extremamente aceleradas\" do estado",
+      "titleOriginal": "DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations",
+      "link": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/",
+      "publishedAt": "2026-12-24T00:39:11.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "A SpaceX admite ter limitado o Starlink na Ucrânia, prejudicando suas defesas",
+      "titleOriginal": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tRV83ZG9Ma1dLX0dtWDlhNzQ2SkstZWljbktJNUtFeWlVZWxoa1BuYl9MbktMY0c0WTlXT3pyWXVtRm45Z0lpQ3Vld1RwM09xcXB2Q1NKZjJjeThpZ3lybm9DakVTd3VUQVdjR0ZUNVRfQ044RHhsUk5lMGwtMnM?oc=5",
+      "publishedAt": "2026-12-24T00:11:31.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Um projeto de lei agrícola de 5 anos para expandir o uso de etanol na gasolina e adiar as mudanças no SNAP se torna lei",
+      "titleOriginal": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
+      "publishedAt": "2026-12-23T23:51:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Moskowitz diz que Trump está \"tentando atrair\" os democratas para um impeachment antecipado a fim de unir o Partido Republicano",
+      "titleOriginal": "Moskowitz says Trump 'trying to draw' Democrats into early impeachment to unite GOP",
+      "link": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
+      "publishedAt": "2026-12-23T23:35:18.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Pentágono delibera sobre opções militares para Cuba à medida que os sinais de ação se multiplicam",
       "titleOriginal": "Pentagon deliberates Cuba military options as signs of action multiply",
       "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
       "publishedAt": "2026-12-23T23:21:05.000Z"
@@ -17,36 +45,15 @@
       "publishedAt": "2026-12-23T22:55:33.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "A SpaceX é responsável pelas restrições do Starlink na Ucrânia",
-      "titleOriginal": "SpaceX responsible for Ukraine Starlink restrictions",
-      "link": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-      "publishedAt": "2026-12-23T22:49:15.000Z"
-    },
-    {
       "source": "AP News",
-      "title": "Um projeto de lei agrícola de 5 anos para aumentar a proporção de etanol na gasolina e adiar as mudanças no SNAP se torna lei",
-      "titleOriginal": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYWJBd2l2QW4xUnFFbGg5R0l4UHdHRW04QUdRRVU5UzV4Rzh3TkwzRGNSZ0tkemNTbkVXVFhMZ2Ftbm12WmdDVXVhZTd3SkFoUXhGMkw1LWdGUzZSb3AwY1hLRC1WQU9sSGIxSTRQS1h2VjE0eEJ6WTE5a05YLV9tbWRvS09jYU5qZTJEcW9yOG9IRXNWTUF2eTNRdHVOdGVsV2c?oc=5",
-      "publishedAt": "2026-12-23T22:37:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Fontes da AP afirmam que se suspeita que uma sabotagem russa esteja por trás das explosões fatais em uma fábrica de explosivos sérvia",
+      "title": "Fontes da AP afirmam que se suspeita de sabotagem russa por trás das explosões fatais em uma fábrica de explosivos na Sérvia",
       "titleOriginal": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5",
       "publishedAt": "2026-12-23T22:33:00.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Entrevista da AP: Newsom, governador da Califórnia, diz que os incêndios florestais em Los Angeles mudaram sua abordagem em relação a Trump",
-      "titleOriginal": "AP Interview: California's Newsom says Los Angeles wildfires changed his approach to Trump",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1BZU1JVZVNPSE12MmNMVkh5UXNaeTVMRDdYNzhVWHVjMVppTjJPamk0M25HRjRjVk84SldmS295cldXY3VQYVRteldwTlRRX2JScHU0Q1EyaTFuUnBBeEZfVjFhaGs0ZThYYnBsNy12V1VwVldSeWtJem5wYmF0YlZxMHdwS0YzY056V1MxaW1WU3lQWnFEZnFhZ3lYYlNxX095VWRVUnBWVXdSWW5ySUFBZTFZd2dK?oc=5",
-      "publishedAt": "2026-12-23T22:24:00.000Z"
-    },
-    {
       "source": "The Hill",
-      "title": "Trump pego em disputa por chips",
+      "title": "Trump pego em briga por chips",
       "titleOriginal": "Trump caught in chip fight",
       "link": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/",
       "publishedAt": "2026-12-23T22:13:56.000Z"
@@ -64,13 +71,6 @@
       "titleOriginal": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
       "link": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
       "publishedAt": "2026-12-23T22:11:50.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "A MLB afirma ter perdido dinheiro em 7 temporadas consecutivas em carta ao Congresso defendendo o aumento do teto salarial",
-      "titleOriginal": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wM1IwX2tnZWtKTEhGRHVROFFUbFNLV2RMeFBiSEVSc1Nua1c3bmJ6eFlmNVhSS1pKRlZ1ZUczS2wyQVFLeEJTb3hDcDJ4OVNfRU13dmdBWGRmU1FwbnZmYUNsM0RYXzl3SS1fNkV3WldUSHJrWU5ZS1hWaw?oc=5",
-      "publishedAt": "2026-12-23T21:58:00.000Z"
     }
   ]
 }
