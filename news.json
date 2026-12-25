@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-25T17:57:43.974Z",
+  "updatedAt": "2026-12-25T22:56:42.231Z",
   "count": 10,
   "items": [
     {
-      "source": "New York Times",
-      "title": "Dentro do mundo mimado de Mar-a-Lago, Trump mantém as realidades de Washington na baía",
-      "titleOriginal": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
-      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "publishedAt": "2026-12-25T17:39:37.000Z"
+      "source": "The Hill",
+      "title": "Líder democrata da Câmara dos Representantes entra em confronto com o Departamento de Justiça por causa dos arquivos de Epstein",
+      "titleOriginal": "Top House Democrat clashes with Justice Department over Epstein files",
+      "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+      "publishedAt": "2026-12-25T22:06:25.000Z"
     },
     {
       "source": "AP News",
-      "title": "Ataque russo mata 2 pessoas enquanto Moscou e Kiev trocam acusações de violações da trégua de Natal",
+      "title": "Uma milícia apoiada pelo Irã no Iraque afirma ter atacado uma base dos EUA no Kuwait, e outras notícias do Oriente Médio",
+      "titleOriginal": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+      "publishedAt": "2026-12-25T20:41:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A repressão aos chips nos EUA pode ganhar tempo na corrida da IA com a China",
+      "titleOriginal": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "publishedAt": "2026-12-25T20:18:49.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Essas empresas apostaram tudo em uma brecha na Lei Agrícola. Depois, ela desapareceu.",
+      "titleOriginal": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3phSHZxbnR2VmQ5MzQ2bHJ6WUM4WDl1dFRSZ0ZDNmltZG1hT1RpV05hZGlxTFZEV05KSDR5c19oMkIzckc2ZndCOTg3cm43TjdNdnkxM0x5dzJWM1N3eVBoZHNRZHo3M21DVnNkbFEwd0FXQ2JCUGcxUmtkbUxiTW92NmZPQnNXV201SWs2cnVNb0hNSzl5UzF5c241UGFBei1aV1dTY2F5NFlJaXc?oc=5",
+      "publishedAt": "2026-12-25T20:00:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Por dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
+      "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "publishedAt": "2026-12-25T19:21:28.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump compartilha mensagem de Natal sobre criminalidade e derrotas nas eleições de meio de mandato",
+      "titleOriginal": "Trump shares Christmas message on crime, midterm losses",
+      "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
+      "publishedAt": "2026-12-25T18:11:20.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Os 3 projetos de Trump no centro de uma disputa judicial com o Distrito de Columbia",
+      "titleOriginal": "The 3 Trump projects at the center of a legal fight with DC",
+      "link": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
+      "publishedAt": "2026-12-25T18:00:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Trump questiona se houve sabotagem russa por trás das explosões na Sérvia",
+      "titleOriginal": "Trump questions suspected Russian sabotage behind Serbia blasts",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
+      "publishedAt": "2026-12-25T17:06:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Ataque russo mata duas pessoas enquanto Moscou e Kiev trocam acusações de violações da trégua de Natal",
       "titleOriginal": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
       "publishedAt": "2026-12-25T17:05:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Washington precisa de uma regra simples: pague pelas suas prioridades políticas",
+      "title": "Washington precisa de uma regra simples: pagar pelas suas prioridades políticas",
       "titleOriginal": "Washington needs a simple rule: Pay for your policy priorities",
       "link": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
       "publishedAt": "2026-12-25T17:00:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "O discurso de Natal do rei Charles pede compaixão em uma era de rápidos avanços tecnológicos",
-      "titleOriginal": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
-      "publishedAt": "2026-12-25T16:44:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Gastos com férias ultrapassarão US$ 1 trilhão nesta temporada",
-      "titleOriginal": "Holiday spending to cross $1 trillion this season",
-      "link": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
-      "publishedAt": "2026-12-25T16:36:31.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Israel diz que o soldado provavelmente foi morto por seus ataques no início da guerra em Gaza e outras notícias do Oriente Médio",
-      "titleOriginal": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-      "publishedAt": "2026-12-25T16:30:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Eles encomendaram smartphones caros do Google. Em vez disso, eles receberam pacotes vazios.",
-      "titleOriginal": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW53VHBXYjNHdjRaQXBBLVdOei1acDAxNWF0Y0ZiLTFhYWdxRjFDOGc3UHZsSWgtRjNpekhET21oSVVxRlJOWWtmNFhxb0U5MGI1eGw5NGxhZXlBMXRiSXhmR0d4c2JVai1VSzRDME1CZ01hdXFsWjZlWUdVcFFXa09iMTdVa2R6MDhETmY4NlMwY2t2OVhNMDdWZ2dMNXpPWUJhbjY5ZWlCd0hfSm5BMHA0aFFTT0hnTXFz?oc=5",
-      "publishedAt": "2026-12-25T16:02:16.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "A repressão aos chips nos EUA pode ganhar tempo na IA Corrida com a China",
-      "titleOriginal": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "publishedAt": "2026-12-25T15:49:03.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Presidente finlandês diz que objeto abatido era provavelmente um míssil de cruzeiro russo",
-      "titleOriginal": "Finnish president says downed object was likely a Russian cruise missile",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGplOC13WTlXRzV6RDM1WE14TlVSTUJvaHhHUFhadlZVbGVjMWhCX0xfV1gycWdLYV81cTRNLVhlZTAxLXNxNEF2Q2lDXzhBOVU3bnoycHE1aUhtU1BJMDJQaXI5MHFRTDFyLVhXWmhGWXpJWVV6YWlYWHNKUk51UGdFNGoxNWpxcHVLal9LaHA1UEt2TFBYQ2hrVGxYdW1Oems1Q196ZExWd1hrRG5UdkVwWlA?oc=5",
-      "publishedAt": "2026-12-25T15:15:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Papa Leão XIV lamenta sofrimento de crianças na Ucrânia, Gaza e Sudão em mensagem de Natal",
-      "titleOriginal": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
-      "publishedAt": "2026-12-25T14:40:00.000Z"
     }
   ]
 }
