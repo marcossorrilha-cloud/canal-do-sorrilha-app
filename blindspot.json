@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-24T17:45:55.374Z",
-  "slot": "2026-12-24-PM",
+  "updatedAt": "2026-12-25T03:08:27.610Z",
+  "slot": "2026-12-25-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Dados militares israelenses mostram que o país reteve ajuda vital para Gaza, violando o plano de Trump",
-      "titleOriginal": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZDdpUUVDNnh1VnB1cjFxS2s1ZGtCWVZnV1l5ZGVzWkZUTlhuRUJYNU90TVAycFlHQm12S0w0Ym55ZWozV2cyTHk4U2JaYzZqZ0tSSWw4cXdZeWdqTEVGenp1SHRlR0toRkJncXhRYjR4VnNjTUh0U3ZXVm84UTN0RXc5aU9WbUhTblNvM09HZHE0OV9KVTBrVXZueGRXWTNlVkZ5eXQwakt5YlhlSGlKLUttLUI0LUk2RjI2Z05McnFkUTg?oc=5",
-      "source": "The Guardian",
-      "coverage": 4
+      "title": "O ex-assessor de Trump, John McEntee, diz à CNN: \"Não há rompimento com Trump\" e \"os jovens têm poder\"",
+      "titleOriginal": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5",
+      "source": "CNN",
+      "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Notícia: A Intel bloqueia grandes pedidos de chips de IA da China enquanto a Nvidia interrompe as remessas",
-      "titleOriginal": "Report: Intel Locks Down Massive Orders for AI Chips from China as Nvidia Shuts Down Shipments",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMWRJbGhSQXdpZTNZNnlBWXlBa2JIM1dSblRFeXNiUUNYczV2cGdyYzlJUWNyOHNIbG52OHRKUGx3YmdXd3c0MC1DbndSamMtNWhDU3Z5QVMwUDVKUlhFZXhHZ3U4cDlHdFVIM0VWY0NXUERKaElubVlGRlNoaHpJcFh3MGw3SnZKU2VRcFVSNUxKa1dsSnR0ZmdhUFEyZzZ0OUNSVndzdzJTQkFKWGJ6cWF2ZjdXTkNiRGd6ZG81bDJnVE1oUDFlX2VIX1ZoMlY4ZXc?oc=5",
+      "title": "Tribunal impede Brooke Rollins de enviar mensagem de Natal aos funcionários federais",
+      "titleOriginal": "Court Blocks Brooke Rollins from Christmas Message to Federal Workers",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2o1RkhSeUNhdTVlMERUQVVKbFl1aUJlWDl2V3VVZFhLQjF1Q2JEMFVaYzRWWFRTWTBFLUNrVGctTVI3Z29MYXk2RkpZTlNVMXJhNXJvVENETTBLblB3UG1OV3F4X3dNU0IycTJ6bU1uVTRnMTJRQWxoQ0ZOUnJlVURmYmEzaldrdVBCYzJSeE1nOEgzcGtDYWU3YWJ4dW5laUNDc1JPbFJMQTMxNC1KZzR4RXRtQlFlVFMyaWRmZTVndmNV?oc=5",
       "source": "Breitbart",
-      "coverage": 4
+      "coverage": 2
     }
   ]
 }
