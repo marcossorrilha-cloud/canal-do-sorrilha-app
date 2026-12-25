@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-25T11:06:02.417Z",
+  "updatedAt": "2026-12-25T17:46:59.210Z",
   "count": 10,
   "items": [
     {
-      "source": "Politico",
-      "title": "Os cartunistas do país comentam a semana na política",
-      "titleOriginal": "The nation’s cartoonists on the week in politics",
-      "link": "https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303",
-      "publishedAt": "2026-12-25T10:00:00.000Z"
+      "source": "New York Times",
+      "title": "Dentro do mundo mimado de Mar-a-Lago, Trump mantém as realidades de Washington na baía",
+      "titleOriginal": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "publishedAt": "2026-12-25T17:39:37.000Z"
     },
     {
       "source": "AP News",
-      "title": "Trump questiona a suspeita de sabotagem russa por trás das explosões na Sérvia",
-      "titleOriginal": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
-      "publishedAt": "2026-12-25T09:30:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Ações caem no Japão e na China após as ações dos EUA encerrarem uma segunda semana consecutiva de alta",
-      "titleOriginal": "Shares fall in Japan and China after US stocks finish a second straight winning week",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE5tVndUUjM3Rms0VlVKS2JvVVhGcFM0WkRjV0dzTUtrOWxybTFtZGhWeE1KSG0yWGZEZUFhREpCN0JtZTFEVk03ZGkxYkVYaVhlS05BSXB3TFRMVVhPMW45d01rMGQtenNsUWNBV1NOR2t4b0Z3TXo1V20zMzdjVjVyVmNBLUhlZEdiOVZuWmszY2RCQmlsekZxTWxha2ZvQWxoMUhORmJBNmFs?oc=5",
-      "publishedAt": "2026-12-25T08:47:00.000Z"
+      "title": "Ataque russo mata 2 pessoas enquanto Moscou e Kiev trocam acusações de violações da trégua de Natal",
+      "titleOriginal": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+      "publishedAt": "2026-12-25T17:05:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Sobrevivente de Epstein chama a divulgação das informações das vítimas pelo Departamento de Justiça de \"crime secundário\"",
-      "titleOriginal": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
-      "link": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/",
-      "publishedAt": "2026-12-25T03:52:10.000Z"
+      "title": "Washington precisa de uma regra simples: pague pelas suas prioridades políticas",
+      "titleOriginal": "Washington needs a simple rule: Pay for your policy priorities",
+      "link": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
+      "publishedAt": "2026-12-25T17:00:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "O discurso de Natal do rei Charles pede compaixão em uma era de rápidos avanços tecnológicos",
+      "titleOriginal": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
+      "publishedAt": "2026-12-25T16:44:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump orienta o governo a buscar formas de impedir a terceirização de empregos de profissionais administrativos",
-      "titleOriginal": "Trump directs administration to explore ways to curb white-collar job offshoring",
-      "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
-      "publishedAt": "2026-12-25T03:02:17.000Z"
+      "title": "Gastos com férias ultrapassarão US$ 1 trilhão nesta temporada",
+      "titleOriginal": "Holiday spending to cross $1 trillion this season",
+      "link": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
+      "publishedAt": "2026-12-25T16:36:31.000Z"
     },
     {
       "source": "AP News",
-      "title": "Trump diz que gosta de John McEntee, mas questiona a posição do potencial candidato do Partido Republicano para 2028 em relação ao Irã",
-      "titleOriginal": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO?oc=5",
-      "publishedAt": "2026-12-25T02:10:00.000Z"
+      "title": "Israel diz que o soldado provavelmente foi morto por seus ataques no início da guerra em Gaza e outras notícias do Oriente Médio",
+      "titleOriginal": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+      "publishedAt": "2026-12-25T16:30:00.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Trump sobre a liderança de Cuba: \"Se eles não se comportarem, não vão durar muito tempo\"",
-      "titleOriginal": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
-      "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
-      "publishedAt": "2026-12-25T02:05:23.000Z"
+      "source": "Wall Street Journal",
+      "title": "Eles encomendaram smartphones caros do Google. Em vez disso, eles receberam pacotes vazios.",
+      "titleOriginal": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW53VHBXYjNHdjRaQXBBLVdOei1acDAxNWF0Y0ZiLTFhYWdxRjFDOGc3UHZsSWgtRjNpekhET21oSVVxRlJOWWtmNFhxb0U5MGI1eGw5NGxhZXlBMXRiSXhmR0d4c2JVai1VSzRDME1CZ01hdXFsWjZlWUdVcFFXa09iMTdVa2R6MDhETmY4NlMwY2t2OVhNMDdWZ2dMNXpPWUJhbjY5ZWlCd0hfSm5BMHA0aFFTT0hnTXFz?oc=5",
+      "publishedAt": "2026-12-25T16:02:16.000Z"
     },
     {
-      "source": "AP News",
-      "title": "Rússia e Ucrânia se acusam mutuamente de violar o cessar-fogo de Natal",
-      "titleOriginal": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-      "publishedAt": "2026-12-25T01:55:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Altman, da OpenAI, alerta que a IA chegou a um ponto de inflexão e pede uma supervisão federal mais rigorosa",
-      "titleOriginal": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
-      "publishedAt": "2026-12-25T01:30:00.000Z"
+      "source": "New York Times",
+      "title": "A repressão aos chips nos EUA pode ganhar tempo na IA Corrida com a China",
+      "titleOriginal": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "publishedAt": "2026-12-25T15:49:03.000Z"
     },
     {
       "source": "AP News",
-      "title": "O Irã, seus relógios e \"Esqueceram de Mim 2\".O que Trump disse às crianças e aos militares na véspera de Natal",
-      "titleOriginal": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG16dVAwMTdEWWpJdUNVZzZUemtXZmFwSmthM1VvU0tHMTlwRGRNZnQ0ai1jUDBDYU5oUlp3Vm5YWTNZRTBhTEM2dVdjazBHTXNPUmpVTGxMWmpJNTlkM3FadlFGT1c4QW4yWllnV3Z1MmhaUHg0WUZ2TVhJRTQtMTdGaUlnc2ZXdzIyaDVUUmN3NVFIUS1B?oc=5",
-      "publishedAt": "2026-12-25T01:23:00.000Z"
+      "title": "Presidente finlandês diz que objeto abatido era provavelmente um míssil de cruzeiro russo",
+      "titleOriginal": "Finnish president says downed object was likely a Russian cruise missile",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGplOC13WTlXRzV6RDM1WE14TlVSTUJvaHhHUFhadlZVbGVjMWhCX0xfV1gycWdLYV81cTRNLVhlZTAxLXNxNEF2Q2lDXzhBOVU3bnoycHE1aUhtU1BJMDJQaXI5MHFRTDFyLVhXWmhGWXpJWVV6YWlYWHNKUk51UGdFNGoxNWpxcHVLal9LaHA1UEt2TFBYQ2hrVGxYdW1Oems1Q196ZExWd1hrRG5UdkVwWlA?oc=5",
+      "publishedAt": "2026-12-25T15:15:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Papa Leão XIV lamenta sofrimento de crianças na Ucrânia, Gaza e Sudão em mensagem de Natal",
+      "titleOriginal": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+      "publishedAt": "2026-12-25T14:40:00.000Z"
     }
   ]
 }

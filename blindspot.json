@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-25T03:08:27.610Z",
-  "slot": "2026-12-25-AM",
+  "updatedAt": "2026-12-25T17:47:45.082Z",
+  "slot": "2026-12-25-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "O ex-assessor de Trump, John McEntee, diz à CNN: \"Não há rompimento com Trump\" e \"os jovens têm poder\"",
-      "titleOriginal": "Ex-Trump aide John McEntee tells CNN: ‘There’s no breaking from Trump’ and ‘the young people do have power’",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1UckdhSElPTTRrSU1xU2RMYkNHM2RqckZrelBQcjdtX0VueElMaURPYmVNNkoxMlVSa3BwbjIxQWxoTkM3TlB6aEppUnR5SFdoTlZ4c0t2YUFNUy1nQTkydFp3TDhMR1cwRk9fT3B1QTB3dW1ZZFZxMXNuSXVZVVg0WFZDUUNlUmdyeks2TF9JaVdDbE96amliLWJ3UQ?oc=5",
-      "source": "CNN",
+      "title": "Trump passou dois anos enfraquecendo o governo de Cuba. E agora?",
+      "titleOriginal": "Trump has spent two years weakening Cuba’s government. Now what?",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWER0aHFHZE1uV1BwMHN0R2FLSnJGZEdOSGVScmZ5U2QwcklzRWExa0stSVpkQXM4MGFPbmNPOVlVRm9KOGppYVp3T0E5YUZRNjhwai1uTWh1Uy1mN0VUVm1lck5MbmNKNmYzRmVYRlNuRmJTMUlOZHItcElKM3Rwc29VT3YtbnFMb0JZeTlzWEU5WFlzS2U2Ul85eERaTENqel9YWXRQVnhINlFxSWdmeGVRVHhoNk5pZjJtWm5raw?oc=5",
+      "source": "Washington Post",
       "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Tribunal impede Brooke Rollins de enviar mensagem de Natal aos funcionários federais",
+      "title": "Tribunal impede Brooke Rollins de mensagem de Natal para funcionários federais",
       "titleOriginal": "Court Blocks Brooke Rollins from Christmas Message to Federal Workers",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT2o1RkhSeUNhdTVlMERUQVVKbFl1aUJlWDl2V3VVZFhLQjF1Q2JEMFVaYzRWWFRTWTBFLUNrVGctTVI3Z29MYXk2RkpZTlNVMXJhNXJvVENETTBLblB3UG1OV3F4X3dNU0IycTJ6bU1uVTRnMTJRQWxoQ0ZOUnJlVURmYmEzaldrdVBCYzJSeE1nOEgzcGtDYWU3YWJ4dW5laUNDc1JPbFJMQTMxNC1KZzR4RXRtQlFlVFMyaWRmZTVndmNV?oc=5",
       "source": "Breitbart",
-      "coverage": 2
+      "coverage": 3
     }
   ]
 }
