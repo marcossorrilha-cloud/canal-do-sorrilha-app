@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-25T22:56:42.231Z",
+  "updatedAt": "2026-12-25T23:12:25.156Z",
   "count": 10,
   "items": [
+    {
+      "source": "New York Times",
+      "title": "Dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
+      "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "publishedAt": "2026-12-25T22:59:39.000Z"
+    },
     {
       "source": "The Hill",
       "title": "Líder democrata da Câmara dos Representantes entra em confronto com o Departamento de Justiça por causa dos arquivos de Epstein",
@@ -25,35 +32,35 @@
     },
     {
       "source": "Wall Street Journal",
-      "title": "Essas empresas apostaram tudo em uma brecha na Lei Agrícola. Depois, ela desapareceu.",
+      "title": "Essas empresas apostaram tudo em uma brecha na Lei Agrícola dos EUA. Depois, ela desapareceu.",
       "titleOriginal": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3phSHZxbnR2VmQ5MzQ2bHJ6WUM4WDl1dFRSZ0ZDNmltZG1hT1RpV05hZGlxTFZEV05KSDR5c19oMkIzckc2ZndCOTg3cm43TjdNdnkxM0x5dzJWM1N3eVBoZHNRZHo3M21DVnNkbFEwd0FXQ2JCUGcxUmtkbUxiTW92NmZPQnNXV201SWs2cnVNb0hNSzl5UzF5c241UGFBei1aV1dTY2F5NFlJaXc?oc=5",
       "publishedAt": "2026-12-25T20:00:00.000Z"
     },
     {
-      "source": "New York Times",
-      "title": "Por dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
-      "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "publishedAt": "2026-12-25T19:21:28.000Z"
-    },
-    {
       "source": "The Hill",
-      "title": "Trump compartilha mensagem de Natal sobre criminalidade e derrotas nas eleições de meio de mandato",
+      "title": "Trump compartilha mensagem de Natal sobre o crime e as derrotas nas eleições de meio de mandato",
       "titleOriginal": "Trump shares Christmas message on crime, midterm losses",
       "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
       "publishedAt": "2026-12-25T18:11:20.000Z"
     },
     {
+      "source": "Wall Street Journal",
+      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em seu território",
+      "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
+      "publishedAt": "2026-12-25T18:01:23.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Os 3 projetos de Trump no centro de uma disputa judicial com o Distrito de Columbia",
+      "title": "Os 3 projetos de Trump no centro de uma disputa jurídica com o Distrito de Columbia",
       "titleOriginal": "The 3 Trump projects at the center of a legal fight with DC",
       "link": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
       "publishedAt": "2026-12-25T18:00:00.000Z"
     },
     {
       "source": "AP News",
-      "title": "Trump questiona se houve sabotagem russa por trás das explosões na Sérvia",
+      "title": "Trump questiona suspeita de sabotagem russa por trás das explosões na Sérvia",
       "titleOriginal": "Trump questions suspected Russian sabotage behind Serbia blasts",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
       "publishedAt": "2026-12-25T17:06:00.000Z"
@@ -64,13 +71,6 @@
       "titleOriginal": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
       "publishedAt": "2026-12-25T17:05:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Washington precisa de uma regra simples: pagar pelas suas prioridades políticas",
-      "titleOriginal": "Washington needs a simple rule: Pay for your policy priorities",
-      "link": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
-      "publishedAt": "2026-12-25T17:00:00.000Z"
     }
   ]
 }
