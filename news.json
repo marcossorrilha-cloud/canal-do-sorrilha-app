@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-25T03:08:18.899Z",
+  "updatedAt": "2026-12-25T03:22:46.000Z",
   "count": 10,
   "items": [
     {
+      "source": "The Hill",
+      "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "titleOriginal": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+      "publishedAt": "2026-12-25T03:02:17.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "Eles pediram os smartphones caros do Google. Em vez disso, receberam pacotes vazios.",
+      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
       "titleOriginal": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW53VHBXYjNHdjRaQXBBLVdOei1acDAxNWF0Y0ZiLTFhYWdxRjFDOGc3UHZsSWgtRjNpekhET21oSVVxRlJOWWtmNFhxb0U5MGI1eGw5NGxhZXlBMXRiSXhmR0d4c2JVai1VSzRDME1CZ01hdXFsWjZlWUdVcFFXa09iMTdVa2R6MDhETmY4NlMwY2t2OVhNMDdWZ2dMNXpPWUJhbjY5ZWlCd0hfSm5BMHA0aFFTT0hnTXFz?oc=5",
       "publishedAt": "2026-12-25T02:32:10.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump sobre a liderança de Cuba: \"Se eles não se comportarem, não vão durar muito tempo\"",
+      "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
       "titleOriginal": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
       "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
       "publishedAt": "2026-12-25T02:05:23.000Z"
     },
     {
       "source": "AP News",
-      "title": "Rússia e Ucrânia se acusam mutuamente de violar o cessar-fogo de Natal",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "titleOriginal": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
       "publishedAt": "2026-12-25T01:55:00.000Z"
     },
     {
       "source": "AP News",
-      "title": "Altman, da OpenAI, alerta que a IA chegou a um ponto de inflexão e pede uma supervisão federal mais rigorosa",
+      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
       "titleOriginal": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
       "publishedAt": "2026-12-25T01:30:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump assina documentos que impõem tarifa de 100% sobre o carvão antracito",
+      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
       "titleOriginal": "Trump signs documents imposing 100 percent tariff on anthracite coal",
       "link": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
       "publishedAt": "2026-12-25T00:38:42.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "O orçamento recorde do Japão pode agravar as preocupações fiscais",
+      "title": "Japan’s Record Budget Could Deepen Fiscal Concerns",
       "titleOriginal": "Japan’s Record Budget Could Deepen Fiscal Concerns",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck9UMHhsZUhUZU1WMVdBTXI0Q2djMDR4WUlzTFkzVmVFQ2x6XzN0cDZiTnZ2bmhYRXlZS1Qza3Nwdk1JNExrTWNJMDIxX3MwNkRDRTR1a0NSZ0pTOEQweXRtN1BMdU1vaWZoNUNrMEpKN1NyNHB1Vlk2RXVQQk5aMVpMUFJsX3o2aVpudnh4NDI?oc=5",
       "publishedAt": "2026-12-25T00:38:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Musk ataca democrata da Câmara, chamando-o de \"traidor dos Estados Unidos\" por causa da investigação sobre a Starlink",
+      "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
       "titleOriginal": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
       "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
       "publishedAt": "2026-12-25T00:16:06.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Trump diz que vai assinar o projeto de lei de controle de exportações de chips de IA, apesar de suas reservas",
+      "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
       "titleOriginal": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
       "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
       "publishedAt": "2026-12-24T23:34:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "O Departamento de Energia propõe uma regra sobre as restrições de Trump aos equipamentos de rede fabricados no exterior",
+      "title": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
       "titleOriginal": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
       "link": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
       "publishedAt": "2026-12-24T23:07:26.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Como Trump encontrou um parceiro na ONU para sua campanha de deportação",
-      "titleOriginal": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-      "publishedAt": "2026-12-24T23:06:11.000Z"
     }
   ]
 }
