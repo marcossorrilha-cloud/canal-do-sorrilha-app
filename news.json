@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-25T03:22:46.000Z",
+  "updatedAt": "2026-12-25T10:35:10.303Z",
   "count": 10,
   "items": [
     {
+      "source": "Wall Street Journal",
+      "title": "Sua conta de hotel de US$ 1 mil por noite é o novo negócio vencedor do mercado de ações",
+      "titleOriginal": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
+      "publishedAt": "2026-12-25T10:31:38.000Z"
+    },
+    {
+      "source": "Politico",
+      "title": "Os cartunistas do país sobre a semana na política",
+      "titleOriginal": "The nation’s cartoonists on the week in politics",
+      "link": "https://www.politico.com/gallery/2026/12/25/the-nations-cartoonists-on-the-week-in-politics-01227303",
+      "publishedAt": "2026-12-25T10:00:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Exclusivo | A família real dos Emirados Árabes Unidos sai do empreendimento de criptomoedas de Trump antes das investigações democráticas iminentes",
+      "titleOriginal": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
+      "publishedAt": "2026-12-25T09:36:11.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Ações caem no Japão e na China após as ações dos EUA encerrarem uma segunda semana consecutiva de alta",
+      "titleOriginal": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeE5tVndUUjM3Rms0VlVKS2JvVVhGcFM0WkRjV0dzTUtrOWxybTFtZGhWeE1KSG0yWGZEZUFhREpCN0JtZTFEVk03ZGkxYkVYaVhlS05BSXB3TFRMVVhPMW45d01rMGQtenNsUWNBV1NOR2t4b0Z3TXo1V20zMzdjVjVyVmNBLUhlZEdiOVZuWmszY2RCQmlsekZxTWxha2ZvQWxoMUhORmJBNmFs?oc=5",
+      "publishedAt": "2026-12-25T08:47:00.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "Trump directs administration to explore ways to curb white-collar job offshoring",
+      "title": "Sobrevivente de Epstein chama a divulgação das informações das vítimas pelo Departamento de Justiça de \"crime secundário\"",
+      "titleOriginal": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
+      "link": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/",
+      "publishedAt": "2026-12-25T03:52:10.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump orienta o governo a buscar formas de impedir a terceirização de empregos de \"colarinho branco\" para o exterior",
       "titleOriginal": "Trump directs administration to explore ways to curb white-collar job offshoring",
       "link": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
       "publishedAt": "2026-12-25T03:02:17.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-      "titleOriginal": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW53VHBXYjNHdjRaQXBBLVdOei1acDAxNWF0Y0ZiLTFhYWdxRjFDOGc3UHZsSWgtRjNpekhET21oSVVxRlJOWWtmNFhxb0U5MGI1eGw5NGxhZXlBMXRiSXhmR0d4c2JVai1VSzRDME1CZ01hdXFsWjZlWUdVcFFXa09iMTdVa2R6MDhETmY4NlMwY2t2OVhNMDdWZ2dMNXpPWUJhbjY5ZWlCd0hfSm5BMHA0aFFTT0hnTXFz?oc=5",
-      "publishedAt": "2026-12-25T02:32:10.000Z"
+      "source": "AP News",
+      "title": "Trump diz que gosta de John McEntee, mas questiona a posição do potencial candidato do Partido Republicano para 2028 em relação ao Irã",
+      "titleOriginal": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO?oc=5",
+      "publishedAt": "2026-12-25T02:10:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
+      "title": "Trump sobre a liderança de Cuba: \"Se eles não se comportarem, não vão durar muito tempo\"",
       "titleOriginal": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
       "link": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
       "publishedAt": "2026-12-25T02:05:23.000Z"
     },
     {
       "source": "AP News",
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "title": "Rússia e Ucrânia se acusam mutuamente de violar o cessar-fogo de Natal",
       "titleOriginal": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
       "publishedAt": "2026-12-25T01:55:00.000Z"
     },
     {
       "source": "AP News",
-      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+      "title": "Altman, da OpenAI, alerta que a IA chegou a um ponto de inflexão e pede uma supervisão federal mais rigorosa",
       "titleOriginal": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5",
       "publishedAt": "2026-12-25T01:30:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-      "titleOriginal": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-      "link": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
-      "publishedAt": "2026-12-25T00:38:42.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Japan’s Record Budget Could Deepen Fiscal Concerns",
-      "titleOriginal": "Japan’s Record Budget Could Deepen Fiscal Concerns",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck9UMHhsZUhUZU1WMVdBTXI0Q2djMDR4WUlzTFkzVmVFQ2x6XzN0cDZiTnZ2bmhYRXlZS1Qza3Nwdk1JNExrTWNJMDIxX3MwNkRDRTR1a0NSZ0pTOEQweXRtN1BMdU1vaWZoNUNrMEpKN1NyNHB1Vlk2RXVQQk5aMVpMUFJsX3o2aVpudnh4NDI?oc=5",
-      "publishedAt": "2026-12-25T00:38:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
-      "titleOriginal": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
-      "link": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
-      "publishedAt": "2026-12-25T00:16:06.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-      "titleOriginal": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-      "publishedAt": "2026-12-24T23:34:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
-      "titleOriginal": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
-      "link": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/",
-      "publishedAt": "2026-12-24T23:07:26.000Z"
     }
   ]
 }
