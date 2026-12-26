@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:01:37.071Z",
+  "updatedAt": "2026-12-26T03:22:34.551Z",
   "count": 10,
   "items": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "source": "Wall Street Journal",
-      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em seu próprio país",
+      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em casa",
       "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
       "publishedAt": "2026-12-26T02:00:43.000Z"
@@ -24,13 +24,6 @@
       "publishedAt": "2026-12-26T01:50:22.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Projeto de lei da Amazon em Nova York deixa empresas de entrega em situação incerta",
-      "titleOriginal": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJNU1pCN2IwcHhMbm14S1FKbmlscXAtVjQ4Y2s2Vzh1SXZLSGh5M1laS0VWNVBwQUJHMko3dC13YlRTcWNwTUJGM2UzemVGTjlOdkswRHluTm1qbEg3SEl3dnFidm1ZaDNJSlRwdW1keFcyNGlOYm85UTQ4S2t2TmlGSVN2aUprbFdVYk9nalpzeG1kUXpSbA?oc=5",
-      "publishedAt": "2026-12-26T01:47:14.000Z"
-    },
-    {
       "source": "AP News",
       "title": "O Papa Leão XIV lamenta o sofrimento das crianças na Ucrânia, em Gaza e no Sudão em sua mensagem de Natal",
       "titleOriginal": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
@@ -38,8 +31,15 @@
       "publishedAt": "2026-12-26T01:32:00.000Z"
     },
     {
+      "source": "AP News",
+      "title": "O discurso de Natal do rei Charles pede compaixão em uma era de rápidos avanços tecnológicos",
+      "titleOriginal": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
+      "publishedAt": "2026-12-26T01:29:00.000Z"
+    },
+    {
       "source": "New York Times",
-      "title": "Dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
+      "title": "Por dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
       "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
       "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
       "publishedAt": "2026-12-26T01:21:41.000Z"
@@ -67,7 +67,7 @@
     },
     {
       "source": "New York Times",
-      "title": "A repressão aos chips nos EUA pode ganhar tempo na corrida da IA com a China",
+      "title": "A repressão dos EUA contra chips pode ganhar tempo na corrida da IA com a China",
       "titleOriginal": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
       "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
       "publishedAt": "2026-12-25T20:18:50.000Z"
