@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-26T10:37:20.241Z",
+  "updatedAt": "2026-12-26T16:25:55.573Z",
   "count": 10,
   "items": [
+    {
+      "source": "The Hill",
+      "title": "O governador Sanders defende que o Partido Republicano retorne às 'raízes conservadoras' antes de 2028",
+      "titleOriginal": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+      "link": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+      "publishedAt": "2026-12-26T16:01:09.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Acabar também com a guerra económica contra o Irão",
+      "titleOriginal": "End the economic war on Iran too",
+      "link": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+      "publishedAt": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Como Trump encontrou um parceiro da ONU para sua campanha de deportação",
+      "titleOriginal": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "publishedAt": "2026-12-26T15:36:06.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Sarah Huckabee Sanders afirma que cortes de impostos, e não populismo, são o caminho de volta do Partido Republicano",
+      "titleOriginal": "Sarah Huckabee Sanders Says Tax Cuts, Not Populism, Are the GOP’s Way Back",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUJabGtxTUxzSW1BM0FvZ3Q1bndPd1cwSnFRX0xsc1BnOGk2T3ZkNU5UMG1FaC1RdGdmak11a0VNNVI4YTNpcVZPVFNhMEM5SVNKZzEtSVZrZUhuYWk3YVY1eGZvQUxRcU56U1dNeXR2eFBRY0huNVNaVmF3Qi1PUkZiY1RRZTZ2M0JtZk5wZnRMNHU1S1JJekItV0xpVTNxYnh6Y3VvdzN4aFJDZFpFemZOZjd2Z0k?oc=5",
+      "publishedAt": "2026-12-26T15:01:10.000Z"
+    },
     {
       "source": "New York Times",
       "title": "Veja como os legisladores forçaram os votos do Partido Republicano Tentei evitar",
       "titleOriginal": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
       "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-      "publishedAt": "2026-12-26T10:01:40.000Z"
+      "publishedAt": "2026-12-26T15:00:30.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O cobrador de impostos chega: os democratas agem para garantir que a liberdade de expressão não seja livre",
+      "titleOriginal": "The taxman cometh: Democrats move to ensure free speech is not free",
+      "link": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+      "publishedAt": "2026-12-26T15:00:00.000Z"
     },
     {
       "source": "New York Times",
       "title": "G.O.P. Chega a uma encruzilhada econômica enquanto Vance faz um impulso populista",
       "titleOriginal": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
       "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-      "publishedAt": "2026-12-26T10:01:28.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Para desenvolver um império, Rubio e Trump abraçam a história como o triunfo dos fortes",
-      "titleOriginal": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "publishedAt": "2026-12-26T10:00:29.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Um socialista democrata de 29 anos abalou a política do Colorado. Agora ela tem que governar.",
-      "titleOriginal": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
-      "publishedAt": "2026-12-26T09:31:42.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Enquanto luta contra os EUA no estrangeiro, o Irão trava uma guerra implacável contra a dissidência interna",
-      "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
-      "publishedAt": "2026-12-26T09:01:29.000Z"
+      "publishedAt": "2026-12-26T14:58:09.000Z"
     },
     {
       "source": "AP News",
-      "title": "As atas do Federal Reserve dominam uma semana encurtada por feriados, fornecendo informações sobre o combate à inflação",
-      "titleOriginal": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
-      "publishedAt": "2026-12-26T09:00:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "A Rússia atinge Kyiv após o fim da trégua de Natal. Finlândia investiga suspeita de violação do espaço aéreo russo",
-      "titleOriginal": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "publishedAt": "2026-12-26T08:54:12.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Dentro de Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
-      "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "publishedAt": "2026-12-26T04:12:17.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "O discurso de Natal do rei Charles pede compaixão em uma era de rápidos avanços tecnológicos",
-      "titleOriginal": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
-      "publishedAt": "2026-12-26T03:29:00.000Z"
+      "title": "Fogo israelense mata pelo menos 4 pessoas em Gaza e outras notícias do Oriente Médio",
+      "titleOriginal": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+      "publishedAt": "2026-12-26T14:50:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Greene na corrida de 2028: Trump é o 'último endosso' que o candidato republicano desejaria",
-      "titleOriginal": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-      "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
-      "publishedAt": "2026-12-26T01:50:22.000Z"
+      "title": "O Irã ameaça transformar a infraestrutura de IA dos EUA “em cinzas” se mais ataques forem lançados",
+      "titleOriginal": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+      "link": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+      "publishedAt": "2026-12-26T14:24:21.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Rússia atinge Kyiv com mísseis após o fim da trégua de Natal, matando 1",
+      "titleOriginal": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "publishedAt": "2026-12-26T14:16:00.000Z"
     }
   ]
 }
