@@ -1,20 +1,62 @@
 {
-  "updatedAt": "2026-12-25T23:12:25.156Z",
+  "updatedAt": "2026-12-26T03:01:37.071Z",
   "count": 10,
   "items": [
+    {
+      "source": "Wall Street Journal",
+      "title": "Uma socialista democrata de 29 anos abalou a política do Colorado. Agora ela tem que governar.",
+      "titleOriginal": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
+      "publishedAt": "2026-12-26T02:01:37.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em seu próprio país",
+      "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
+      "publishedAt": "2026-12-26T02:00:43.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Greene sobre a eleição de 2028: Trump é o \"último apoio\" que um candidato republicano gostaria de ter",
+      "titleOriginal": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+      "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+      "publishedAt": "2026-12-26T01:50:22.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Projeto de lei da Amazon em Nova York deixa empresas de entrega em situação incerta",
+      "titleOriginal": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJNU1pCN2IwcHhMbm14S1FKbmlscXAtVjQ4Y2s2Vzh1SXZLSGh5M1laS0VWNVBwQUJHMko3dC13YlRTcWNwTUJGM2UzemVGTjlOdkswRHluTm1qbEg3SEl3dnFidm1ZaDNJSlRwdW1keFcyNGlOYm85UTQ4S2t2TmlGSVN2aUprbFdVYk9nalpzeG1kUXpSbA?oc=5",
+      "publishedAt": "2026-12-26T01:47:14.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "O Papa Leão XIV lamenta o sofrimento das crianças na Ucrânia, em Gaza e no Sudão em sua mensagem de Natal",
+      "titleOriginal": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+      "publishedAt": "2026-12-26T01:32:00.000Z"
+    },
     {
       "source": "New York Times",
       "title": "Dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
       "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
       "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "publishedAt": "2026-12-25T22:59:39.000Z"
+      "publishedAt": "2026-12-26T01:21:41.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Líder democrata da Câmara dos Representantes entra em confronto com o Departamento de Justiça por causa dos arquivos de Epstein",
+      "title": "Líder democrata da Câmara dos Deputados entra em confronto com o Departamento de Justiça por causa dos arquivos de Epstein",
       "titleOriginal": "Top House Democrat clashes with Justice Department over Epstein files",
       "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
       "publishedAt": "2026-12-25T22:06:25.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "\"Duna\" ultrapassa uma \"linha vermelha política\" na China com uma referência ao Dalai Lama",
+      "titleOriginal": "‘Dune’ Crosses a ‘Political Red Line’ in China With Nod to Dalai Lama",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYm0zRkdMMjhfT0h5aDNJdjlwM3NneHFGVzN1SUx5UnNoMS11UE1QN1l5a3VqMTBKaTN3aE9zaFFpLVpBc1dJaE5wamt0Y3BMM2JqZ0syTXhwemV3SFlhTUE3VEgxM2VRcnp5Z05Wd09yZVRjTDVrWnhuMG9GYUJFYS11aWJYcTF6THFiMU5VZF9OMzZvOC01UnMxUWZYdHZ1TENCb19XbUxKdw?oc=5",
+      "publishedAt": "2026-12-25T21:16:56.000Z"
     },
     {
       "source": "AP News",
@@ -28,49 +70,7 @@
       "title": "A repressão aos chips nos EUA pode ganhar tempo na corrida da IA com a China",
       "titleOriginal": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
       "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "publishedAt": "2026-12-25T20:18:49.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Essas empresas apostaram tudo em uma brecha na Lei Agrícola dos EUA. Depois, ela desapareceu.",
-      "titleOriginal": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3phSHZxbnR2VmQ5MzQ2bHJ6WUM4WDl1dFRSZ0ZDNmltZG1hT1RpV05hZGlxTFZEV05KSDR5c19oMkIzckc2ZndCOTg3cm43TjdNdnkxM0x5dzJWM1N3eVBoZHNRZHo3M21DVnNkbFEwd0FXQ2JCUGcxUmtkbUxiTW92NmZPQnNXV201SWs2cnVNb0hNSzl5UzF5c241UGFBei1aV1dTY2F5NFlJaXc?oc=5",
-      "publishedAt": "2026-12-25T20:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump compartilha mensagem de Natal sobre o crime e as derrotas nas eleições de meio de mandato",
-      "titleOriginal": "Trump shares Christmas message on crime, midterm losses",
-      "link": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
-      "publishedAt": "2026-12-25T18:11:20.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em seu território",
-      "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
-      "publishedAt": "2026-12-25T18:01:23.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Os 3 projetos de Trump no centro de uma disputa jurídica com o Distrito de Columbia",
-      "titleOriginal": "The 3 Trump projects at the center of a legal fight with DC",
-      "link": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-      "publishedAt": "2026-12-25T18:00:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Trump questiona suspeita de sabotagem russa por trás das explosões na Sérvia",
-      "titleOriginal": "Trump questions suspected Russian sabotage behind Serbia blasts",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
-      "publishedAt": "2026-12-25T17:06:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Ataque russo mata duas pessoas enquanto Moscou e Kiev trocam acusações de violações da trégua de Natal",
-      "titleOriginal": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-      "publishedAt": "2026-12-25T17:05:00.000Z"
+      "publishedAt": "2026-12-25T20:18:50.000Z"
     }
   ]
 }
