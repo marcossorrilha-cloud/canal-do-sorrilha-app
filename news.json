@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-26T20:28:23.130Z",
+  "updatedAt": "2026-12-26T20:54:50.402Z",
   "count": 10,
   "items": [
     {
+      "source": "Axios",
+      "title": "As FDI têm como alvo o principal comandante militar do Hezbollah, segundo autoridades israelenses",
+      "titleOriginal": "IDF targets Hezbollah's top military commander, Israeli officials say",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5",
+      "publishedAt": "2026-12-26T20:49:14.000Z"
+    },
+    {
       "source": "AP News",
-      "title": "O novo líder de Israel alerta contra o incitamento no início do último protesto antigovernamental",
+      "title": "Rússia ataca Kiev com mísseis após o fim da trégua de Natal, matando uma pessoa",
+      "titleOriginal": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "publishedAt": "2026-12-26T20:29:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Novo líder de Israel alerta contra o incitamento no início do mais recente protesto antigovernamental",
       "titleOriginal": "Israel’s new leader warns against incitement as latest anti-government protest begins",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
       "publishedAt": "2026-12-26T20:10:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Líderes da UE e da OTAN apoiam a Finlândia após abater míssil russo",
+      "title": "Líderes da UE e da OTAN apoiam a Finlândia após o país derrubar um míssil russo",
       "titleOriginal": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
       "link": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
       "publishedAt": "2026-12-26T19:39:27.000Z"
     },
     {
       "source": "AP News",
-      "title": "Órgão de segurança europeu rompe impasse de liderança que poderia dificultar o monitoramento na Ucrânia",
+      "title": "Josh Allen e o Buffalo Bills têm motivos para serem considerados o melhor time da AFC depois de vencer os Broncos",
+      "titleOriginal": "Josh Allen and the Buffalo Bills make a case for being the AFC's best team after beating the Broncos",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYkRiZ1hnY1Jnc2FhM0FXOE41dk8xd29zQ1FHd2stZmRnSkN3OHBTYl90OGFhcnVRSWN0OV9YUFlkUGtEMWtZOTdRVmRvX3VaeUtXb3kwcHFXV3lveGZFcm54VmVHTXRiekZoZXA1UTlCZjdSaW11cUZBemt0eDE5WW93?oc=5",
+      "publishedAt": "2026-12-26T19:26:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Órgão de segurança europeu rompe com o impasse na liderança que poderia prejudicar o monitoramento na Ucrânia",
       "titleOriginal": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5",
       "publishedAt": "2026-12-26T18:51:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Texas garante acordo de US$ 75 milhões da Roblox em processo de segurança infantil",
+      "title": "O Texas obtém um acordo de US$ 75 milhões com a Roblox em uma ação judicial relacionada à segurança infantil",
       "titleOriginal": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
       "link": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/",
       "publishedAt": "2026-12-26T18:16:13.000Z"
     },
     {
       "source": "AP News",
-      "title": "Fogo israelense mata pelo menos 4 pessoas em Gaza e outras notícias do Oriente Médio",
+      "title": "Tiros israelenses matam pelo menos 4 pessoas em Gaza e outras notícias do Oriente Médio",
       "titleOriginal": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
       "publishedAt": "2026-12-26T17:16:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Direita e esquerda deveriam se unir para defender Melania Trump contra a difamação de Massie",
+      "title": "A direita e a esquerda devem se unir para defender Melania Trump contra a calúnia de Massie",
       "titleOriginal": "Right and left should unite to defend Melania Trump against Massie's smear",
       "link": "https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/",
       "publishedAt": "2026-12-26T17:00:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Trump entra na era do pato manco com corpo de embaixadores esgotado",
+      "title": "Trump entra na era do \"pato-manco\" com um corpo diplomático enfraquecido",
       "titleOriginal": "Trump enters lame-duck era with depleted ambassador corps",
       "link": "https://thehill.com/policy/international/6298353-trump-embassy-vacancies-diplomacy/",
       "publishedAt": "2026-12-26T17:00:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Rússia atinge Kyiv com mísseis após o fim da trégua de Natal, matando 1",
-      "titleOriginal": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "publishedAt": "2026-12-26T16:14:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "O governador Sanders defende que o Partido Republicano retorne às 'raízes conservadoras' antes de 2028",
-      "titleOriginal": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
-      "link": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
-      "publishedAt": "2026-12-26T16:01:09.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Acabar também com a guerra económica contra o Irão",
-      "titleOriginal": "End the economic war on Iran too",
-      "link": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-      "publishedAt": "2026-12-26T16:00:00.000Z"
     }
   ]
 }
