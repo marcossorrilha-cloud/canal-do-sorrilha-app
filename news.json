@@ -1,31 +1,59 @@
 {
-  "updatedAt": "2026-12-26T10:00:24.039Z",
+  "updatedAt": "2026-12-26T10:37:20.241Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "Veja como os legisladores forçaram os votos do Partido Republicano Tentei evitar",
+      "titleOriginal": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+      "publishedAt": "2026-12-26T10:01:40.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "G.O.P. Chega a uma encruzilhada econômica enquanto Vance faz um impulso populista",
+      "titleOriginal": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+      "publishedAt": "2026-12-26T10:01:28.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Para desenvolver um império, Rubio e Trump abraçam a história como o triunfo dos fortes",
+      "titleOriginal": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "publishedAt": "2026-12-26T10:00:29.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em seu território",
+      "title": "Um socialista democrata de 29 anos abalou a política do Colorado. Agora ela tem que governar.",
+      "titleOriginal": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
+      "publishedAt": "2026-12-26T09:31:42.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Enquanto luta contra os EUA no estrangeiro, o Irão trava uma guerra implacável contra a dissidência interna",
       "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
       "publishedAt": "2026-12-26T09:01:29.000Z"
     },
     {
       "source": "AP News",
-      "title": "Rússia ataca Kiev com mísseis após o fim da trégua de Natal, matando uma pessoa e ferindo 13",
-      "titleOriginal": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1 and wounding 13",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
-      "publishedAt": "2026-12-26T08:32:00.000Z"
+      "title": "As atas do Federal Reserve dominam uma semana encurtada por feriados, fornecendo informações sobre o combate à inflação",
+      "titleOriginal": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTltYVpidEhHVVVlSkFIZTdIRktDSkxBbUxnaFRfTWtabjVJTUxqX1hxMmNhcjM4QzJNQjVRMmpRVlBENEd0X0dVU1dfWTJMLWplMFF0bWVveUlHYk90NFlxNEJYemF4YXF1VHZuM1R2OVNreHdiVUpfSDNDT1FCX0VTenNMbndhX3pQRnFJQlFXMm9XNU94bUczQ0FpbnY5MEZTNUxoczM?oc=5",
+      "publishedAt": "2026-12-26T09:00:00.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Uma socialista democrata de 29 anos abalou a política do Colorado. Agora ela tem que governar.",
-      "titleOriginal": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
-      "publishedAt": "2026-12-26T08:01:41.000Z"
+      "source": "AP News",
+      "title": "A Rússia atinge Kyiv após o fim da trégua de Natal. Finlândia investiga suspeita de violação do espaço aéreo russo",
+      "titleOriginal": "Russia hits Kyiv after Christmas truce ends. Finland probes suspected Russian airspace breach",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+      "publishedAt": "2026-12-26T08:54:12.000Z"
     },
     {
       "source": "New York Times",
-      "title": "Por dentro do Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
+      "title": "Dentro de Mar-a-Lago de Trump, um mundo fora da realidade de Washington",
       "titleOriginal": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
       "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
       "publishedAt": "2026-12-26T04:12:17.000Z"
@@ -39,38 +67,10 @@
     },
     {
       "source": "The Hill",
-      "title": "Greene sobre a eleição de 2028: Trump é o \"último apoio\" que um candidato republicano gostaria de ter",
+      "title": "Greene na corrida de 2028: Trump é o 'último endosso' que o candidato republicano desejaria",
       "titleOriginal": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
       "link": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
       "publishedAt": "2026-12-26T01:50:22.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "O Papa Leão XIV lamenta o sofrimento das crianças na Ucrânia, em Gaza e no Sudão em sua mensagem de Natal",
-      "titleOriginal": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
-      "publishedAt": "2026-12-26T01:32:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Líder democrata da Câmara dos Deputados entra em confronto com o Departamento de Justiça por causa dos arquivos de Epstein",
-      "titleOriginal": "Top House Democrat clashes with Justice Department over Epstein files",
-      "link": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-      "publishedAt": "2026-12-25T22:06:25.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "\"Duna\" ultrapassa uma \"linha vermelha política\" na China com uma referência ao Dalai Lama",
-      "titleOriginal": "‘Dune’ Crosses a ‘Political Red Line’ in China With Nod to Dalai Lama",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYm0zRkdMMjhfT0h5aDNJdjlwM3NneHFGVzN1SUx5UnNoMS11UE1QN1l5a3VqMTBKaTN3aE9zaFFpLVpBc1dJaE5wamt0Y3BMM2JqZ0syTXhwemV3SFlhTUE3VEgxM2VRcnp5Z05Wd09yZVRjTDVrWnhuMG9GYUJFYS11aWJYcTF6THFiMU5VZF9OMzZvOC01UnMxUWZYdHZ1TENCb19XbUxKdw?oc=5",
-      "publishedAt": "2026-12-25T21:16:56.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Uma milícia apoiada pelo Irã no Iraque afirma ter atacado uma base dos EUA no Kuwait, e outras notícias do Oriente Médio",
-      "titleOriginal": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-      "publishedAt": "2026-12-25T20:41:00.000Z"
     }
   ]
 }
