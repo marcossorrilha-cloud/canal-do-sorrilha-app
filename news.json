@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-27T00:04:02.766Z",
+  "updatedAt": "2026-12-27T00:50:25.233Z",
   "count": 10,
   "items": [
     {
-      "source": "Wall Street Journal",
-      "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
-      "titleOriginal": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFWQWpidzhlRl9YR041M0NYQ1FJdmFhRmpEc1ZuOEFjcXM2TGxwbFNuLWhSNXF5bUFLMXI3V1JHeVc1M3NxSUJhLXVEb0NzbzRWeFZlWmJtVllNSHJUZzV1alVIVVhxYTlKX2lmZnpqblZzTGZaYUotbFlmbXkzRURVdlpuT0sySFhHaklhVDE?oc=5",
-      "publishedAt": "2026-12-26T23:58:29.000Z"
+      "source": "New York Times",
+      "title": "O programa federal pouco conhecido que pode moldar o futuro da ciência nos Estados Unidos",
+      "titleOriginal": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+      "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+      "publishedAt": "2026-12-27T00:43:01.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Texas state Rep. wins reelection by 5 votes after recount",
+      "title": "Exército israelense diz que soldado feito refém em 7 de outubro provavelmente foi morto por ataque aéreo israelense",
+      "titleOriginal": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+      "link": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+      "publishedAt": "2026-12-27T00:23:35.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Enquanto luta contra os EUA no exterior, o Irã trava uma guerra implacável contra a dissidência em seu território",
+      "titleOriginal": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXJXUlRIRWI0M3lzSHZSMDg5Z0F5ZGFndWlFbG42VHJNb1BTeUhiQ2NIbXRBSzhhcmx6VlE0RzdSN1REcEZhT054SGlhZWYyZThEZmZEQUh0RDVmQ1BRanVkQ2hlMXdNdU45WHh2UTEwYTNuQVFCNlNUeWI5N0hONUdKdS0?oc=5",
+      "publishedAt": "2026-12-26T23:31:35.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Deputado do estado do Texas é reeleito por 5 votos após recontagem",
       "titleOriginal": "Texas state Rep. wins reelection by 5 votes after recount",
       "link": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
       "publishedAt": "2026-12-26T23:14:56.000Z"
     },
     {
       "source": "AP News",
-      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "title": "O mais recente protesto antigoverno de Israel torna-se violento, enquanto o novo líder alerta contra o incitamento",
       "titleOriginal": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
       "publishedAt": "2026-12-26T22:25:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Cornyn launches a Substack as he prepares to exit Senate",
+      "title": "Cornyn lança um Substack enquanto se prepara para deixar o Senado",
       "titleOriginal": "Cornyn launches a Substack as he prepares to exit Senate",
       "link": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
       "publishedAt": "2026-12-26T22:00:15.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+      "title": "Johnson e Scalise marcam o fim de uma era incomum na liderança republicana da Câmara dos Deputados",
       "titleOriginal": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
       "link": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
       "publishedAt": "2026-12-26T22:00:00.000Z"
     },
     {
       "source": "AP News",
-      "title": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+      "title": "Uma foto do Denver Post levanta novas dúvidas sobre o fumble de Pat Surtain que afundou os Broncos na derrota para os Bills",
       "titleOriginal": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTh5TnlNMEh5R3VZeEtvT2dsOVlhSTdWbzJuTjNsVE04bE5ZWUJWUllCWjRGM1NvMXgxWWc3a1VPS2ZLeU93R1Mzdk1Tc1dHR1REOUdHSDZacDFvOEllMDZuUjlmMTZXVHBrZzdkNFFXUjFHYjRzdDhrTWQwSW0xZ3dKbjBvUjJnVGRJZ0FuTFltVkNPRWZkZXVZRElwSGstR2lSWQ?oc=5",
       "publishedAt": "2026-12-26T21:43:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+      "title": "Prévia dos programas de domingo: legisladores se manifestam enquanto Trump pondera uma intervenção em Cuba, e o Congresso se prepara para uma mudança de liderança",
       "titleOriginal": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
       "link": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
       "publishedAt": "2026-12-26T21:36:10.000Z"
     },
     {
       "source": "AP News",
-      "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+      "title": "Tiros israelenses matam pelo menos 10 pessoas em Gaza e outras notícias do Oriente Médio",
       "titleOriginal": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
       "publishedAt": "2026-12-26T21:19:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
-      "titleOriginal": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
-      "link": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
-      "publishedAt": "2026-12-26T21:14:55.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
-      "titleOriginal": "IDF targets Hezbollah's top military commander, Israeli officials say",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZXJtaDdzeE1aLXJ2TTBxOWEwbU1iV0ZnMW15NS0xdzhQOGYweXBJNHp2a3l5WkVvNXpKY3NTN1BZSlJhT1dhaGxFQzZSQk5vSC1KbTdTaVF3Z2gtZGNmTzlvenlITk13TTc5akh1bWNXdjBpMEE?oc=5",
-      "publishedAt": "2026-12-26T20:49:14.000Z"
     }
   ]
 }
