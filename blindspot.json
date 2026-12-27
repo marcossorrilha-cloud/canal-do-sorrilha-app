@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-26T16:26:03.483Z",
-  "slot": "2026-12-26-PM",
+  "updatedAt": "2026-12-27T06:35:42.339Z",
+  "slot": "2026-12-27-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Família busca respostas depois que policial de Oregon atira fatalmente em uma jovem",
-      "titleOriginal": "Family Seeks Answers After Oregon Police Officer Fatally Shoots A Young Woman",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcUhOUFp1NlNCandFdDhMRDRDOTc4anZrblF5MklmNlpoYmNhVmhOMXVKaGpBZHd0eEp6dW4tcHA4c1FpMXZjVjlEdVpXSU9BNXZZQ0ZmRHlMdkNfS0d3bHRUS2VwenljdVBJYllWdHJydzZYTWhKUTBLb0RvZTZQSllTbFFzNTdnTHZIV3V2RdIBlAFBVV95cUxNQXd0TXBQZGNEZUp3YkpDMWVaUVlwNndsaW1KYV9tT0lHM01BRTFGMUg0RlhBN2k4aUhlTWFSZlZUVUlIMnFRMFVodWtPRmNYS3ctSWpYTE91Wk9jc2REcTNRMXhJWmN3QXZMcm9NQzhPbHdOTzVYb0IxUlM0dVUwRlFNdkpXNmp0ZEpEVFZibVN3UGhD?oc=5",
-      "source": "HuffPost",
-      "coverage": 3
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "titleOriginal": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWlFa0xLYkN0ejhkMDNIaGJfUmdVcVZtaXJ4Wmo5TktiWXQtdkJjUzQ3RE9zQ2NDQ2xzdmtOWVRtdWlEUHFqOXNWNFB1M0ZwaDdsNkYtZTFuZVZmYWRDSmVIcWFQQmFUYVhIZ196RW44S0lkM2kyQU85OVdwd3BmNDJ6Y3o?oc=5",
+      "source": "New York Times",
+      "coverage": 4
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "China promete retaliar contra controles de exportação de chips dos EUA",
+      "title": "China vows to retaliate against US chip export controls",
       "titleOriginal": "China vows to retaliate against US chip export controls",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVU9vdFpsN0NOaG03ejVtLUgzSW9iSmRBZFlscXpnajdnLUpucTVMeEpEZ2Raai1GVE1NSmRQN3hZUjVnclZOZ2ZwRmdydnF4UEZILWJleGpGRF9aN2JpazNpMHFEOE13ZWljZVZidV9jX1hUa0FQSHZnNUJSZGhvalFZeXUzUk9TSWN4N1g5bGo?oc=5",
       "source": "Breitbart",
-      "coverage": 5
+      "coverage": 3
     }
   ]
 }
