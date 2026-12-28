@@ -1,20 +1,62 @@
 {
-  "updatedAt": "2026-12-27T23:55:58.927Z",
+  "updatedAt": "2026-12-28T03:18:46.466Z",
   "count": 10,
   "items": [
     {
       "source": "Wall Street Journal",
-      "title": "Os preços do petróleo sobem à medida que os riscos de navegação no Oriente Médio aumentam",
-      "titleOriginal": "Oil Prices Rise as Middle East Shipping Risks Escalate",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
-      "publishedAt": "2026-12-27T23:46:03.000Z"
+      "title": "O petróleo cai após Trump descartar uma ação militar imediata contra o Irã",
+      "titleOriginal": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+      "publishedAt": "2026-12-28T02:49:44.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Legisladores alertam Trump contra uma ação militar em Cuba",
+      "titleOriginal": "Lawmakers Warn Trump Against Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+      "publishedAt": "2026-12-28T01:13:15.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Donald Trump Jr. diz que foi \"difícil fazer campanha\" em 2016, citando a guerra no Irã",
+      "titleOriginal": "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html",
+      "publishedAt": "2026-12-28T01:08:45.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "O movimento estudantil da Sérvia afirma que seu candidato, Radomir Saicic, venceu a eleição presidencial",
+      "titleOriginal": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+      "publishedAt": "2026-12-28T00:53:00.000Z"
     },
     {
       "source": "New York Times",
       "title": "Trump diz que não vai assinar o projeto de lei sobre chips de IA",
       "titleOriginal": "Trump Says He Will Not Sign A.I. Chip Bill",
       "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-      "publishedAt": "2026-12-27T23:32:15.000Z"
+      "publishedAt": "2026-12-28T00:49:46.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "O presidente cubano Díaz-Canel afirma que um ataque dos EUA seria \"injustificável\"",
+      "titleOriginal": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
+      "link": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+      "publishedAt": "2026-12-28T00:26:05.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "A longa batalha para desmantelar uma suposta rede de treinamento de pilotos de caça da China",
+      "titleOriginal": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXF4UXdzTUxPYndVLTBmcnhoY0dPd2VZVm0xQzlLTnBEOVgyR1RISmVpTUw2aW5IZ0M1UjR3WGdOZ3FaVjlzb2JmYUc5RHl4bUF0VXZacGIyM2NFbENjX1JuYlhLLTFzNkFycV9iY3ZieDdjV09VaWw2YU9VX1hsTmctZG53czBSWC0yMlZuWnJQaDZqbzR4ZlI3RG1TZnh4MGVUdGVTLUJRZTV0RkJPa2xkdUppZ0ZVc2lHU0hybW0?oc=5",
+      "publishedAt": "2026-12-28T00:24:52.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Trump alerta que a invasão chinesa a Taiwan é \"inevitável\" devido ao projeto de lei sobre chips",
+      "titleOriginal": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ Due to Chip Bill",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+      "publishedAt": "2026-12-28T00:10:00.000Z"
     },
     {
       "source": "AP News",
@@ -24,53 +66,11 @@
       "publishedAt": "2026-12-27T22:53:00.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Projeto de lei da Amazon em Nova York deixa empresas de entrega em situação incerta",
-      "titleOriginal": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTkJNU1pCN2IwcHhMbm14S1FKbmlscXAtVjQ4Y2s2Vzh1SXZLSGh5M1laS0VWNVBwQUJHMko3dC13YlRTcWNwTUJGM2UzemVGTjlOdkswRHluTm1qbEg3SEl3dnFidm1ZaDNJSlRwdW1keFcyNGlOYm85UTQ4S2t2TmlGSVN2aUprbFdVYk9nalpzeG1kUXpSbA?oc=5",
-      "publishedAt": "2026-12-27T22:47:28.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "A Ipsen licencia candidato a medicamento contra o câncer da Corellia por até US$ 880 milhões",
-      "titleOriginal": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2I0T0xGMGdzLTU3NHNKSGlkdGVJdjFWRlU1MElYbHFtdFc3ZXAwMF93UXRjUlFYRkM2SURLTFBrc2s4bG9HbGZkcTMyZHlQRkZ0M01MWXpmMHFsS1JGSjI2bDBIQ3BnSWNRYzFRSW9uUE0tNUdYVmprS0VFTkRCNDcyU2xoTjdmTDBhbjM1bEd6ZkxoLWxLc05VemRicm0xZzM4dnFCaGJOZENHWDFNLVhJaWQ?oc=5",
-      "publishedAt": "2026-12-27T22:39:48.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Trump alerta que a invasão chinesa a Taiwan é \"inevitável\" após o Congresso aprovar projeto de lei sobre chips",
-      "titleOriginal": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-      "publishedAt": "2026-12-27T22:25:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Esta semana no The Hill: Democratas planejam investigações ao assumirem o poder",
-      "titleOriginal": "This week on The Hill: Democrats plot investigations as they take power",
-      "link": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/",
-      "publishedAt": "2026-12-27T22:00:00.000Z"
-    },
-    {
       "source": "The Hill",
       "title": "Os democratas preparam o terreno para investigar Trump sob todos os ângulos",
       "titleOriginal": "Democrats lay groundwork for investigating Trump from every angle",
       "link": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
       "publishedAt": "2026-12-27T22:00:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Legisladores alertam Trump contra uma ação militar em Cuba",
-      "titleOriginal": "Lawmakers Warn Trump Against Military Action in Cuba",
-      "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
-      "publishedAt": "2026-12-27T21:29:11.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Opinião | Massachusetts adota a escolha de escola",
-      "titleOriginal": "Opinion | Massachusetts Opts In for School Choice",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWlJHQjhwejdKN3pZRTBCTnhmRlQ5UG8ySHg2UUMwSFNsaE5kdFYzN0ZPSlltNjRxQkJMaWJVU1AzUTZkVklnMGNlaEgxaVh0MjhWX0w1bEFETDhtanRDWXYza25aLURrOTJUOUxaUFpEOUVMQkplakZMVENXVGxuaFhn?oc=5",
-      "publishedAt": "2026-12-27T21:26:00.000Z"
     }
   ]
 }
