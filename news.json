@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-28T12:28:11.672Z",
+  "updatedAt": "2026-12-28T17:51:08.127Z",
   "count": 10,
   "items": [
     {
+      "source": "The Hill",
+      "title": "Trump diz que o Fed é um inimigo maior para os EUA do que a China e a Rússia",
+      "titleOriginal": "Trump says Fed a bigger enemy to US than China, Russia",
+      "link": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+      "publishedAt": "2026-12-28T17:42:39.000Z"
+    },
+    {
       "source": "Wall Street Journal",
-      "title": "China Industrial Profit Growth Slows in November",
+      "title": "Uma socialista democrata de 29 anos abalou a política do Colorado. Agora ela tem que governar.",
+      "titleOriginal": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
+      "publishedAt": "2026-12-28T17:31:45.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump e legisladores entram em confronto sobre as notificações de ataques a Cuba",
+      "titleOriginal": "Trump, lawmakers clash over Cuba strike notifications",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94MHk5Mk9CUEg5WUFmSUM2ZkwxN1Y0WDlnUmdzUEUyclg0Znc0c0FBTFRwdnU3eFFyOWdwWF9VR2JLbnE1eDlyZ01kRzdTcEJBYnNaOXZfdGxvZldIVE5WN3RpVWJHdUZHQmNNZFljQko?oc=5",
+      "publishedAt": "2026-12-28T17:26:03.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Esqueça os Sete Magníficos. Wall Street coroa as gigantes da IA como as campeãs da tecnologia em 2027.",
+      "titleOriginal": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX0duX3RhWWlhZk8wbXQzQmg1SWszY3hHRHBaOENrTlZOeVdCUGRHTXRKbmxRTDhiR2cxMndFa2pCLWNSaEpiRUoxS2RVV1ZUbkQwMzRoNlNabjdiaDVRUFVFMkdPMkd5Rm54VlA5VldldVZveEM4VnRBWjhEcnRxdl9ZQVlqdjR3SGo1SWN1dWdVVWZJR1NhS19aZm4yc1RMVzJodl9nNXlOU1lsRUFObFFHd0tKVEJ3RG5VM3dLMA?oc=5",
+      "publishedAt": "2026-12-28T17:24:48.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Opinião | O Medicare para Todos da Califórnia como prenúncio",
+      "titleOriginal": "Opinion | California’s Medicare for All Harbinger",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VTJ6LWZJYWRSY0RSMEpaQklvMDV2SFQ3eDAtdlNka3Y1Q1Zpam03Ukl4S0VTSHRWRXpYNlJIX21YMWdZclN3Tnh4MFhacEE5R0NNSjBzMVV4TEowdWIwcEx2elV3WVV3dmZ6aXl0ZzdEM0RiQWc?oc=5",
+      "publishedAt": "2026-12-28T17:09:55.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Os preços do petróleo caem",
+      "titleOriginal": "Oil Prices Turn Lower",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEE3NjAya25PcGZPVXBxelAyTkgyTDE5cHVyV2Zic0hkeERlc0JxSUxnaHAwNlgwZEI5V0UtSHpLaUc4TktJMVNpem82cXpDYWtKZzR2ZzdzUHNrVjNmTUtkTUM3U0QwNHY5SW00QlFFZkE2YWxCMDNVWEZEeWhvSnhIdEw5NFY0TTZOWHdMWHJJN0MxaHB0ZW83aE5Kb1JJLVN6ekpSQi1HQmNEOTBJak9YOG84OU9SYjdFWkhQVl9DaWtVMzFnWmhvQTVhQUk?oc=5",
+      "publishedAt": "2026-12-28T17:04:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "O departamento de Lutnick foi usado para transferir fundos do TikTok para os projetos de Trump",
+      "titleOriginal": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+      "publishedAt": "2026-12-28T17:00:05.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Crescimento dos lucros industriais da China desacelera em novembro",
       "titleOriginal": "China Industrial Profit Growth Slows in November",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
-      "publishedAt": "2026-12-28T12:25:04.000Z"
+      "publishedAt": "2026-12-28T16:55:04.000Z"
     },
     {
       "source": "Axios",
-      "title": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
-      "titleOriginal": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwellsNlp1cmEzT0hNaEtVeXozeWgyai1STmRMMURoZXpOcWRzN2ZVUUdnN1FsaHhjdWNiaEF5bEVpTUtBbGprTzZvX19VdmtpbFRJZGZJQjN0XzFQNGV2QlA4TDU3dFZDTUhTWFBn?oc=5",
-      "publishedAt": "2026-12-28T12:08:34.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Cuban president calls Trump's justification for strikes \"utterly slanderous\"",
-      "titleOriginal": "Cuban president calls Trump's justification for strikes \"utterly slanderous\"",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZG1qNGdzZDJ6MWZGUkx1alFhLXhpeF9haS16cVFIZDVfUGFINmJfRjRjR3M4Rm1vLWxselV5UXNrdmpPWmY4Zkp1UENXekZieTcxaERFOUpIRm5GcEVKWkZUbkFPU3lobTh4V3ZaZkd4Y2pfdmtRZXprZ2hpamxCWjJ6NA?oc=5",
-      "publishedAt": "2026-12-28T12:00:35.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Congress just made e-bikes safer — here's why that matters",
-      "titleOriginal": "Congress just made e-bikes safer — here's why that matters",
-      "link": "https://thehill.com/opinion/congress-blog/energy-environment/6277503-congress-just-made-e-bikes-safer-heres-why-that-matters/",
-      "publishedAt": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Trump's Cuba strikes draw Republican cheers and rebukes",
-      "titleOriginal": "Trump's Cuba strikes draw Republican cheers and rebukes",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZMWlZc3lCb3BkT2NsUXBnckxMZ09jUkFyNndTQWFFZEhWdHJIWVlJeGxSNE8tR0JGTWQ3WVhicUpnTmVUYW12c0VhRVdDODJicFd5U19mUmFqVm02eTU1VW1JS0VmbldXb2xNY0JvM0J5SlhCZm1USF9n?oc=5",
-      "publishedAt": "2026-12-28T11:27:34.000Z"
+      "title": "Trump está falando sobre Cuba como falou sobre o Irã",
+      "titleOriginal": "Trump is talking about Cuba like he talked about Iran",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yLV82cHJhcnEyeGtYSldva08wYW90a0hsMUJ3bUZmajVHUUxEbHk0WXEzNjd6UDVLc2tqRkFPNVdxTXlZdVJuaXh3bGRaN25fX2g1V21KRURrdnJCRXlaZGd5MXpfYWdUaEY5VkMzdEtndUpvZ0NPbg?oc=5",
+      "publishedAt": "2026-12-28T16:51:03.000Z"
     },
     {
       "source": "AP News",
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
-      "titleOriginal": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-      "publishedAt": "2026-12-28T11:17:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Opinion | California’s Medicare for All Harbinger",
-      "titleOriginal": "Opinion | California’s Medicare for All Harbinger",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91VTJ6LWZJYWRSY0RSMEpaQklvMDV2SFQ3eDAtdlNka3Y1Q1Zpam03Ukl4S0VTSHRWRXpYNlJIX21YMWdZclN3Tnh4MFhacEE5R0NNSjBzMVV4TEowdWIwcEx2elV3WVV3dmZ6aXl0ZzdEM0RiQWc?oc=5",
-      "publishedAt": "2026-12-28T11:09:55.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Trump’s Military Attack on Cuba",
-      "titleOriginal": "Trump’s Military Attack on Cuba",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNb2dfNkY1Y2JsZUNxNWlrSE1FOWNNdm9FVURNazluWVI3bWYwZnN5OTFRQXVpM0dEd1Fadmh6MXVmY0RUUUhoX0hOTVhyT09XTFdaZ2hhVVJLMmI3ajJiS1hvM3Fvd2s0dW5lcXJaVkNnVkhjZ01hX01ETklCcmY3S19hcw?oc=5",
-      "publishedAt": "2026-12-28T11:01:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "A new class of Democratic doctors is coming for RFK Jr.",
-      "titleOriginal": "A new class of Democratic doctors is coming for RFK Jr.",
-      "link": "https://thehill.com/policy/healthcare/6281928-incoming-democratic-doctors-congress/",
-      "publishedAt": "2026-12-28T11:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Officials won't say if controversial Trump pick remains at Interior watchdog after failed nomination",
-      "titleOriginal": "Officials won't say if controversial Trump pick remains at Interior watchdog after failed nomination",
-      "link": "https://thehill.com/policy/energy-environment/6301800-trump-interior-watchdog-status/",
-      "publishedAt": "2026-12-28T11:00:00.000Z"
+      "title": "Uma história das tensões entre os Estados Unidos e Cuba, da revolução ao bloqueio energético de Trump",
+      "titleOriginal": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5",
+      "publishedAt": "2026-12-28T16:48:00.000Z"
     }
   ]
 }
