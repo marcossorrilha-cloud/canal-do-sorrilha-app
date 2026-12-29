@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-29T04:57:03.786Z",
-  "slot": "2026-12-29-AM",
+  "updatedAt": "2026-12-29T18:03:01.977Z",
+  "slot": "2026-12-29-PM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "A análise visual enfraquece a afirmação de Trump de que os drones cubanos eram uma ameaça",
-      "titleOriginal": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkdvUGUxZlFjaFVsYmVteUdiaDR4S3MyQWJfb1RSRHAwSFhiYzQ1TVliUDRnMXFSem5QUTAwMzFtQlJqSnpiU3Z3ZkQ4N19ibkEzdlVYdmZrTzFsaWZQQzJ1R2lObVprN0J4ckN2Q2lzTkxkZEZTbzdIbHVlMkU3UUdsb09KOHY1Y1psb1g1eVFTSUk?oc=5",
+      "title": "Opinião | Mark Kelly: É hora de parar este presidente imprudente",
+      "titleOriginal": "Opinion | Mark Kelly: Time to Stop This Reckless President",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fQ2RXSUNuWHBPMmdOanlwZlFpaXFSNTFBMVA2QjJpZ0ljN2l6eGNZSkVJdGNZVXJCUFRhbjN4WFFVb0FtYmhxOEhYWkowOE9ieUF3eEdpVWVWN2NvOEpxTW9fR3dTTjVySkd0a3ZhczdIQ0ZleHVENU1MQUxKUQ?oc=5",
       "source": "New York Times",
-      "coverage": 3
+      "coverage": 2
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "ICE prende policial de trânsito de migrantes ilegais na cidade de Nova York",
+      "title": "O ICE prende policial de trânsito envolvido em tráfico de imigrantes ilegais na cidade de Nova York",
       "titleOriginal": "ICE Arrests Illegal Migrant Traffic Cop in New York City",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGNkVjRVeldqeW5mcGVzN05fU2tkM2JGXzBkT21HUjNtNEJJcENxM0RhZ1ExSTBPUGRlWjdPM01MeHEyUDZJYUhkOWJQZU5qck1QT2ZtdGlHZktoa2RQUDBOSjBfQ1B5NHhyVnFwU25UQm1KNTZwU1JvanNCTnc0Zmt0ME1iVGtHUTVmRHJGMTFQV2NJbjA1Z2pLOEtXRFM4V2tLRE8xaURIUQ?oc=5",
       "source": "Breitbart",
-      "coverage": 3
+      "coverage": 4
     }
   ]
 }
