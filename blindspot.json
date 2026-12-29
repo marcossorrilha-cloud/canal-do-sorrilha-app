@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-28T17:51:17.690Z",
-  "slot": "2026-12-28-PM",
+  "updatedAt": "2026-12-29T04:57:03.786Z",
+  "slot": "2026-12-29-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Israel intensifica a ação militar no Líbano com ataques aéreos contra o Hezbollah",
-      "titleOriginal": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlRZd0cwTm9lRFNKVUI2cDY4ZnYtQ3EtLXFDR09YdnFYRy1kSjdHUHRYVG1kYW5qdWNmVXMwSUFMNnBsUC1BT2g0TF81RHBEdGVHa2dBYjNzaDljdXhiX19UYk0xS1NLUHNfSldwanM3ak9rTnp4M0lhMld1SjIwaGRoNVZCOVBkWFJ3YUxSUGtDaDdMR0FWd1RBd21BTVQyX3JrdWlaSXMtTEMzT29xQ2tDSGJUcnRsemllUThRY1AzUQ?oc=5",
-      "source": "The Guardian",
+      "title": "A análise visual enfraquece a afirmação de Trump de que os drones cubanos eram uma ameaça",
+      "titleOriginal": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdkdvUGUxZlFjaFVsYmVteUdiaDR4S3MyQWJfb1RSRHAwSFhiYzQ1TVliUDRnMXFSem5QUTAwMzFtQlJqSnpiU3Z3ZkQ4N19ibkEzdlVYdmZrTzFsaWZQQzJ1R2lObVprN0J4ckN2Q2lzTkxkZEZTbzdIbHVlMkU3UUdsb09KOHY1Y1psb1g1eVFTSUk?oc=5",
+      "source": "New York Times",
       "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "Principais momentos da Casa Branca em 2026: mudanças na equipe, redefinição da política externa e eleições de meio de mandato desastrosas marcam um ano agitado",
-      "titleOriginal": "Key 2026 White House moments: staff shakeups, foreign policy reset and crushing midterms mark whirlwind year",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0tmZ29jOEM4ZjVzSU80dVN4c2dhMU12NXpaNDF1Y1RidFVuemRxNmhISm5FTEgyZTlZLWstNWpJLWR0WVpIZ3FPN3AxTV91R2g0c0FOTkZlaGlsaGp6cDhsZnhXN0doMHFDVklnVjVObU80VGxnOXhHdkJZVFozd3lkUTAzaHdKLWdwRGRoQlhYZFdxNjVyM1RrQnZFYmo5ZWQ0SHd2X0ZWRnczbFZIdVJfTUJ3ZkNXVzN6RTdqbDJ2Wk9WZ2g1OWFSV20ycjlD0gHWAUFVX3lxTE54M2wwUEg1RmhSaUdfcUFlazNsS1NKZGNURXphTFd6SHhqY0lJQ1lfRnFPVTVGUXVJZ0N6OXl1X1N3WVFvX2ZJM240N2pPRF9ueXBlN2wzTEFRZUdEVG1ULURhbmY2dkxsLVhmREZLeGVaT2czWnpqeWI1c3hOY3V6dHJFOEVwX3RUdDZvRXg1MGc2SWRJSGhXcllrRjEzdFdBbFVNRFAtQ2ZDaWt4VW5EMVNwRnNtb09rRmp5OC1Ed0RtYkRoOUpZMHVpdGdMMElfNFBueUE?oc=5",
-      "source": "Fox News",
-      "coverage": 2
+      "title": "ICE prende policial de trânsito de migrantes ilegais na cidade de Nova York",
+      "titleOriginal": "ICE Arrests Illegal Migrant Traffic Cop in New York City",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGNkVjRVeldqeW5mcGVzN05fU2tkM2JGXzBkT21HUjNtNEJJcENxM0RhZ1ExSTBPUGRlWjdPM01MeHEyUDZJYUhkOWJQZU5qck1QT2ZtdGlHZktoa2RQUDBOSjBfQ1B5NHhyVnFwU25UQm1KNTZwU1JvanNCTnc0Zmt0ME1iVGtHUTVmRHJGMTFQV2NJbjA1Z2pLOEtXRFM4V2tLRE8xaURIUQ?oc=5",
+      "source": "Breitbart",
+      "coverage": 3
     }
   ]
 }
