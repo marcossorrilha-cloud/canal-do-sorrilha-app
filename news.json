@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-29T18:02:51.913Z",
+  "updatedAt": "2026-12-29T21:34:11.060Z",
   "count": 10,
   "items": [
     {
-      "source": "Axios",
-      "title": "Adam Schiff, crítico de Trump, vai se juntar ao Comitê de Inteligência, anos após ser destituído pelo Partido Republicano",
-      "titleOriginal": "Trump critic Adam Schiff to join Intelligence Committee, years after GOP ouster",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QMkhBWmlHRGNVaUZHRnhGQ1FqbDB2MXJRa0FNd1NRc2RyUncxWFQxSnQyU3N1YmJQbjJaYy1zdXYyX2U0bWpxeHVCNFB5U1lIS0JxQm5abHpRREk1cTM2elNZa25aTThRTDgtdEM3MF9fN05Sc1RZTkJoa09sVXc?oc=5",
-      "publishedAt": "2026-12-29T17:15:29.000Z"
+      "source": "The Hill",
+      "title": "Ex-secretário de Defesa de Trump chama de \"duvidosas\" as alegações de ameaça iminente de Cuba",
+      "titleOriginal": "Former Trump defense secretary calls claims of imminent Cuba threat 'dubious'",
+      "link": "https://thehill.com/policy/defense/6306734-esper-dubious-cuba-drone-threat/",
+      "publishedAt": "2026-12-29T21:23:09.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "As ações de empresas de tecnologia de megacapitalização estão de volta ao topo. Só não as chame de \"Os Sete Magníficos\".",
+      "titleOriginal": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclN4SVNaYTNZY19Ub2REcXgxSjQ1LWJGelJKbFVHaGxvekJCUnJ4cXgtNnFIZHZjVF96VS0zdHhtMEQwYW5JVHFnbEJ0XzJLMm84LUlZbER4WkxsdHlFbTBGT1BmNC1qaF9rRGoycHpYd0ZVd3U0X2s3WkF1WU9BX3k3TjBROVhTekRBQ1RuSTMyano4NlRObkFsYmpTeHhIY3phMWo4MEY1bWU1YWNoQ0lKN2FSQQ?oc=5",
+      "publishedAt": "2026-12-29T21:20:21.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Democratas exigem o fim de qualquer ação militar futura em Cuba",
-      "titleOriginal": "Democrats demand halt to any future military action in Cuba",
-      "link": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
-      "publishedAt": "2026-12-29T17:07:14.000Z"
+      "title": "Coons diz que o foco deve ser a acessibilidade, e não o impeachment de Trump, antes do próximo Congresso",
+      "titleOriginal": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress",
+      "link": "https://thehill.com/homenews/senate/6306648-coons-affordability-next-congress/",
+      "publishedAt": "2026-12-29T21:10:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "A população dos EUA lida com a mais recente ação militar de Trump em Cuba",
+      "titleOriginal": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+      "publishedAt": "2026-12-29T20:57:15.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Bessent, citando os depósitos de Musk, diz que mais 4 milhões de contas de Trump foram reivindicadas",
-      "titleOriginal": "Bessent, citing Musk's deposits, says 4 million more Trump Accounts claimed",
-      "link": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
-      "publishedAt": "2026-12-29T17:02:35.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump culpa os ataques dos democratas pelo fracasso em chegar a um acordo com o Irã",
-      "titleOriginal": "Trump blames Democratic attacks for failure to reach Iran deal",
-      "link": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
-      "publishedAt": "2026-12-29T16:22:36.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump anuncia troca \"final\" de prisioneiros entre Ucrânia e Rússia",
-      "titleOriginal": "Trump announces 'final' prisoner exchange between Ukraine, Russia",
-      "link": "https://thehill.com/policy/defense/6305897-trump-prisoner-exchange-ukraine-russia-new-years-ceasefire/",
-      "publishedAt": "2026-12-29T16:14:35.000Z"
+      "title": "Sanders convida CEOs de empresas de IA para depor perante a comissão de saúde do Senado",
+      "titleOriginal": "Sanders invites AI CEOs to testify before Senate Health panel",
+      "link": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+      "publishedAt": "2026-12-29T20:56:52.000Z"
     },
     {
       "source": "AP News",
-      "title": "Habemus canem: o Vaticano confirma que o filhote de chow-chow faz parte da família do Papa Leão",
-      "titleOriginal": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
-      "publishedAt": "2026-12-29T16:13:00.000Z"
+      "title": "Ataque no Iêmen mata 28 pessoas, menino palestino de 10 anos é morto em Gaza e outras notícias do Oriente Médio",
+      "titleOriginal": "Yemen strike kills 28 people, Palestinian 10-year-old killed in Gaza, and other Mideast news",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFdISjdMVXBLdUROLXctMW9XMHVPLXViWS1UZVpvV2tpcFBPT0RoRm5haUFFdnBNZ01xckd6U2t5TTV5ODczTmpBekU4VldsVVhreVJ6ZnF2cGJkWlZ4MXRrcC1JRUQ0QXFGX1l5V3M2bjVwWmM1ZDF2QVI4RUNHOWNXY0JrWTR3Sk9FV1dXaWtNa2NnM3pWVktjRjcxc1o2VXZaQw?oc=5",
+      "publishedAt": "2026-12-29T20:53:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Max Miller sugere que Trump encobriu Epstein: \"Talvez ele realmente esteja lá\"",
-      "titleOriginal": "Max Miller suggests Trump Epstein cover-up: 'Maybe he really is in there'",
-      "link": "https://thehill.com/homenews/administration/6305858-miller-suggests-trump-hiding-something/",
-      "publishedAt": "2026-12-29T16:05:32.000Z"
+      "title": "Assista ao vivo: Trump reúne líderes do Escudo das Américas na Flórida",
+      "titleOriginal": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+      "link": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
+      "publishedAt": "2026-12-29T20:36:55.000Z"
     },
     {
       "source": "Wall Street Journal",
       "title": "Eles pediram os smartphones caros do Google. Em vez disso, receberam pacotes vazios.",
       "titleOriginal": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW53VHBXYjNHdjRaQXBBLVdOei1acDAxNWF0Y0ZiLTFhYWdxRjFDOGc3UHZsSWgtRjNpekhET21oSVVxRlJOWWtmNFhxb0U5MGI1eGw5NGxhZXlBMXRiSXhmR0d4c2JVai1VSzRDME1CZ01hdXFsWjZlWUdVcFFXa09iMTdVa2R6MDhETmY4NlMwY2t2OVhNMDdWZ2dMNXpPWUJhbjY5ZWlCd0hfSm5BMHA0aFFTT0hnTXFz?oc=5",
-      "publishedAt": "2026-12-29T16:02:23.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Trump e outras autoridades apresentam uma série de razões para justificar os ataques aéreos a Cuba, desde drones até a Doutrina Monroe",
-      "titleOriginal": "Trump and other officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkdNYUV3SUViWEt2SjgzLTNfY29ScW00VGhlbUF5M2xKc1lCeUs5eDJJNDRKMHI2c091YU9LblpiQ1drZEh4UG1UUktUakI0V2dxcWxDa1NRbUxlRnZCT3ZTQm9ncFhCcEJXX055aTlWd0FwTkw5N2thMlFhOWxPVEFkM0hRODQxN0IyRWhFTjE1TFdPbEhZdlVEaw?oc=5",
-      "publishedAt": "2026-12-29T16:01:00.000Z"
+      "publishedAt": "2026-12-29T20:32:23.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Justiça para Jacky Liang não significa prisão para adultos para crianças",
-      "titleOriginal": "Justice for Jacky Liang doesn’t mean adult prison for children",
-      "link": "https://thehill.com/opinion/criminal-justice/6304547-prosecuting-minors-as-adults/",
-      "publishedAt": "2026-12-29T16:00:00.000Z"
+      "title": "Nenhuma senadora democrata para atuar no comitê de Relações Exteriores",
+      "titleOriginal": "No female Democratic senators to serve on Foreign Relations panel",
+      "link": "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
+      "publishedAt": "2026-12-29T20:30:00.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Como o The New York Times está verificando os fatos sobre os ataques de Trump a Cuba",
+      "titleOriginal": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "publishedAt": "2026-12-29T20:01:57.000Z"
     }
   ]
 }
