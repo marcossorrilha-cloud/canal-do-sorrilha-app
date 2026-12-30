@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-29T18:03:01.977Z",
-  "slot": "2026-12-29-PM",
+  "updatedAt": "2026-12-30T06:31:34.824Z",
+  "slot": "2026-12-30-AM",
   "items": [
     {
       "audience": "right",
       "label": "Ponto cego da direita",
       "note": "Muito coberto pela imprensa de esquerda e ignorado pela direita.",
-      "title": "Opinião | Mark Kelly: É hora de parar este presidente imprudente",
-      "titleOriginal": "Opinion | Mark Kelly: Time to Stop This Reckless President",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fQ2RXSUNuWHBPMmdOanlwZlFpaXFSNTFBMVA2QjJpZ0ljN2l6eGNZSkVJdGNZVXJCUFRhbjN4WFFVb0FtYmhxOEhYWkowOE9ieUF3eEdpVWVWN2NvOEpxTW9fR3dTTjVySkd0a3ZhczdIQ0ZleHVENU1MQUxKUQ?oc=5",
+      "title": "What Trump Wants in Cuba",
+      "titleOriginal": "What Trump Wants in Cuba",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDJvUmVXZkl4OVZCZ1hmQVc4WGhHZ2puaXFhNWhDTDBfbnVXQXNGQnZ0OUJySk8yRGFaWUJCdS1ZRENGVDU4al9lQWxXdlNfeFZKemg2d1h4cXR5dmZzUW9XclJiSDdNbU85bWx0VTN2RGRxejFJQ1laclVvZDFFcnp1TW0?oc=5",
       "source": "New York Times",
-      "coverage": 2
+      "coverage": 3
     },
     {
       "audience": "left",
       "label": "Ponto cego da esquerda",
       "note": "Muito coberto pela imprensa de direita e ignorado pela esquerda.",
-      "title": "O ICE prende policial de trânsito envolvido em tráfico de imigrantes ilegais na cidade de Nova York",
-      "titleOriginal": "ICE Arrests Illegal Migrant Traffic Cop in New York City",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbGNkVjRVeldqeW5mcGVzN05fU2tkM2JGXzBkT21HUjNtNEJJcENxM0RhZ1ExSTBPUGRlWjdPM01MeHEyUDZJYUhkOWJQZU5qck1QT2ZtdGlHZktoa2RQUDBOSjBfQ1B5NHhyVnFwU25UQm1KNTZwU1JvanNCTnc0Zmt0ME1iVGtHUTVmRHJGMTFQV2NJbjA1Z2pLOEtXRFM4V2tLRE8xaURIUQ?oc=5",
+      "title": "ICE Arrests Six Illegal Alien Child Sex Offenders over Christmas Weekend",
+      "titleOriginal": "ICE Arrests Six Illegal Alien Child Sex Offenders over Christmas Weekend",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0JZNUU0U1cxbmtldnJZZTJjZVFaZ1VpU3hvd290d0pHS21MZHRHVy1RMnNJNno0YXpwLTRfQ3FOTmI1R2NpVmY2VVlLOEFnTy1rZXp2WXZEdWhCT0JwRkJpUVE3VmgyQmo3NkJ4RkFGTWs1a1pDSUNHZEZJTWQxaWgxTS04SVdvbTRVRlhhbTJxeWtNRjdjdlRRQXVjZGxRZ3lDMjVJM1BCcFIzTnZ3M3dITFU?oc=5",
       "source": "Breitbart",
-      "coverage": 4
+      "coverage": 2
     }
   ]
 }
