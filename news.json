@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-31T10:57:25.147Z",
+  "updatedAt": "2026-12-31T15:45:30.262Z",
   "count": 10,
   "items": [
     {
+      "source": "The Hill",
+      "title": "Irã adverte os EUA contra novos ataques enquanto os preços do petróleo disparam",
+      "titleOriginal": "Iran warns US against renewed strikes as oil prices jump",
+      "link": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/",
+      "publishedAt": "2026-12-31T15:41:55.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Conselho Federal de Planejamento se reúne para acelerar a aprovação dos projetos de construção de Trump",
+      "titleOriginal": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+      "publishedAt": "2026-12-31T15:15:54.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Antes que o \"tsunami prateado\" chegue, o Congresso deve controlar o capital privado no cuidado de idosos",
+      "titleOriginal": "Before the ‘silver tsunami’ hits, Congress must rein in private equity in eldercare",
+      "link": "https://thehill.com/opinion/congress-blog/6308467-congress-eldercare-reform-mandate/",
+      "publishedAt": "2026-12-31T15:00:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Preços do cobre disparam após anúncio de tarifas de Trump",
+      "titleOriginal": "Copper prices jump after Trump tariff announcement",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5",
+      "publishedAt": "2026-12-31T14:50:39.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Democrata da Câmara dos Representantes: a afirmação do republicano de que Cuba representa uma ameaça é \"absolutamente ridícula\"",
+      "titleOriginal": "House Democrat: Republican's claim that Cuba poses threat 'absolutely ridiculous'",
+      "link": "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/",
+      "publishedAt": "2026-12-31T14:49:35.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Assista ao vivo: a NCPC avalia os projetos de Trump em Washington, D.C., na última reunião de 2026",
+      "titleOriginal": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
+      "link": "https://thehill.com/homenews/administration/6309699-watch-live-national-capital-planning-commission-new-years-eve-meeting-donald-trump-dc-projects/",
+      "publishedAt": "2026-12-31T14:47:05.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Os mercados abrem em baixa, os preços do petróleo disparam e os rendimentos dos títulos do Tesouro sobem para encerrar um 2026 turbulento",
+      "titleOriginal": "Markets open lower, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+      "publishedAt": "2026-12-31T14:40:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Senador democrata: \"São sempre os arquivos do Epstein e nós atacamos\"",
+      "titleOriginal": "Senate Democrat: 'It's always the Epstein files and we attack'",
+      "link": "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/",
+      "publishedAt": "2026-12-31T14:24:45.000Z"
+    },
+    {
       "source": "Politico",
-      "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+      "title": "Pesquisa: Os eleitores democratas têm uma longa lista de pontos inegociáveis. Os republicanos não.",
       "titleOriginal": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
       "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
       "publishedAt": "2026-12-31T14:00:09.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
-      "titleOriginal": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGJublZWQ0JmbGVHNVNrVjlPMUxjNjBpXzBFOF9VTE0tQ2I1ZEFkMW1oRlBqZUwtMnhNVTN3RDZxRzlwXzJIQWFBYzJOVjN1ZnlieTB1X0w5UUF4bGNnMFhfRlF4aFZfdGNReGEtektWTDRmOVJTY0NMb2RJNVB1TVE0TU4wNTFLY0syYlpDSDl3VWhrYkpxX2JfcEpyS2trQVBv?oc=5",
-      "publishedAt": "2026-12-31T10:50:38.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
-      "titleOriginal": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xbmJaeVZDZEx2NG02MG15S3c0RE8yS0U5Y3ViRFk3YVlILUg1NUE3ZDFZLWo3R2FKX0dLUnFjR1VtdUQ3NWFIVWxYUndSZjlEa3V2Smh2bXNRNHRBa05GQ1pwMjhaYmpNZ2hPY3ZDX0Q?oc=5",
-      "publishedAt": "2026-12-31T10:30:19.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
-      "titleOriginal": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
-      "publishedAt": "2026-12-31T09:31:39.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Copper Jumps After U.S. Imposes New Tariff",
-      "titleOriginal": "Copper Jumps After U.S. Imposes New Tariff",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-      "publishedAt": "2026-12-31T08:55:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire and aim to swap more prisoners",
-      "titleOriginal": "Russia and Ukraine enter 2-day New Year ceasefire and aim to swap more prisoners",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-      "publishedAt": "2026-12-31T08:25:39.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes",
-      "titleOriginal": "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
-      "publishedAt": "2026-12-31T08:07:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
-      "titleOriginal": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3NoaGlHMDRTeEdFdnVVSDY5ZnlwYjVYUW1PeU1CN3k3WkRWNGNkOXI2NFotcS1iUGRrWWV1ZTlOS2NqanQyOW45OWdtTHdaenVLcHU2S1A3TFNKWFA5bHpGM3h5cWxKMjRRUzNuelJEbzVHVzU2czQwS0RvSDhDazBmeTZmMDQ3SGFTaTFVc0RTTVdLc09PTkpFdFloWG5RQ1E?oc=5",
-      "publishedAt": "2026-12-31T06:47:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
-      "titleOriginal": "Australian supermarket chain expects to resume online services in January after cyberattacks",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVlVVm9fMmFHYWNBSzRkQnhnTFNLdV9aLWFiV2tWMU9CMnBQMUJKZkZhOUp2cm5GQ3dhUUZUUUZzWVA0UWc4LWVqc1piLUM5ZlJZSWFQU3p4UWJseGxfWERrSE5UX3FMVzNTZllFV3p1VHhjSUZQVWdBYk01bUVSUVJkTGdxVndWVllfa0cwbXNURy0yWnRwQTRKeU9TbHRJLXhCdEhR?oc=5",
-      "publishedAt": "2026-12-31T03:22:00.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Trump Weighs New Round of Major Strikes Against Iran",
-      "titleOriginal": "Trump Weighs New Round of Major Strikes Against Iran",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-      "publishedAt": "2026-12-31T03:13:00.000Z"
+      "source": "The Hill",
+      "title": "Atualizações ao vivo: o Lincoln Memorial de Trump e os planos para o campo de golfe entram em debate; ordem executiva tem a Somália como alvo",
+      "titleOriginal": "Live updates: Trump's Lincoln Memorial, golf course plans go up for debate; executive order targets Somalia",
+      "link": "https://thehill.com/homenews/administration/6309250-live-updates-trump-dc-projects-cuba/",
+      "publishedAt": "2026-12-31T14:00:04.000Z"
     }
   ]
 }
