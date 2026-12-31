@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-31T07:22:37.611Z",
+  "updatedAt": "2026-12-31T10:57:25.147Z",
   "count": 10,
   "items": [
     {
       "source": "Politico",
-      "title": "Pesquisa: Os eleitores democratas têm uma longa lista de pontos-chave. Os republicanos não.",
+      "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
       "titleOriginal": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
       "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
       "publishedAt": "2026-12-31T14:00:09.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Ações asiáticas com resultados mistos na última sessão de 2023; petróleo sobe devido a preocupações com o Irã",
+      "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+      "titleOriginal": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGJublZWQ0JmbGVHNVNrVjlPMUxjNjBpXzBFOF9VTE0tQ2I1ZEFkMW1oRlBqZUwtMnhNVTN3RDZxRzlwXzJIQWFBYzJOVjN1ZnlieTB1X0w5UUF4bGNnMFhfRlF4aFZfdGNReGEtektWTDRmOVJTY0NMb2RJNVB1TVE0TU4wNTFLY0syYlpDSDl3VWhrYkpxX2JfcEpyS2trQVBv?oc=5",
+      "publishedAt": "2026-12-31T10:50:38.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
+      "titleOriginal": "Democrats and Republicans are looking to 2027 with surprisingly similar hope",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xbmJaeVZDZEx2NG02MG15S3c0RE8yS0U5Y3ViRFk3YVlILUg1NUE3ZDFZLWo3R2FKX0dLUnFjR1VtdUQ3NWFIVWxYUndSZjlEa3V2Smh2bXNRNHRBa05GQ1pwMjhaYmpNZ2hPY3ZDX0Q?oc=5",
+      "publishedAt": "2026-12-31T10:30:19.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+      "titleOriginal": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
+      "publishedAt": "2026-12-31T09:31:39.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Copper Jumps After U.S. Imposes New Tariff",
+      "titleOriginal": "Copper Jumps After U.S. Imposes New Tariff",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+      "publishedAt": "2026-12-31T08:55:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire and aim to swap more prisoners",
+      "titleOriginal": "Russia and Ukraine enter 2-day New Year ceasefire and aim to swap more prisoners",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "publishedAt": "2026-12-31T08:25:39.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes",
+      "titleOriginal": "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5",
+      "publishedAt": "2026-12-31T08:07:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
       "titleOriginal": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3NoaGlHMDRTeEdFdnVVSDY5ZnlwYjVYUW1PeU1CN3k3WkRWNGNkOXI2NFotcS1iUGRrWWV1ZTlOS2NqanQyOW45OWdtTHdaenVLcHU2S1A3TFNKWFA5bHpGM3h5cWxKMjRRUzNuelJEbzVHVzU2czQwS0RvSDhDazBmeTZmMDQ3SGFTaTFVc0RTTVdLc09PTkpFdFloWG5RQ1E?oc=5",
       "publishedAt": "2026-12-31T06:47:00.000Z"
     },
     {
-      "source": "Wall Street Journal",
-      "title": "A disputa dos Estados Unidos com o Canadá tem um vencedor surpreendente: a China",
-      "titleOriginal": "America’s Fight With Canada Has a Surprise Winner: China",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY2U1dzVRaEx6bjhPSnBEMDhSZzUzTENvVVNsWFdtWXRYbTFZQktZdGkxT1ZOMThFUWt0N2NMd3pIMVdEMExLUVA5ODdhTlFLYjJsUWVKQVlB?oc=5",
-      "publishedAt": "2026-12-31T05:16:50.000Z"
-    },
-    {
       "source": "AP News",
-      "title": "Netanyahu, em tom de desafio, é acusado de incitação com campanha contra seu rival",
-      "titleOriginal": "A defiant Netanyahu draws accusations of incitement with campaign against his rival",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVBTRDZscmhiVHhGbVp4dS10TktpY1E0VXppbEthQ0kwdlFNVjlSdTlDUnloak1XVzJpODQtRWZGSHVDTm5tOGdOMzUwVDEzWGJQQnNoaFdTMTgzNm5lbVBKa3I4RW04bjFqMmNOSHo1M2ptYmp2MDg1YlpGMGprWmN3elhBSmlTLU1BNWxfcV9zaWJzVTU4WWhzdGc5bjZINmRoVWJKb3VobzlHYjNVRQ?oc=5",
-      "publishedAt": "2026-12-31T05:03:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Relatório do Novo México aponta \"falhas sociais\" por não investigar abusos no Zorro Ranch de Epstein",
-      "titleOriginal": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5",
-      "publishedAt": "2026-12-31T03:37:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Trump se reúne com a equipe de segurança nacional para avaliar novos ataques ao Irã",
-      "titleOriginal": "Trump meets with national security team to weigh fresh strikes on Iran",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42elpQOWlHY0UtY1hIMVhhRUtDdTZOS28tZVFlT0NFeHBSdUUxZW5ZSkdmZ25IUmZPWERDcklQS1dLNjZjek44cm9RRTdMZ0lmdGR6c3RmRUJNblpOVWlWQ29WYUFob0hPbW1JdE04QVVPUXhXVl9HaEZOTVhrWnc?oc=5",
-      "publishedAt": "2026-12-31T03:20:02.000Z"
+      "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+      "titleOriginal": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVlVVm9fMmFHYWNBSzRkQnhnTFNLdV9aLWFiV2tWMU9CMnBQMUJKZkZhOUp2cm5GQ3dhUUZUUUZzWVA0UWc4LWVqc1piLUM5ZlJZSWFQU3p4UWJseGxfWERrSE5UX3FMVzNTZllFV3p1VHhjSUZQVWdBYk01bUVSUVJkTGdxVndWVllfa0cwbXNURy0yWnRwQTRKeU9TbHRJLXhCdEhR?oc=5",
+      "publishedAt": "2026-12-31T03:22:00.000Z"
     },
     {
       "source": "New York Times",
-      "title": "\"90 milhas\": os presidentes têm invocado a proximidade de Cuba desde Kennedy",
-      "titleOriginal": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-      "link": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-      "publishedAt": "2026-12-31T02:56:38.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Um alerta sobre espionagem, o silêncio de Trump e a queda do CEO da Nvidia, Jensen Huang",
-      "titleOriginal": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-      "publishedAt": "2026-12-31T02:43:03.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Os preços do petróleo se recuperam devido às preocupações com novos ataques dos EUA",
-      "titleOriginal": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
-      "publishedAt": "2026-12-31T01:31:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "EUA pedem uma transição mais rápida para deixar de usar criptografias mais antigas após a IA encontrar falhas",
-      "titleOriginal": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDV0T3JPNEpjNlJpM3FyeHp4WFBUV292S1hjWWp0LTNkamtRX1loNFVRRHE4d0RROWxnY21oUkZaRExGbDVSSmEzUWdQdTljU2JIMUtEWEk5eWc4MHNtU09XNnA3S1lSMkJZWWoyWldpWnZTblUwUG0zWnEybFVOa3pRdnNfNUFFdlN0Q0M2LU5wb3lkMUJmd2F5YjBvUndwcFRr?oc=5",
-      "publishedAt": "2026-12-31T00:50:00.000Z"
+      "title": "Trump Weighs New Round of Major Strikes Against Iran",
+      "titleOriginal": "Trump Weighs New Round of Major Strikes Against Iran",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "publishedAt": "2026-12-31T03:13:00.000Z"
     }
   ]
 }
