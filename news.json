@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2026-12-31T00:02:05.316Z",
+  "updatedAt": "2026-12-31T02:43:33.095Z",
   "count": 10,
   "items": [
     {
       "source": "Politico",
-      "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+      "title": "Pesquisa: Os eleitores democratas têm uma longa lista de pontos inegociáveis. Os republicanos não.",
       "titleOriginal": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
       "link": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
       "publishedAt": "2026-12-31T14:00:09.000Z"
     },
     {
+      "source": "New York Times",
+      "title": "Um alerta de espionagem, o silêncio de Trump e a queda do CEO da Nvidia, Jensen Huang",
+      "titleOriginal": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "publishedAt": "2026-12-31T02:22:42.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Os preços do petróleo se recuperam devido às preocupações com novos ataques dos EUA",
+      "titleOriginal": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
+      "publishedAt": "2026-12-31T01:31:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "EUA pedem uma saída mais rápida da criptografia mais antiga após a IA encontrar falhas",
+      "titleOriginal": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDV0T3JPNEpjNlJpM3FyeHp4WFBUV292S1hjWWp0LTNkamtRX1loNFVRRHE4d0RROWxnY21oUkZaRExGbDVSSmEzUWdQdTljU2JIMUtEWEk5eWc4MHNtU09XNnA3S1lSMkJZWWoyWldpWnZTblUwUG0zWnEybFVOa3pRdnNfNUFFdlN0Q0M2LU5wb3lkMUJmd2F5YjBvUndwcFRr?oc=5",
+      "publishedAt": "2026-12-31T00:50:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Juiz permite que a reunião da comissão de planejamento prossiga para aprovar projetos apoiados por Trump",
+      "titleOriginal": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelpQZVhWX0ZzNENTa2RUZ09Cbm1MMy1wYTdDSm0yaUZUdTZkejJsMkVpaU9DMDdEZXlaLVBkcVlrUkxpbGg5bUFfYWpISDNhbmQ3U1c4SEZ4MjVDQ2tJV2tFLVlaNExjV2pjTDFkWEFabFNZTlFJSlY5bHFyNGVwZEV3WDExLW9sUF9rMGlNeXdxbjdnV2w0WXk4ZnRjOTZ2WHVOZnlYbnk?oc=5",
+      "publishedAt": "2026-12-31T00:45:00.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Relatório do Novo México aponta \"falhas sociais\" por não investigar abusos no Rancho Zorro de Epstein",
+      "titleOriginal": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5",
+      "publishedAt": "2026-12-31T00:43:00.000Z"
+    },
+    {
       "source": "The Hill",
-      "title": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
+      "title": "Musk diz que a disputa entre a SpaceX e a Anthropic foi resolvida após o corte",
+      "titleOriginal": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+      "link": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
+      "publishedAt": "2026-12-31T00:05:56.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "DeSantis diz que \"o pior democrata\" venceria \"seu republicano favorito\" se a eleição presidencial fosse realizada agora",
       "titleOriginal": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
       "link": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
       "publishedAt": "2026-12-30T23:40:13.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
-      "titleOriginal": "Trump vetoes BAAJA tweaks, Boebert water bill",
-      "link": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
-      "publishedAt": "2026-12-30T23:28:22.000Z"
+      "source": "Wall Street Journal",
+      "title": "Trump emite vetos surpresa em novo desafio ao Congresso",
+      "titleOriginal": "Trump Issues Surprise Vetoes in New Challenge to Congress",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlo0U1FSUVBSZlpaYk43dDBkYjFwdmJXNmxDSnRTNXlzeGppQ01aT2RCcUVLaER6Tm9kMDdwUjBmTTRlSEQzVE96dS11cl9taGVydFowcGxQSHI3WS1RcUJiOXd0WE91LW9RQ1l3TjNYdUVtQ2dLNFJaYWNXdURrNTlzU1QzcXNBWnZmR0U4U3lRTkpHVEtTTERYcTJHNHFlc2JXeg?oc=5",
+      "publishedAt": "2026-12-30T23:32:00.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Trump reinstates Minnesota mining leases canceled by Biden",
-      "titleOriginal": "Trump reinstates Minnesota mining leases canceled by Biden",
-      "link": "https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/",
-      "publishedAt": "2026-12-30T23:07:42.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Khanna calls out lack of 'anti-war voices' in Senate committee assignments",
-      "titleOriginal": "Khanna calls out lack of 'anti-war voices' in Senate committee assignments",
-      "link": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/",
-      "publishedAt": "2026-12-30T23:01:22.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Vance notably silent as Rubio takes center stage on Cuba strikes",
-      "titleOriginal": "Vance notably silent as Rubio takes center stage on Cuba strikes",
-      "link": "https://thehill.com/homenews/6308992-vance-silent-cuba-strikes/",
-      "publishedAt": "2026-12-30T23:00:44.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-      "titleOriginal": "Trump signs bill restricting his family from benefitting from Export-Import Bank transactions",
-      "link": "https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
-      "publishedAt": "2026-12-30T22:57:15.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Federal Reserve meeting minutes point to more rate hikes",
-      "titleOriginal": "Federal Reserve meeting minutes point to more rate hikes",
-      "link": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
-      "publishedAt": "2026-12-30T22:53:38.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Trump's drug czar: Military action against Mexican cartels 'can come at any time'",
-      "titleOriginal": "Trump's drug czar: Military action against Mexican cartels 'can come at any time'",
-      "link": "https://thehill.com/homenews/administration/6308945-trump-ondcp-vows-mexico-cartel-strikes/",
-      "publishedAt": "2026-12-30T22:43:15.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Minnesota appeals Medicaid funding denial",
-      "titleOriginal": "Minnesota appeals Medicaid funding denial",
-      "link": "https://thehill.com/newsletters/healthcare/6308942-minnesota-appeals-medicaid-disallowance/",
-      "publishedAt": "2026-12-30T22:37:10.000Z"
+      "source": "Wall Street Journal",
+      "title": "A disputa dos Estados Unidos com o Canadá tem um vencedor surpresa: a China",
+      "titleOriginal": "America’s Fight With Canada Has a Surprise Winner: China",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzVmhHOWtxMWx2ZXlzaFhzeFcxOVI0eVh1RGlTY2U1dzVRaEx6bjhPSnBEMDhSZzUzTENvVVNsWFdtWXRYbTFZQktZdGkxT1ZOMThFUWt0N2NMd3pIMVdEMExLUVA5ODdhTlFLYjJsUWVKQVlB?oc=5",
+      "publishedAt": "2026-12-30T23:31:25.000Z"
     }
   ]
 }
