@@ -1,20 +1,62 @@
 {
-  "updatedAt": "2027-01-01T00:37:04.223Z",
+  "updatedAt": "2027-01-01T03:15:16.924Z",
   "count": 10,
   "items": [
     {
+      "source": "New York Times",
+      "title": "Enquanto Trump pondera uma escalada contra o Irã, alguns republicanos o aconselham a não fazê-lo",
+      "titleOriginal": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+      "publishedAt": "2027-01-01T02:10:06.000Z"
+    },
+    {
       "source": "AP News",
-      "title": "Comissão de planejamento aprova projeto de campo de golfe de Trump em Washington, D.C., apesar da oposição esmagadora do público",
+      "title": "Comissão de planejamento aprova projeto de campo de golfe de Trump em Washington, D.C., apesar da oposição pública esmagadora",
       "titleOriginal": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5",
-      "publishedAt": "2026-12-31T23:37:00.000Z"
+      "publishedAt": "2027-01-01T01:55:00.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "A afirmação de Carlson de que Trump assiste a \"pornografia de guerra explícita\" irrita o presidente",
+      "titleOriginal": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
+      "link": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
+      "publishedAt": "2027-01-01T01:35:29.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Drones cubanos poderiam chegar a Mar-a-Lago, diz Trump",
+      "titleOriginal": "Cuban drones could reach Mar-a-Lago, Trump says",
+      "link": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+      "publishedAt": "2027-01-01T01:09:13.000Z"
+    },
+    {
+      "source": "The Hill",
+      "title": "Trump orienta autoridades a usarem a lei anticomunista contra aqueles \"envolvidos\" com o regime cubano",
+      "titleOriginal": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
+      "link": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
+      "publishedAt": "2027-01-01T00:33:32.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Newsom opta por incluir a Califórnia no programa federal de escolha de escolas, dividindo os democratas",
+      "titleOriginal": "Newsom opts California into federal school choice program dividing Democrats",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQlB0SmZySTdkNFZDV01COHhGVzd5RTVncVhXb1pXb1NEZE1tYllrbmZTTEZvQXZNMlhnY0R6MnlMQ0FhOFU2RndEUmZ1d2pqdTlGbzkzeGdiakVvZVJUMVZmanBtMHd1SjJIcVlxLTRDMi1NdkFfbHZPWFNPV2hfRFFKMnNJUUU1Z2NkSVc2NGxsRVJuVUJ0S1RvN1paMVF2SHVRdXVjUXptVkRDOWtPVDVPQWd3WG1a?oc=5",
+      "publishedAt": "2027-01-01T00:22:00.000Z"
     },
     {
       "source": "Wall Street Journal",
-      "title": "Meta, Google e TikTok perdem disputa para bloquear a lei da Califórnia sobre crianças nas redes sociais",
+      "title": "Meta, Google e TikTok perdem tentativa de bloquear a lei da Califórnia sobre crianças nas redes sociais",
       "titleOriginal": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2NkVnFrV0tnSG9jaTYyd04wWlFKWnpab2hacmRjNTlVUnJ0ZXJTOVZXS2N0WEczMUdBd3ItY09mM2xsa0xrSEwyd0RfRHAycHI2cC16YW52aFByWFRJQTFmYTM3VV9zQ1JDNXZBbWZ0aUNqeVhTdWl1ZUVmMG03a3NscGFrUnNpYlQ1dnZGSF9saHJnT3g1dFJKYm1QWE40WmcxNTBFM0M?oc=5",
       "publishedAt": "2026-12-31T23:34:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Trump revive uma lei do período do \"Medo Vermelho\" que visava proibir um partido político americano",
+      "titleOriginal": "Trump revives a Red Scare law that sought to outlaw an American political party",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5",
+      "publishedAt": "2026-12-31T23:31:27.000Z"
     },
     {
       "source": "AP News",
@@ -25,52 +67,10 @@
     },
     {
       "source": "Axios",
-      "title": "Trump revive uma lei do período do \"Medo Vermelho\" que visava proibir um partido político americano",
-      "titleOriginal": "Trump revives a Red Scare law that sought to outlaw an American political party",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5",
-      "publishedAt": "2026-12-31T23:14:55.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Presidente do Supremo Tribunal Federal alerta para \"influência política indevida\" sobre o Supremo Tribunal Federal",
-      "titleOriginal": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
-      "publishedAt": "2026-12-31T23:09:09.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "TingTing Liu, advogada sob investigação por ser supostamente uma espiã chinesa, afirma sua inocência",
-      "titleOriginal": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
-      "publishedAt": "2026-12-31T23:03:12.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Presidente do Supremo Tribunal Federal apela ao \"respeito mútuo\" entre os poderes políticos e o Judiciário",
-      "titleOriginal": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmo4aEw1Xy1hMERrOXRmTVhHeENKN0FORjlIdy1CclNwRzJFSENqdkk2dkRfWjFSOU90dE5RMHpJOVkxQkUyWlpUZjM4ZHBNbm0xVGFQZ2o4d2ZvQkZUQVctbXA5QUpFaW5OOTJNM2RJTmRSZk5yY1MteXAydXlTUkJoRDI3LXNXQzlvXzA1dGxFWTBqNVg0UkZfU2tKOFZvQWRzUk9MY05mQmZxTGJyV3ZiOA?oc=5",
-      "publishedAt": "2026-12-31T23:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Presidente do Supremo Tribunal Federal apela ao respeito mútuo entre os poderes rumo a 2027",
-      "titleOriginal": "Chief justice urges mutual respect among branches heading into 2027",
-      "link": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
-      "publishedAt": "2026-12-31T23:00:00.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Bacon: \"Acho que o presidente vive em uma bolha\"",
-      "titleOriginal": "Bacon: 'I think the president lives in a bubble'",
-      "link": "https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/",
-      "publishedAt": "2026-12-31T22:58:07.000Z"
-    },
-    {
-      "source": "The Hill",
-      "title": "Walz troca a mansão do governador pela sala de aula de Harvard",
-      "titleOriginal": "Walz trading in governor’s mansion for Harvard classroom",
-      "link": "https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship/",
-      "publishedAt": "2026-12-31T22:57:15.000Z"
+      "title": "Trump planeja tarifas mais altas sobre automóveis do Canadá, intensificando a guerra comercial",
+      "titleOriginal": "Trump plans higher auto tariffs on Canada, escalating trade war",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+      "publishedAt": "2026-12-31T23:11:28.000Z"
     }
   ]
 }
