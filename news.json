@@ -1,20 +1,55 @@
 {
-  "updatedAt": "2027-01-01T23:39:27.624Z",
+  "updatedAt": "2027-01-02T01:40:57.753Z",
   "count": 10,
   "items": [
+    {
+      "source": "Axios",
+      "title": "EUA lançam \"Mãe de Todas as Bombas\" no Irã, diz autoridade",
+      "titleOriginal": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Rkh5OGptRVgtRXA4TUZQb1czbzItbTFvSzJwTUZ5VkVOXzFfV3I3Z0p6cE1uaU40YmFVdTFvVnVlbHFCeF9OR1VMczg5b3h5UkJOTDJBUWZYY2MtMm40eWRpQnBsVUdVU1E?oc=5",
+      "publishedAt": "2027-01-02T01:38:19.000Z"
+    },
     {
       "source": "Axios",
       "title": "EUA e Israel lançam grandes ataques contra o Irã",
       "titleOriginal": "U.S. and Israel launch major strikes against Iran",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-      "publishedAt": "2027-01-01T23:30:06.000Z"
+      "publishedAt": "2027-01-02T01:31:25.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Esta é a situação atual, com os EUA e Israel atacando o Irã e Teerã respondendo",
+      "titleOriginal": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+      "publishedAt": "2027-01-02T00:40:00.000Z"
     },
     {
       "source": "Axios",
-      "title": "Trump ameaça aniquilar o Irã enquanto a guerra se reacende",
-      "titleOriginal": "Trump threatens Iran obliteration as war reignites",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
-      "publishedAt": "2027-01-01T23:29:41.000Z"
+      "title": "Democratas, prestes a assumir o poder, criticam novos ataques ao Irã",
+      "titleOriginal": "Democrats, poised for new power, slam fresh Iran strikes",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5",
+      "publishedAt": "2027-01-02T00:18:15.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Na zona de morte da Ucrânia, o médico de um soldado é quem estiver ao lado dele",
+      "titleOriginal": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3dOd3dpUWdJREtYWDV0MEZqVmc3SV9rNmVIdEF3d3hfejFxeFNXTGNwMUlOZTlDZTJzLUZ0dmhuaWRFdlVQYS1wQjc1dVVsY1dlVk5VWWNRSHlUdXF6T0tIa0VYZTd1Nm9MeDRUaFRmbmRKTDcwLXlGa3dxQ05FNmFlS2RSMU40d2ttZTFRN3VkemN3TGVEREJSdEpYQUJaejdmTi1ob0RkOHRuU3piMGlRYkk5N3Zt?oc=5",
+      "publishedAt": "2027-01-02T00:01:22.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Por que Miami é o epicentro da explosão dos gastos do Medicaid com o autismo",
+      "titleOriginal": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWhLVHZGWkpmTFlOcXJwWUlrQk85eHVDMWh6Yk9GNldtYWhGMnZEeXRESWI3TE93MVlrdjE0TnUwZzZsMWQyZ2V5azNLTERDMGF1MWFjajdlSk92VEpOb1NmeU9rSW5uenprOGw3bHgtY3JWem1ESXZWTVlsbm5oTy13SjZtdDdLWlNsVw?oc=5",
+      "publishedAt": "2027-01-01T23:58:18.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Os democratas da Câmara tornam muito mais difícil destituir Hakeem Jeffries do cargo de presidente",
+      "titleOriginal": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWV3NExBQlpvV2VUbWlOQXhSbGxkX2tWcGdqTnBfQU5jZWY1X0JwRWpIeTNQbWJ0dk1hamU0SzVITFNBV1Frd0FqaXk3eG9qVEk5UmgwMlNEOXh6QjFtR3E2XzZBMjNFQVI0cGNyY09BWF9sb3RlX285cTZVeEN1T1dCaw?oc=5",
+      "publishedAt": "2027-01-01T23:53:39.000Z"
     },
     {
       "source": "The Hill",
@@ -32,45 +67,10 @@
     },
     {
       "source": "AP News",
-      "title": "Veja como está a situação agora que o Irã informa novos ataques na região",
-      "titleOriginal": "Here’s where things stand as Iran reports new strikes there",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
-      "publishedAt": "2027-01-01T23:16:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "A mídia estatal iraniana informa sobre explosões em Teerã e em outras cidades à medida que as tensões entre os EUA e o Irã aumentam.",
-      "titleOriginal": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
-      "publishedAt": "2027-01-01T23:09:00.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Israel tenta assassinar o Líder Supremo do Irã, Mojtaba Khamenei, segundo fontes",
-      "titleOriginal": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ?oc=5",
-      "publishedAt": "2027-01-01T23:06:06.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "A polícia de San Diego emite alerta de evacuação com a chegada da tempestade",
-      "titleOriginal": "San Diego police issue evacuation warning as storm hits",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2V2d0M3LUZUQVpUSlFuelRfelJReUt2Qy1ldjRPdnpzSm1MemplWUV3TmZqdlN4ajlzNnFJZkw2TTZySXlSXzRxazZmd29aWEcwQUY4TDVhMndWMUVZaTh4ODJMTVlwd1JTZ0V5NkloTUZ0dmxpMG9jTW5COVlJRjVPQ05fODVHTjRzZ3lsdS1PaGd6aERpSVFBTmRUTjE4?oc=5",
-      "publishedAt": "2027-01-01T22:19:52.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Um novo ano sombrio para os palestinos em Gaza, com os ataques israelenses matando pelo menos 18 pessoas",
-      "titleOriginal": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-      "publishedAt": "2027-01-01T22:08:00.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Agências de inteligência dos EUA informam o Congresso, mas não apresentam provas de que Cuba estivesse planejando um ataque iminente com drones",
-      "titleOriginal": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
-      "publishedAt": "2027-01-01T21:24:00.000Z"
+      "title": "A governadora Deb Haaland assume o cargo com foco na acessibilidade após a histórica eleição do Novo México",
+      "titleOriginal": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
+      "publishedAt": "2027-01-01T22:42:00.000Z"
     }
   ]
 }
