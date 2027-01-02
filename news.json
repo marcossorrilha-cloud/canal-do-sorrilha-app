@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2027-01-02T01:40:57.753Z",
+  "updatedAt": "2027-01-02T06:18:35.609Z",
   "count": 10,
   "items": [
     {
-      "source": "Axios",
-      "title": "EUA lançam \"Mãe de Todas as Bombas\" no Irã, diz autoridade",
-      "titleOriginal": "U.S. drops \"Mother of All Bombs\" on Iran, official says",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03Rkh5OGptRVgtRXA4TUZQb1czbzItbTFvSzJwTUZ5VkVOXzFfV3I3Z0p6cE1uaU40YmFVdTFvVnVlbHFCeF9OR1VMczg5b3h5UkJOTDJBUWZYY2MtMm40eWRpQnBsVUdVU1E?oc=5",
-      "publishedAt": "2027-01-02T01:38:19.000Z"
+      "source": "AP News",
+      "title": "Os EUA e Israel relançam a campanha contra o Irã e têm como alvo líderes importantes, à medida que a guerra impopular se intensifica novamente",
+      "titleOriginal": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+      "publishedAt": "2027-01-02T05:45:00.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "A Rússia quer destruir a economia da Ucrânia. As empresas estão resistindo.",
+      "titleOriginal": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
+      "publishedAt": "2027-01-02T05:27:44.000Z"
+    },
+    {
+      "source": "New York Times",
+      "title": "Greves em massa no Irã e o jogo final incerto de Trump",
+      "titleOriginal": "Massive Strikes in Iran and Trump’s Unclear End Game",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+      "publishedAt": "2027-01-02T05:03:33.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Na zona de abate da Ucrânia, o médico de um soldado é quem estiver ao lado dele",
+      "titleOriginal": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3dOd3dpUWdJREtYWDV0MEZqVmc3SV9rNmVIdEF3d3hfejFxeFNXTGNwMUlOZTlDZTJzLUZ0dmhuaWRFdlVQYS1wQjc1dVVsY1dlVk5VWWNRSHlUdXF6T0tIa0VYZTd1Nm9MeDRUaFRmbmRKTDcwLXlGa3dxQ05FNmFlS2RSMU40d2ttZTFRN3VkemN3TGVEREJSdEpYQUJaejdmTi1ob0RkOHRuU3piMGlRYkk5N3Zt?oc=5",
+      "publishedAt": "2027-01-02T04:58:22.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Eis a situação atual, com os EUA e Israel atacando o Irã e Teerã respondendo",
+      "titleOriginal": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+      "publishedAt": "2027-01-02T04:35:00.000Z"
     },
     {
       "source": "Axios",
       "title": "EUA e Israel lançam grandes ataques contra o Irã",
       "titleOriginal": "U.S. and Israel launch major strikes against Iran",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-      "publishedAt": "2027-01-02T01:31:25.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "Esta é a situação atual, com os EUA e Israel atacando o Irã e Teerã respondendo",
-      "titleOriginal": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
-      "publishedAt": "2027-01-02T00:40:00.000Z"
+      "publishedAt": "2027-01-02T04:16:00.000Z"
     },
     {
       "source": "Axios",
-      "title": "Democratas, prestes a assumir o poder, criticam novos ataques ao Irã",
-      "titleOriginal": "Democrats, poised for new power, slam fresh Iran strikes",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0pMTy1SbEJjanFwMUswWnJCSE9TODNMY3lZSjFPMm1mX0ZLMTFva3RlRHZ1QWtDSWpjd19uZ0xrWld3Zkc5WXV3MGpTUEgweHJ2OTJuZ0E1NGFjYUg0NjQxNVRGQXdYb2FORVlld2hNSFRwZDJTQ05MamhzOHVjbmVmTWtIaDQ?oc=5",
-      "publishedAt": "2027-01-02T00:18:15.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Na zona de morte da Ucrânia, o médico de um soldado é quem estiver ao lado dele",
-      "titleOriginal": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ3dOd3dpUWdJREtYWDV0MEZqVmc3SV9rNmVIdEF3d3hfejFxeFNXTGNwMUlOZTlDZTJzLUZ0dmhuaWRFdlVQYS1wQjc1dVVsY1dlVk5VWWNRSHlUdXF6T0tIa0VYZTd1Nm9MeDRUaFRmbmRKTDcwLXlGa3dxQ05FNmFlS2RSMU40d2ttZTFRN3VkemN3TGVEREJSdEpYQUJaejdmTi1ob0RkOHRuU3piMGlRYkk5N3Zt?oc=5",
-      "publishedAt": "2027-01-02T00:01:22.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Por que Miami é o epicentro da explosão dos gastos do Medicaid com o autismo",
-      "titleOriginal": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWhLVHZGWkpmTFlOcXJwWUlrQk85eHVDMWh6Yk9GNldtYWhGMnZEeXRESWI3TE93MVlrdjE0TnUwZzZsMWQyZ2V5azNLTERDMGF1MWFjajdlSk92VEpOb1NmeU9rSW5uenprOGw3bHgtY3JWem1ESXZWTVlsbm5oTy13SjZtdDdLWlNsVw?oc=5",
-      "publishedAt": "2027-01-01T23:58:18.000Z"
+      "title": "Israel diz aos EUA que Khamenei estava no prédio que foi \"nivelado\"",
+      "titleOriginal": "Israel tells U.S. Khamenei was in building it \"flattened\"",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ?oc=5",
+      "publishedAt": "2027-01-02T03:49:38.000Z"
     },
     {
       "source": "Axios",
-      "title": "Os democratas da Câmara tornam muito mais difícil destituir Hakeem Jeffries do cargo de presidente",
-      "titleOriginal": "House Democrats make it much harder to oust Hakeem Jeffries as speaker",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWV3NExBQlpvV2VUbWlOQXhSbGxkX2tWcGdqTnBfQU5jZWY1X0JwRWpIeTNQbWJ0dk1hamU0SzVITFNBV1Frd0FqaXk3eG9qVEk5UmgwMlNEOXh6QjFtR3E2XzZBMjNFQVI0cGNyY09BWF9sb3RlX285cTZVeEN1T1dCaw?oc=5",
-      "publishedAt": "2027-01-01T23:53:39.000Z"
+      "title": "Irã, IA e insulina: os democratas da Câmara planejam seus primeiros 25 votos de volta ao poder",
+      "titleOriginal": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWVLdTU0aE9fcTYzWkhRMEJYM2JmMHdtYTVEOHZVN3RhN2hvVWNMcW5CbFJrQmxYQ0VmRlFEQWI4ZmdhMS1MMDFHT09INVNacXE5RkxtbUw1X3I5bkNaWEFWeExfQWk5YkVLNHFjY1FYbUxBS21wajNSUXlzVXQyaUdRUWVWT1pI?oc=5",
+      "publishedAt": "2027-01-02T03:49:02.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "Cinco governadores democratas pedem, em artigo de opinião, que o desenvolvimento da IA seja controlado",
-      "titleOriginal": "Five Democratic governors call for checks on AI development in op-ed",
-      "link": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/",
-      "publishedAt": "2027-01-01T23:28:50.000Z"
+      "source": "Wall Street Journal",
+      "title": "Opinião | Desta vez, vençam a guerra contra o Irã",
+      "titleOriginal": "Opinion | This Time, Win the Iran War",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZ1U4WGdQOEdYV3ZkeVBKTXVvRXJSenBrUldjR183dnFJYWEyNlN0OGNHcG9qeG9VZ29mZy1EOUd2aFFUeG5FYWhKWmhsLVVXbWd0QjUteTl4RDYzdnphWldCYS04RU55Q3BpRnFVNVk?oc=5",
+      "publishedAt": "2027-01-02T03:11:00.000Z"
     },
     {
-      "source": "The Hill",
-      "title": "EUA retomam grandes ataques contra o Irã",
-      "titleOriginal": "US resumes major attacks against Iran",
-      "link": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/",
-      "publishedAt": "2027-01-01T23:26:13.000Z"
-    },
-    {
-      "source": "AP News",
-      "title": "A governadora Deb Haaland assume o cargo com foco na acessibilidade após a histórica eleição do Novo México",
-      "titleOriginal": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
-      "publishedAt": "2027-01-01T22:42:00.000Z"
+      "source": "Wall Street Journal",
+      "title": "O jogo do galo no centro da eleição francesa",
+      "titleOriginal": "The Game of Chicken at the Center of France’s Election",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0Fva3Q2X0ZKUHB1d1JMTHZSQUt2eEEyQnNHRjI0WTRiaWlpUjdGRmRIRmRDUXY3Z2YtUm5qNjdPUXkxNG1GdkVYSUd1aGJnMFFrTGpPTHl2SS1MVHBxSWJzckJKc2hRWjRUUkhIVmZiUFJvTU5RTzZDLTN1MF9vMGtOR3o0QWp6VFZkaUFPOW5qZnZKYmdqY3J5WQ?oc=5",
+      "publishedAt": "2027-01-02T03:00:00.000Z"
     }
   ]
 }
