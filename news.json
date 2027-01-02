@@ -1,76 +1,76 @@
 {
-  "updatedAt": "2027-01-02T08:31:16.400Z",
+  "updatedAt": "2027-01-02T14:29:28.833Z",
   "count": 10,
   "items": [
     {
-      "source": "Axios",
-      "title": "San Diego police issue evacuation warning as storm hits",
-      "titleOriginal": "San Diego police issue evacuation warning as storm hits",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1d2TGJBUm5UXzNnZG5QcjM5UVgzbXVPX1RIMVhIdlpxcVFsd3dtLWtYMWtOMXcwOS1rbjNhamFJcFNrSEY4bHpLeXlQVmVSb1M3RmtUelMwNDVVdmppamNmTnIxVG1FTm5tM2dNcVNoNlVOWGxVR1oxV0Q4dlVEbkkwbXRlZEo3RFVHNW5UcnZneEhNT2NDaGo0MkRwMjRh?oc=5",
-      "publishedAt": "2027-01-02T06:34:01.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
-      "titleOriginal": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
-      "publishedAt": "2027-01-02T06:30:44.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "U.S. and Israel launch major strikes against Iran",
-      "titleOriginal": "U.S. and Israel launch major strikes against Iran",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
-      "publishedAt": "2027-01-02T06:30:16.000Z"
-    },
-    {
-      "source": "New York Times",
-      "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
-      "titleOriginal": "Massive Strikes in Iran and Trump’s Unclear End Game",
-      "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
-      "publishedAt": "2027-01-02T05:03:33.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
-      "titleOriginal": "Iran, AI and Insulin: House Democrats plot their first 25 votes back in power",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWVLdTU0aE9fcTYzWkhRMEJYM2JmMHdtYTVEOHZVN3RhN2hvVWNMcW5CbFJrQmxYQ0VmRlFEQWI4ZmdhMS1MMDFHT09INVNacXE5RkxtbUw1X3I5bkNaWEFWeExfQWk5YkVLNHFjY1FYbUxBS21wajNSUXlzVXQyaUdRUWVWT1pI?oc=5",
-      "publishedAt": "2027-01-02T04:04:04.000Z"
+      "source": "The Hill",
+      "title": "A UE condena a \"escalada\" após os ataques dos EUA ao Irã: \"Uma ameaça à paz e à estabilidade\"",
+      "titleOriginal": "EU condemns 'escalation' after US strikes Iran: 'A threat to peace and stability'",
+      "link": "https://thehill.com/policy/defense/6312714-us-resumed-iran-strikes/",
+      "publishedAt": "2027-01-02T14:02:55.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Read: White House declassifies intelligence documents on Iran",
-      "titleOriginal": "Read: White House declassifies intelligence documents on Iran",
-      "link": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
-      "publishedAt": "2027-01-02T03:55:15.000Z"
-    },
-    {
-      "source": "Axios",
-      "title": "Israel tells U.S. Khamenei was in building it \"flattened\"",
-      "titleOriginal": "Israel tells U.S. Khamenei was in building it \"flattened\"",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ?oc=5",
-      "publishedAt": "2027-01-02T03:49:38.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "Opinion | This Time, Win the Iran War",
-      "titleOriginal": "Opinion | This Time, Win the Iran War",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZ1U4WGdQOEdYV3ZkeVBKTXVvRXJSenBrUldjR183dnFJYWEyNlN0OGNHcG9qeG9VZ29mZy1EOUd2aFFUeG5FYWhKWmhsLVVXbWd0QjUteTl4RDYzdnphWldCYS04RU55Q3BpRnFVNVk?oc=5",
-      "publishedAt": "2027-01-02T03:11:00.000Z"
-    },
-    {
-      "source": "Wall Street Journal",
-      "title": "The Game of Chicken at the Center of France’s Election",
-      "titleOriginal": "The Game of Chicken at the Center of France’s Election",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0Fva3Q2X0ZKUHB1d1JMTHZSQUt2eEEyQnNHRjI0WTRiaWlpUjdGRmRIRmRDUXY3Z2YtUm5qNjdPUXkxNG1GdkVYSUd1aGJnMFFrTGpPTHl2SS1MVHBxSWJzckJKc2hRWjRUUkhIVmZiUFJvTU5RTzZDLTN1MF9vMGtOR3o0QWp6VFZkaUFPOW5qZnZKYmdqY3J5WQ?oc=5",
-      "publishedAt": "2027-01-02T03:00:00.000Z"
+      "title": "Trump está minando seu próprio legado de política externa na Ucrânia",
+      "titleOriginal": "Trump is undermining his own foreign policy legacy on Ukraine",
+      "link": "https://thehill.com/opinion/6292345-trump-first-administration-russia-ukraine/",
+      "publishedAt": "2027-01-02T14:00:00.000Z"
     },
     {
       "source": "The Hill",
-      "title": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
-      "titleOriginal": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
-      "link": "https://thehill.com/homenews/administration/6312448-vance-prays-us-troops-iran-strikes/",
-      "publishedAt": "2027-01-02T02:58:02.000Z"
+      "title": "Irã lança ataques de retaliação contra embaixadas dos EUA no Iraque, no Catar e na Arábia Saudita",
+      "titleOriginal": "Iran launches retaliatory attacks on US embassies in Iraq, Qatar, Saudi Arabia",
+      "link": "https://thehill.com/policy/defense/6312679-iran-attacks-us-embassies/",
+      "publishedAt": "2027-01-02T13:20:43.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "Um Alcorão histórico e uma Bíblia ojibue darão o tom das cerimônias de posse do Senado",
+      "titleOriginal": "A historic Quran and an Ojibwe Bible will set the tone for Senate oath-of-office ceremonies",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1c0QWM5dlV5dndXUkVTbGFpVlo3Zk5vSzM0Uks1TFRnZ04tVlBSb3kwVTVEMlgzZU1FM01fWk14Z2JtcVlsS3lZdld1SU1CdzEyX0hoUUxhaEJwaUd6amF4SENDaksxT1QzUjhfdENoZVdxNC0xeGdVbXhFMGRXdTU5V0ZOU2hpZFIwWGVQN3pOUFFta1lNUF81bTlzZUE2RkZZT1RtWQ?oc=5",
+      "publishedAt": "2027-01-02T13:07:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Os poucos democratas linha-dura em relação ao Irã devem ganhar influência após as eleições de meio de mandato antiguerra",
+      "titleOriginal": "Democrats' few Iran hawks set to gain clout after anti-war midterms",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTdRdC1SUGZWY1VYTjQ2aE1WYUNneDNuSlBWamxiWXFaN19xMm96d1JMWUVQdmhPY1dnQXphYVgzbXR4TDdCUE5NbUk3YmRNQjBBeHdkQWFjcWdwRUtvVWZhUHFOYlJMUWsweU9aUHRSNi0zNTJTLWFiSjdSRG9pOTBpbEcycWp0VjNJ?oc=5",
+      "publishedAt": "2027-01-02T12:40:11.000Z"
+    },
+    {
+      "source": "AP News",
+      "title": "A transferência de poder no Congresso deste ano será pacífica. Os temores em relação ao futuro permanecem",
+      "titleOriginal": "This year’s transfer of power in Congress will be peaceful. Fears for the future remain",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZml5Yk9PZWF3SFN6RDlCYTBUVUpCdDFjUGxkQS1INnFLSF9veEFhWUtZZGE2UUprYjNWWDhzSE1WNjJwSDdvdlBvbnlZdmFtOExxMl9TMjJObWk3US1NS2o3RzF4OC1XZldmOW92bTJfME5aaERfMnFyVFNWQ1J5TFJzYXlvN0xqSEdvMGd1eGU0Mkd5YjR5OTE1OEprMDk5SUZobUpKMHJmcllSandWUzlPRQ?oc=5",
+      "publishedAt": "2027-01-02T12:39:00.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "A IA confunde as normas sociais: um bilhete gentil ainda é gentil se você usou IA?",
+      "titleOriginal": "AI scrambles social norms: Is a nice note still nice if you used AI?",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96MHRJdFV4d0tpREZUY3E0R3Axa3BIeTBISHhrRUdUMFR2SEdRaUs3V3ZsT1FPejVpU2d5Y1dQVHBPRjJQME4tOXFtbXRwNWwxQnBsUEVGbzFwUFJmVk1pNzRBVHhUYlJHcjN0cDZfT1E2UQ?oc=5",
+      "publishedAt": "2027-01-02T12:31:42.000Z"
+    },
+    {
+      "source": "Axios",
+      "title": "Instalações nucleares do Irã foram atingidas, mas não houve picos de radiação, diz a AIEA",
+      "titleOriginal": "Iran nuclear sites hit, but no radiation spikes, IAEA says",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tWlVqVk1lSmRBYjA4RjdTcDVPZnB0UlhadXFfdEUzeWI5Q05oOFVtUmZwMFVrQV9PV01kdEdZN21pZ1E3VWhQYjhlTExnQmw2cWtIamNwVWJmcFRTaDN2LVVqZUw1Zw?oc=5",
+      "publishedAt": "2027-01-02T12:13:47.000Z"
+    },
+    {
+      "source": "Wall Street Journal",
+      "title": "Ataques EUA-Israel contra o Irã desencadeiam retaliação em todo o Oriente Médio",
+      "titleOriginal": "U.S.-Israeli Strikes on Iran Trigger Mideast-Wide Retaliation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmxBaEFGRWZkLU14WUJVak9Da2RIVTBpeGtBOUNZd1Y2aEkxTkg0b2hBTWxNUDVNenNzR09sX0VCUURMel9WZWQxWHdXR2w2TC05SXFqVUhzdzZJTlFrMWRxbWRLcWpMbGM1M3hXNl9Gdld1dEE3UWhDMVJ1bDN1MHctMnF1M1E0TURFY0lqUnRrV1ZXc1o3SzVQVQ?oc=5",
+      "publishedAt": "2027-01-02T12:02:00.000Z"
+    },
+    {
+      "source": "Politico",
+      "title": "\"Um câncer\": o movimento Groyper não pode mais ser ignorado, dizem os republicanos",
+      "titleOriginal": "‘A cancer’: The Groyper movement can no longer be ignored, Republicans say",
+      "link": "https://www.politico.com/news/2027/01/02/groypers-fuentes-gop-young-men-2028-01231672",
+      "publishedAt": "2027-01-02T12:00:00.000Z"
     }
   ]
 }
